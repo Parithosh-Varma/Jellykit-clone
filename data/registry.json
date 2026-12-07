@@ -1,0 +1,7428 @@
+[
+  {
+    "name": "Amount in Words (Cheque Writer)",
+    "slug": "amount-in-words-cheque-writer",
+    "category": "business",
+    "desc": "Write a money amount out in words for cheques and invoices.",
+    "engine": "converter",
+    "params": {
+      "table": "words"
+    },
+    "cross": [
+      "utilities"
+    ]
+  },
+  {
+    "name": "Barcode Generator",
+    "slug": "barcode-generator",
+    "category": "business",
+    "desc": "Create retail barcodes in common formats for products.",
+    "engine": "qr",
+    "params": {
+      "kind": "barcode"
+    },
+    "cross": [
+      "utilities"
+    ]
+  },
+  {
+    "name": "Break-even Calculator",
+    "slug": "break-even-calculator",
+    "category": "business",
+    "desc": "Find how many units you must sell to cover your costs.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "f",
+          "label": "Fixed costs",
+          "type": "number",
+          "def": 5000,
+          "unit": "$"
+        },
+        {
+          "id": "p",
+          "label": "Price per unit",
+          "type": "number",
+          "def": 50,
+          "unit": "$"
+        },
+        {
+          "id": "v",
+          "label": "Variable cost per unit",
+          "type": "number",
+          "def": 20,
+          "unit": "$"
+        }
+      ],
+      "formula": "f/(p-v)",
+      "outputs": [
+        {
+          "id": "u",
+          "label": "Units to break even",
+          "format": "int"
+        }
+      ]
+    },
+    "cross": []
+  },
+  {
+    "name": "Commission Calculator",
+    "slug": "commission-calculator",
+    "category": "business",
+    "desc": "Work out sales commission and total earnings from a deal.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "s",
+          "label": "Sales amount",
+          "type": "number",
+          "def": 10000,
+          "unit": "$"
+        },
+        {
+          "id": "r",
+          "label": "Commission rate",
+          "type": "number",
+          "def": 5,
+          "unit": "%"
+        }
+      ],
+      "formula": "s*r/100",
+      "outputs": [
+        {
+          "id": "c",
+          "label": "Commission",
+          "format": "money"
+        }
+      ]
+    },
+    "cross": []
+  },
+  {
+    "name": "Contact QR Code (vCard)",
+    "slug": "contact-qr-code-vcard",
+    "category": "business",
+    "desc": "Turn contact details into a scannable digital business card.",
+    "engine": "qr",
+    "params": {
+      "kind": "vcard"
+    },
+    "cross": [
+      "social",
+      "utilities"
+    ]
+  },
+  {
+    "name": "Conversion Rate Calculator",
+    "slug": "conversion-rate-calculator",
+    "category": "business",
+    "desc": "See what share of visitors turn into customers or sign-ups.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "c",
+          "label": "Conversions",
+          "type": "number",
+          "def": 50
+        },
+        {
+          "id": "v",
+          "label": "Visitors",
+          "type": "number",
+          "def": 1000
+        }
+      ],
+      "formula": "c/v*100",
+      "outputs": [
+        {
+          "id": "r",
+          "label": "Conversion rate",
+          "format": "percent"
+        }
+      ]
+    },
+    "cross": []
+  },
+  {
+    "name": "CPC Calculator",
+    "slug": "cpc-calculator",
+    "category": "business",
+    "desc": "Work out the average cost of a single ad click.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "c",
+          "label": "Cost",
+          "type": "number",
+          "def": 100,
+          "unit": "$"
+        },
+        {
+          "id": "cl",
+          "label": "Clicks",
+          "type": "number",
+          "def": 200
+        }
+      ],
+      "formula": "c/cl",
+      "outputs": [
+        {
+          "id": "r",
+          "label": "CPC",
+          "format": "money"
+        }
+      ]
+    },
+    "cross": []
+  },
+  {
+    "name": "CPM Calculator",
+    "slug": "cpm-calculator",
+    "category": "business",
+    "desc": "Work out the cost of a thousand ad impressions.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "c",
+          "label": "Cost",
+          "type": "number",
+          "def": 50,
+          "unit": "$"
+        },
+        {
+          "id": "i",
+          "label": "Impressions",
+          "type": "number",
+          "def": 10000
+        }
+      ],
+      "formula": "c/i*1000",
+      "outputs": [
+        {
+          "id": "r",
+          "label": "CPM",
+          "format": "money"
+        }
+      ]
+    },
+    "cross": []
+  },
+  {
+    "name": "Credit Note",
+    "slug": "credit-note",
+    "category": "business",
+    "desc": "Issue a credit note for a refund or to correct an invoice.",
+    "engine": "docgen",
+    "params": {
+      "kind": "credit-note"
+    },
+    "cross": []
+  },
+  {
+    "name": "CTR Calculator",
+    "slug": "ctr-calculator",
+    "category": "business",
+    "desc": "Work out the click-through rate from impressions and clicks.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "c",
+          "label": "Clicks",
+          "type": "number",
+          "def": 100
+        },
+        {
+          "id": "i",
+          "label": "Impressions",
+          "type": "number",
+          "def": 10000
+        }
+      ],
+      "formula": "c/i*100",
+      "outputs": [
+        {
+          "id": "r",
+          "label": "CTR",
+          "format": "percent"
+        }
+      ]
+    },
+    "cross": []
+  },
+  {
+    "name": "Expense Report",
+    "slug": "expense-report",
+    "category": "business",
+    "desc": "List itemised expenses in a tidy report for reimbursement.",
+    "engine": "docgen",
+    "params": {
+      "kind": "expense"
+    },
+    "cross": []
+  },
+  {
+    "name": "Freelance Rate Calculator",
+    "slug": "freelance-rate-calculator",
+    "category": "business",
+    "desc": "Work out an hourly or day rate from your income goal, costs and tax.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "g",
+          "label": "Annual income goal",
+          "type": "number",
+          "def": 60000,
+          "unit": "$"
+        },
+        {
+          "id": "h",
+          "label": "Billable hours per year",
+          "type": "number",
+          "def": 1000
+        }
+      ],
+      "formula": "g/h",
+      "outputs": [
+        {
+          "id": "r",
+          "label": "Hourly rate",
+          "format": "money"
+        }
+      ]
+    },
+    "cross": [
+      "utilities"
+    ]
+  },
+  {
+    "name": "Hourly ↔ Annual Salary",
+    "slug": "hourly-annual-salary",
+    "category": "business",
+    "desc": "Convert pay between hourly, weekly, monthly and yearly figures.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "h",
+          "label": "Hourly rate",
+          "type": "number",
+          "def": 25,
+          "unit": "$"
+        },
+        {
+          "id": "w",
+          "label": "Hours per week",
+          "type": "number",
+          "def": 40
+        }
+      ],
+      "formula": "h*w*52",
+      "outputs": [
+        {
+          "id": "a",
+          "label": "Annual salary",
+          "format": "money"
+        }
+      ]
+    },
+    "cross": [
+      "utilities"
+    ]
+  },
+  {
+    "name": "Invoice Generator",
+    "slug": "invoice-generator",
+    "category": "business",
+    "desc": "Create a professional invoice with line items, tax and discounts, ready to save as PDF.",
+    "engine": "docgen",
+    "params": {
+      "kind": "invoice"
+    },
+    "cross": []
+  },
+  {
+    "name": "Markup Calculator",
+    "slug": "markup-calculator",
+    "category": "business",
+    "desc": "Set a selling price from cost plus a markup percentage.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "c",
+          "label": "Cost",
+          "type": "number",
+          "def": 60,
+          "unit": "$"
+        },
+        {
+          "id": "m",
+          "label": "Markup",
+          "type": "number",
+          "def": 40,
+          "unit": "%"
+        }
+      ],
+      "formula": "c*(1+m/100)",
+      "outputs": [
+        {
+          "id": "s",
+          "label": "Selling price",
+          "format": "money"
+        }
+      ]
+    },
+    "cross": []
+  },
+  {
+    "name": "Mortgage Calculator",
+    "slug": "mortgage-calculator",
+    "category": "business",
+    "desc": "Work out the monthly payment and total cost of a home loan.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "p",
+          "label": "Loan amount",
+          "type": "number",
+          "def": 200000,
+          "unit": "$"
+        },
+        {
+          "id": "r",
+          "label": "Annual rate",
+          "type": "number",
+          "def": 5,
+          "unit": "%"
+        },
+        {
+          "id": "y",
+          "label": "Years",
+          "type": "number",
+          "def": 30
+        }
+      ],
+      "formula": "p*(r/1200)*Math.pow(1+r/1200,y*12)/(Math.pow(1+r/1200,y*12)-1)",
+      "outputs": [
+        {
+          "id": "m",
+          "label": "Monthly payment",
+          "format": "money"
+        }
+      ]
+    },
+    "cross": [
+      "utilities"
+    ]
+  },
+  {
+    "name": "Packing Slip",
+    "slug": "packing-slip",
+    "category": "business",
+    "desc": "List what is inside a shipment, without showing any prices.",
+    "engine": "docgen",
+    "params": {
+      "kind": "packing-slip"
+    },
+    "cross": []
+  },
+  {
+    "name": "Profit Margin Calculator",
+    "slug": "profit-margin-calculator",
+    "category": "business",
+    "desc": "Work out margin, markup and profit from what something costs and sells for.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "c",
+          "label": "Cost",
+          "type": "number",
+          "def": 60,
+          "unit": "$"
+        },
+        {
+          "id": "p",
+          "label": "Price",
+          "type": "number",
+          "def": 100,
+          "unit": "$"
+        }
+      ],
+      "formula": "(p-c)/p*100",
+      "outputs": [
+        {
+          "id": "m",
+          "label": "Profit margin",
+          "format": "percent"
+        }
+      ]
+    },
+    "cross": []
+  },
+  {
+    "name": "Proforma Invoice",
+    "slug": "proforma-invoice",
+    "category": "business",
+    "desc": "Create a preliminary invoice for a quote or customs paperwork.",
+    "engine": "docgen",
+    "params": {
+      "kind": "proforma"
+    },
+    "cross": []
+  },
+  {
+    "name": "Purchase Order Generator",
+    "slug": "purchase-order-generator",
+    "category": "business",
+    "desc": "Create a purchase order to send to a supplier.",
+    "engine": "docgen",
+    "params": {
+      "kind": "purchase-order"
+    },
+    "cross": []
+  },
+  {
+    "name": "QR Code Generator",
+    "slug": "qr-code-generator",
+    "category": "business",
+    "desc": "Turn links, text, Wi-Fi details or contact cards into a scannable QR code you can download as PNG or SVG.",
+    "engine": "qr",
+    "params": {
+      "kind": "qr"
+    },
+    "cross": [
+      "social",
+      "utilities"
+    ]
+  },
+  {
+    "name": "Quote / Estimate Generator",
+    "slug": "quote-estimate-generator",
+    "category": "business",
+    "desc": "Put together a price quote with a validity date for a customer.",
+    "engine": "docgen",
+    "params": {
+      "kind": "quote"
+    },
+    "cross": []
+  },
+  {
+    "name": "Receipt Generator",
+    "slug": "receipt-generator",
+    "category": "business",
+    "desc": "Create a payment receipt you can print or save as a PDF.",
+    "engine": "docgen",
+    "params": {
+      "kind": "receipt"
+    },
+    "cross": []
+  },
+  {
+    "name": "Revenue Calculator",
+    "slug": "revenue-calculator",
+    "category": "business",
+    "desc": "Work out revenue now and how it could grow month by month.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "p",
+          "label": "Price per unit",
+          "type": "number",
+          "def": 50,
+          "unit": "$"
+        },
+        {
+          "id": "u",
+          "label": "Units sold",
+          "type": "number",
+          "def": 100
+        }
+      ],
+      "formula": "p*u",
+      "outputs": [
+        {
+          "id": "r",
+          "label": "Revenue",
+          "format": "money"
+        }
+      ]
+    },
+    "cross": []
+  },
+  {
+    "name": "ROAS Calculator",
+    "slug": "roas-calculator",
+    "category": "business",
+    "desc": "Measure the return earned on advertising spend.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "r",
+          "label": "Revenue from ads",
+          "type": "number",
+          "def": 5000,
+          "unit": "$"
+        },
+        {
+          "id": "s",
+          "label": "Ad spend",
+          "type": "number",
+          "def": 1000,
+          "unit": "$"
+        }
+      ],
+      "formula": "r/s*100",
+      "outputs": [
+        {
+          "id": "o",
+          "label": "ROAS",
+          "format": "percent"
+        }
+      ]
+    },
+    "cross": []
+  },
+  {
+    "name": "ROI Calculator",
+    "slug": "roi-calculator",
+    "category": "business",
+    "desc": "Measure the return on an investment, including the yearly rate.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "g",
+          "label": "Final value",
+          "type": "number",
+          "def": 1200,
+          "unit": "$"
+        },
+        {
+          "id": "c",
+          "label": "Cost",
+          "type": "number",
+          "def": 1000,
+          "unit": "$"
+        }
+      ],
+      "formula": "(g-c)/c*100",
+      "outputs": [
+        {
+          "id": "r",
+          "label": "ROI",
+          "format": "percent"
+        }
+      ]
+    },
+    "cross": [
+      "utilities"
+    ]
+  },
+  {
+    "name": "Signature Extractor",
+    "slug": "signature-extractor",
+    "category": "business",
+    "desc": "Lift a handwritten signature off paper and save it as a transparent image.",
+    "engine": "image",
+    "params": {
+      "op": "signature-extractor"
+    },
+    "cross": [
+      "images"
+    ]
+  },
+  {
+    "name": "Simple Bill Generator",
+    "slug": "simple-bill-generator",
+    "category": "business",
+    "desc": "Make a quick, simple bill for a customer in moments.",
+    "engine": "docgen",
+    "params": {
+      "kind": "bill"
+    },
+    "cross": []
+  },
+  {
+    "name": "Simple Interest",
+    "slug": "simple-interest",
+    "category": "business",
+    "desc": "Work out interest on a sum without any compounding.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "p",
+          "label": "Principal",
+          "type": "number",
+          "def": 1000,
+          "unit": "$"
+        },
+        {
+          "id": "r",
+          "label": "Annual rate",
+          "type": "number",
+          "def": 5,
+          "unit": "%"
+        },
+        {
+          "id": "t",
+          "label": "Years",
+          "type": "number",
+          "def": 3
+        }
+      ],
+      "formula": "p*r*t/100",
+      "outputs": [
+        {
+          "id": "i",
+          "label": "Interest",
+          "format": "money"
+        }
+      ]
+    },
+    "cross": [
+      "utilities"
+    ]
+  },
+  {
+    "name": "Timesheet to Invoice",
+    "slug": "timesheet-to-invoice",
+    "category": "business",
+    "desc": "Turn hours worked at a rate into a finished invoice.",
+    "engine": "docgen",
+    "params": {
+      "kind": "timesheet"
+    },
+    "cross": []
+  },
+  {
+    "name": "UTM Link Builder",
+    "slug": "utm-link-builder",
+    "category": "business",
+    "desc": "Build a campaign link with source, medium and campaign tags so clicks can be traced.",
+    "engine": "misc",
+    "params": {
+      "op": "utm-builder"
+    },
+    "cross": [
+      "developer",
+      "social"
+    ]
+  },
+  {
+    "name": "VAT / GST / Sales Tax",
+    "slug": "vat-gst-sales-tax",
+    "category": "business",
+    "desc": "Add tax to a price or strip it out to see the net amount.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "p",
+          "label": "Price",
+          "type": "number",
+          "def": 100,
+          "unit": "$"
+        },
+        {
+          "id": "r",
+          "label": "Tax rate",
+          "type": "number",
+          "def": 18,
+          "unit": "%"
+        }
+      ],
+      "formula": "p*(1+r/100)",
+      "outputs": [
+        {
+          "id": "t",
+          "label": "Price including tax",
+          "format": "money"
+        }
+      ]
+    },
+    "cross": [
+      "utilities"
+    ]
+  },
+  {
+    "name": "Column Merger",
+    "slug": "column-merger",
+    "category": "data",
+    "desc": "Join several columns into one, separated by a character you pick.",
+    "engine": "csv",
+    "params": {
+      "op": "merge-columns"
+    },
+    "cross": []
+  },
+  {
+    "name": "Column Splitter",
+    "slug": "column-splitter",
+    "category": "data",
+    "desc": "Break one column into several using a delimiter of your choice.",
+    "engine": "csv",
+    "params": {
+      "op": "split-column"
+    },
+    "cross": []
+  },
+  {
+    "name": "CSV Analyzer",
+    "slug": "csv-analyzer",
+    "category": "data",
+    "desc": "Get column types, stats, distributions and outliers for a spreadsheet.",
+    "engine": "csv",
+    "params": {
+      "op": "analyzer"
+    },
+    "cross": []
+  },
+  {
+    "name": "CSV Charts",
+    "slug": "csv-charts",
+    "category": "data",
+    "desc": "Turn spreadsheet columns into bar, line, histogram, scatter and pie charts.",
+    "engine": "csv",
+    "params": {
+      "op": "charts"
+    },
+    "cross": []
+  },
+  {
+    "name": "CSV Cleaner",
+    "slug": "csv-cleaner",
+    "category": "data",
+    "desc": "Tidy CSV data by trimming, deduping, renaming, splitting and converting columns.",
+    "engine": "csv",
+    "params": {
+      "op": "cleaner"
+    },
+    "cross": []
+  },
+  {
+    "name": "CSV Delimiter Converter",
+    "slug": "csv-delimiter-converter",
+    "category": "data",
+    "desc": "Switch a CSV between comma, semicolon, tab and pipe separators.",
+    "engine": "csv",
+    "params": {
+      "op": "delimiter"
+    },
+    "cross": []
+  },
+  {
+    "name": "CSV Formatter",
+    "slug": "csv-formatter",
+    "category": "data",
+    "desc": "Normalise quoting, trim cells and fix line endings in a CSV.",
+    "engine": "csv",
+    "params": {
+      "op": "format"
+    },
+    "cross": []
+  },
+  {
+    "name": "CSV Studio",
+    "slug": "csv-studio",
+    "category": "data",
+    "desc": "Explore, profile, tidy, chart and export spreadsheet data in one place.",
+    "engine": "csv",
+    "params": {
+      "op": "studio"
+    },
+    "cross": []
+  },
+  {
+    "name": "CSV to JSON",
+    "slug": "csv-to-json",
+    "category": "data",
+    "desc": "Turn spreadsheet rows into a JSON array of objects.",
+    "engine": "csv",
+    "params": {
+      "op": "to-json"
+    },
+    "cross": []
+  },
+  {
+    "name": "CSV to SQL INSERT",
+    "slug": "csv-to-sql-insert",
+    "category": "data",
+    "desc": "Turn CSV rows into INSERT statements, with a CREATE TABLE option.",
+    "engine": "csv",
+    "params": {
+      "op": "to-sql"
+    },
+    "cross": [
+      "developer"
+    ]
+  },
+  {
+    "name": "CSV to TSV",
+    "slug": "csv-to-tsv",
+    "category": "data",
+    "desc": "Convert comma-separated values to tab-separated.",
+    "engine": "csv",
+    "params": {
+      "op": "to-tsv"
+    },
+    "cross": []
+  },
+  {
+    "name": "CSV Validator",
+    "slug": "csv-validator",
+    "category": "data",
+    "desc": "Catch ragged rows, repeated headers and parsing errors in a CSV.",
+    "engine": "csv",
+    "params": {
+      "op": "validate"
+    },
+    "cross": []
+  },
+  {
+    "name": "Duplicate Row Finder",
+    "slug": "duplicate-row-finder",
+    "category": "data",
+    "desc": "Count identical rows in a table and remove the extras.",
+    "engine": "csv",
+    "params": {
+      "op": "dedup"
+    },
+    "cross": []
+  },
+  {
+    "name": "JSON Diff",
+    "slug": "json-diff",
+    "category": "data",
+    "desc": "Compare two JSON documents while ignoring key order.",
+    "engine": "json",
+    "params": {
+      "op": "diff"
+    },
+    "cross": [
+      "developer"
+    ]
+  },
+  {
+    "name": "JSON Escape",
+    "slug": "json-escape",
+    "category": "data",
+    "desc": "Turn text into a JSON string literal with proper escaping.",
+    "engine": "json",
+    "params": {
+      "op": "escape"
+    },
+    "cross": [
+      "developer"
+    ]
+  },
+  {
+    "name": "JSON Flatten",
+    "slug": "json-flatten",
+    "category": "data",
+    "desc": "Turn nested JSON objects into flat dot-path keys.",
+    "engine": "json",
+    "params": {
+      "op": "flatten"
+    },
+    "cross": [
+      "developer"
+    ]
+  },
+  {
+    "name": "JSON Formatter",
+    "slug": "json-formatter",
+    "category": "data",
+    "desc": "Pretty-print or minify JSON with the indentation you choose.",
+    "engine": "json",
+    "params": {
+      "op": "format"
+    },
+    "cross": [
+      "developer"
+    ]
+  },
+  {
+    "name": "JSON Minifier",
+    "slug": "json-minifier",
+    "category": "data",
+    "desc": "Strip whitespace from JSON and show how much smaller it got.",
+    "engine": "json",
+    "params": {
+      "op": "minify"
+    },
+    "cross": [
+      "developer"
+    ]
+  },
+  {
+    "name": "JSON Schema Generator",
+    "slug": "json-schema-generator",
+    "category": "data",
+    "desc": "Work out a JSON Schema from a sample document.",
+    "engine": "json",
+    "params": {
+      "op": "schema"
+    },
+    "cross": [
+      "developer"
+    ]
+  },
+  {
+    "name": "JSON Sort Keys",
+    "slug": "json-sort-keys",
+    "category": "data",
+    "desc": "Sort object keys alphabetically at every level of a JSON document.",
+    "engine": "json",
+    "params": {
+      "op": "sort-keys"
+    },
+    "cross": [
+      "developer"
+    ]
+  },
+  {
+    "name": "JSON Studio",
+    "slug": "json-studio",
+    "category": "data",
+    "desc": "Format, check, explore and convert JSON documents in one workspace.",
+    "engine": "json",
+    "params": {
+      "op": "format"
+    },
+    "cross": [
+      "developer"
+    ]
+  },
+  {
+    "name": "JSON to CSV",
+    "slug": "json-to-csv",
+    "category": "data",
+    "desc": "Flatten a JSON array into rows for a spreadsheet.",
+    "engine": "json",
+    "params": {
+      "op": "to-csv"
+    },
+    "cross": []
+  },
+  {
+    "name": "JSON to SQL INSERT",
+    "slug": "json-to-sql-insert",
+    "category": "data",
+    "desc": "Turn an array of JSON objects into SQL INSERT statements.",
+    "engine": "json",
+    "params": {
+      "op": "to-sql"
+    },
+    "cross": [
+      "developer"
+    ]
+  },
+  {
+    "name": "JSON to TypeScript",
+    "slug": "json-to-typescript",
+    "category": "data",
+    "desc": "Generate TypeScript interfaces from a sample JSON document.",
+    "engine": "json",
+    "params": {
+      "op": "to-ts"
+    },
+    "cross": [
+      "developer"
+    ]
+  },
+  {
+    "name": "JSON Unescape",
+    "slug": "json-unescape",
+    "category": "data",
+    "desc": "Turn a JSON string literal back into plain text.",
+    "engine": "json",
+    "params": {
+      "op": "unescape"
+    },
+    "cross": [
+      "developer"
+    ]
+  },
+  {
+    "name": "JSON Unflatten",
+    "slug": "json-unflatten",
+    "category": "data",
+    "desc": "Rebuild nested JSON from flat dot-path keys.",
+    "engine": "json",
+    "params": {
+      "op": "unflatten"
+    },
+    "cross": [
+      "developer"
+    ]
+  },
+  {
+    "name": "JSON Validator",
+    "slug": "json-validator",
+    "category": "data",
+    "desc": "Find JSON syntax errors and pinpoint their exact line and column.",
+    "engine": "json",
+    "params": {
+      "op": "validate"
+    },
+    "cross": [
+      "developer"
+    ]
+  },
+  {
+    "name": "JSON Viewer",
+    "slug": "json-viewer",
+    "category": "data",
+    "desc": "Explore large JSON documents in a collapsible tree view.",
+    "engine": "json",
+    "params": {
+      "op": "viewer"
+    },
+    "cross": [
+      "developer"
+    ]
+  },
+  {
+    "name": "JSONPath Tester",
+    "slug": "jsonpath-tester",
+    "category": "data",
+    "desc": "Query JSON with path expressions and filters to pull out matching values.",
+    "engine": "json",
+    "params": {
+      "op": "jsonpath"
+    },
+    "cross": [
+      "developer"
+    ]
+  },
+  {
+    "name": "Missing Value Analyzer",
+    "slug": "missing-value-analyzer",
+    "category": "data",
+    "desc": "See at a glance which columns have empty cells and how many.",
+    "engine": "csv",
+    "params": {
+      "op": "missing"
+    },
+    "cross": []
+  },
+  {
+    "name": "Mock CSV Generator",
+    "slug": "mock-csv-generator",
+    "category": "data",
+    "desc": "Generate synthetic CSV datasets from a schema you define.",
+    "engine": "generator",
+    "params": {
+      "kind": "mock",
+      "type": "csv"
+    },
+    "cross": [
+      "developer"
+    ]
+  },
+  {
+    "name": "Mock Data Generator",
+    "slug": "mock-data-generator",
+    "category": "data",
+    "desc": "Create realistic fake users, orders and more as JSON, CSV, SQL or TypeScript.",
+    "engine": "generator",
+    "params": {
+      "kind": "mock",
+      "type": "users"
+    },
+    "cross": [
+      "developer"
+    ]
+  },
+  {
+    "name": "Percentile Calculator",
+    "slug": "percentile-calculator",
+    "category": "data",
+    "desc": "Find quartiles, the interquartile range and percentiles from P10 to P99.",
+    "engine": "custom",
+    "params": {
+      "note": "Quartiles, IQR and P10-P99 for a list of numbers."
+    },
+    "cross": []
+  },
+  {
+    "name": "Sort & Filter Data",
+    "slug": "sort-filter-data",
+    "category": "data",
+    "desc": "Order rows by any column and narrow them down instantly.",
+    "engine": "csv",
+    "params": {
+      "op": "sort-filter"
+    },
+    "cross": []
+  },
+  {
+    "name": "Standard Deviation Calculator",
+    "slug": "standard-deviation-calculator",
+    "category": "data",
+    "desc": "Calculate sample and population standard deviation and variance.",
+    "engine": "custom",
+    "params": {
+      "note": "Sample and population standard deviation and variance for a list of numbers."
+    },
+    "cross": []
+  },
+  {
+    "name": "Statistics Calculator",
+    "slug": "statistics-calculator",
+    "category": "data",
+    "desc": "Work out mean, median, mode, spread, percentiles and outliers for a set of numbers.",
+    "engine": "custom",
+    "params": {
+      "note": "Summary statistics for a pasted list of numbers."
+    },
+    "cross": [
+      "utilities"
+    ]
+  },
+  {
+    "name": "TSV to CSV",
+    "slug": "tsv-to-csv",
+    "category": "data",
+    "desc": "Convert tab-separated values to comma-separated, with quoting handled correctly.",
+    "engine": "csv",
+    "params": {
+      "op": "from-tsv"
+    },
+    "cross": []
+  },
+  {
+    "name": "YAML ⇄ JSON",
+    "slug": "yaml-json",
+    "category": "data",
+    "desc": "Convert data between YAML and JSON in either direction.",
+    "engine": "custom",
+    "params": {
+      "note": "Bidirectional YAML/JSON converter using js-yaml via CDN."
+    },
+    "cross": [
+      "developer"
+    ]
+  },
+  {
+    "name": "8px Grid Calculator",
+    "slug": "8px-grid-calculator",
+    "category": "design",
+    "desc": "Snap sizes to an 8-point grid, or any grid you choose.",
+    "engine": "converter",
+    "params": {
+      "table": "grid"
+    },
+    "cross": [
+      "developer",
+      "utilities"
+    ]
+  },
+  {
+    "name": "Aspect Ratio Calculator",
+    "slug": "aspect-ratio-calculator",
+    "category": "design",
+    "desc": "Work out matching widths and heights that keep the same proportions.",
+    "engine": "converter",
+    "params": {
+      "table": "aspect"
+    },
+    "cross": [
+      "utilities"
+    ]
+  },
+  {
+    "name": "Background Generator",
+    "slug": "background-generator",
+    "category": "design",
+    "desc": "Create wallpapers with mesh gradients, noise and patterns at any size.",
+    "engine": "image",
+    "params": {
+      "op": "background"
+    },
+    "cross": [
+      "images"
+    ]
+  },
+  {
+    "name": "Border Radius",
+    "slug": "border-radius",
+    "category": "design",
+    "desc": "Set a border radius for each corner and copy the CSS.",
+    "engine": "cssgen",
+    "params": {
+      "kind": "radius"
+    },
+    "cross": []
+  },
+  {
+    "name": "Code to Image",
+    "slug": "code-to-image",
+    "category": "design",
+    "desc": "Turn a snippet of code into a polished, syntax-highlighted screenshot for sharing.",
+    "engine": "image",
+    "params": {
+      "op": "code-to-image"
+    },
+    "cross": [
+      "developer",
+      "social"
+    ]
+  },
+  {
+    "name": "Color Blindness Simulator",
+    "slug": "color-blindness-simulator",
+    "category": "design",
+    "desc": "See images and palettes the way people with colour vision deficiencies do.",
+    "engine": "color",
+    "params": {
+      "op": "blindness"
+    },
+    "cross": [
+      "images"
+    ]
+  },
+  {
+    "name": "Color Extractor",
+    "slug": "color-extractor",
+    "category": "design",
+    "desc": "Pull the dominant colours out of an image.",
+    "engine": "color",
+    "params": {
+      "op": "extractor"
+    },
+    "cross": [
+      "images"
+    ]
+  },
+  {
+    "name": "Color Picker",
+    "slug": "color-picker",
+    "category": "design",
+    "desc": "Pick a colour and convert it between HEX, RGB, HSL, HSV and OKLCH.",
+    "engine": "color",
+    "params": {
+      "op": "picker"
+    },
+    "cross": [
+      "developer"
+    ]
+  },
+  {
+    "name": "Contrast Checker",
+    "slug": "contrast-checker",
+    "category": "design",
+    "desc": "Check the WCAG 2 contrast ratio between text and its background.",
+    "engine": "color",
+    "params": {
+      "op": "contrast"
+    },
+    "cross": [
+      "developer"
+    ]
+  },
+  {
+    "name": "CSS Blob Generator",
+    "slug": "css-blob-generator",
+    "category": "design",
+    "desc": "Make organic blob shapes using pure border-radius CSS.",
+    "engine": "cssgen",
+    "params": {
+      "kind": "blob"
+    },
+    "cross": []
+  },
+  {
+    "name": "CSS Button Generator",
+    "slug": "css-button-generator",
+    "category": "design",
+    "desc": "Build solid, outline, soft and neo-brutal buttons, with hover states.",
+    "engine": "cssgen",
+    "params": {
+      "kind": "button"
+    },
+    "cross": []
+  },
+  {
+    "name": "CSS clamp() Generator",
+    "slug": "css-clamp-generator",
+    "category": "design",
+    "desc": "Create fluid font sizes and spacing that scale between two viewport widths.",
+    "engine": "cssgen",
+    "params": {
+      "kind": "clamp"
+    },
+    "cross": [
+      "developer"
+    ]
+  },
+  {
+    "name": "CSS Formatter",
+    "slug": "css-formatter",
+    "category": "design",
+    "desc": "Beautify CSS rules and media queries into tidy, readable code.",
+    "engine": "htmlcss",
+    "params": {
+      "op": "css-format"
+    },
+    "cross": [
+      "developer"
+    ]
+  },
+  {
+    "name": "CSS Noise Generator",
+    "slug": "css-noise-generator",
+    "category": "design",
+    "desc": "Make a grain texture as a tiny inline SVG.",
+    "engine": "cssgen",
+    "params": {
+      "kind": "noise"
+    },
+    "cross": []
+  },
+  {
+    "name": "CSS Pattern Generator",
+    "slug": "css-pattern-generator",
+    "category": "design",
+    "desc": "Create patterns you can copy as pure CSS backgrounds.",
+    "engine": "image",
+    "params": {
+      "op": "css-pattern"
+    },
+    "cross": [
+      "images"
+    ]
+  },
+  {
+    "name": "CSS Playground",
+    "slug": "css-playground",
+    "category": "design",
+    "desc": "Try CSS live against sample HTML and see the result instantly.",
+    "engine": "playground",
+    "params": {
+      "lang": "css"
+    },
+    "cross": [
+      "developer"
+    ]
+  },
+  {
+    "name": "DPI & Print Size",
+    "slug": "dpi-print-size",
+    "category": "design",
+    "desc": "Relate pixel dimensions, print size and DPI for a printed image.",
+    "engine": "misc",
+    "params": {
+      "op": "dpi-print"
+    },
+    "cross": [
+      "utilities"
+    ]
+  },
+  {
+    "name": "Favicon Generator",
+    "slug": "favicon-generator",
+    "category": "design",
+    "desc": "Create favicon.ico, PNG favicons, Apple touch icons and PWA icons from a logo or letter.",
+    "engine": "image",
+    "params": {
+      "op": "favicon"
+    },
+    "cross": [
+      "developer",
+      "images"
+    ]
+  },
+  {
+    "name": "Font Pairing",
+    "slug": "font-pairing",
+    "category": "design",
+    "desc": "Try heading and body font combinations side by side.",
+    "engine": "cssgen",
+    "params": {
+      "kind": "font-pairing"
+    },
+    "cross": []
+  },
+  {
+    "name": "Font Preview",
+    "slug": "font-preview",
+    "category": "design",
+    "desc": "Preview local font files and type specimens in the browser.",
+    "engine": "custom",
+    "params": {
+      "note": "Previews uploaded font files with a type specimen and sample text."
+    },
+    "cross": []
+  },
+  {
+    "name": "Glassmorphism Generator",
+    "slug": "glassmorphism-generator",
+    "category": "design",
+    "desc": "Design frosted-glass cards with backdrop blur.",
+    "engine": "cssgen",
+    "params": {
+      "kind": "glass"
+    },
+    "cross": []
+  },
+  {
+    "name": "Golden Ratio Calculator",
+    "slug": "golden-ratio-calculator",
+    "category": "design",
+    "desc": "Split a size by the golden ratio and build a matching type scale.",
+    "engine": "converter",
+    "params": {
+      "table": "golden"
+    },
+    "cross": [
+      "developer",
+      "utilities"
+    ]
+  },
+  {
+    "name": "Gradient Generator",
+    "slug": "gradient-generator",
+    "category": "design",
+    "desc": "Design linear, radial and conic CSS gradients with a live preview.",
+    "engine": "cssgen",
+    "params": {
+      "kind": "gradient"
+    },
+    "cross": []
+  },
+  {
+    "name": "Letter / Emoji Favicon",
+    "slug": "letter-emoji-favicon",
+    "category": "design",
+    "desc": "Make a favicon from a letter, initials or an emoji.",
+    "engine": "image",
+    "params": {
+      "op": "letter-favicon"
+    },
+    "cross": [
+      "images"
+    ]
+  },
+  {
+    "name": "Mesh Gradient Generator",
+    "slug": "mesh-gradient-generator",
+    "category": "design",
+    "desc": "Create soft, blended gradients from several colours.",
+    "engine": "image",
+    "params": {
+      "op": "mesh-gradient"
+    },
+    "cross": [
+      "images"
+    ]
+  },
+  {
+    "name": "Neo-Brutalism Generator",
+    "slug": "neo-brutalism-generator",
+    "category": "design",
+    "desc": "Design bold UI with thick borders, hard shadows and tactile states.",
+    "engine": "cssgen",
+    "params": {
+      "kind": "brutal"
+    },
+    "cross": []
+  },
+  {
+    "name": "Neumorphism Generator",
+    "slug": "neumorphism-generator",
+    "category": "design",
+    "desc": "Design soft UI surfaces in flat, concave, convex and pressed styles.",
+    "engine": "cssgen",
+    "params": {
+      "kind": "neumo"
+    },
+    "cross": []
+  },
+  {
+    "name": "Noise Texture Generator",
+    "slug": "noise-texture-generator",
+    "category": "design",
+    "desc": "Generate grainy textures and download them as PNG.",
+    "engine": "image",
+    "params": {
+      "op": "noise-texture"
+    },
+    "cross": [
+      "images"
+    ]
+  },
+  {
+    "name": "Palette from Image",
+    "slug": "palette-from-image",
+    "category": "design",
+    "desc": "Turn a photo into a palette that is ready to use as CSS.",
+    "engine": "color",
+    "params": {
+      "op": "extractor"
+    },
+    "cross": [
+      "images"
+    ]
+  },
+  {
+    "name": "Palette Generator",
+    "slug": "palette-generator",
+    "category": "design",
+    "desc": "Build colour harmonies, shades, tints and full scales.",
+    "engine": "color",
+    "params": {
+      "op": "palette"
+    },
+    "cross": []
+  },
+  {
+    "name": "Pattern Generator",
+    "slug": "pattern-generator",
+    "category": "design",
+    "desc": "Build patterns with dots, grids, stripes, waves, checks and geometric shapes.",
+    "engine": "image",
+    "params": {
+      "op": "pattern"
+    },
+    "cross": [
+      "images"
+    ]
+  },
+  {
+    "name": "Placeholder Image Generator",
+    "slug": "placeholder-image-generator",
+    "category": "design",
+    "desc": "Create dummy images of any size as PNG, JPG, WebP or SVG.",
+    "engine": "image",
+    "params": {
+      "op": "placeholder"
+    },
+    "cross": [
+      "developer",
+      "images"
+    ]
+  },
+  {
+    "name": "px ⇄ rem / em Converter",
+    "slug": "px-rem-em-converter",
+    "category": "design",
+    "desc": "Convert pixel sizes to rem or em units and back for any root size.",
+    "engine": "converter",
+    "params": {
+      "table": "px-rem"
+    },
+    "cross": [
+      "developer",
+      "utilities"
+    ]
+  },
+  {
+    "name": "Responsive Font Calculator",
+    "slug": "responsive-font-calculator",
+    "category": "design",
+    "desc": "Work out a font size that scales with the viewport, expressed as clamp().",
+    "engine": "cssgen",
+    "params": {
+      "kind": "clamp"
+    },
+    "cross": []
+  },
+  {
+    "name": "Shadow Generator",
+    "slug": "shadow-generator",
+    "category": "design",
+    "desc": "Build layered CSS box shadows and preview them live.",
+    "engine": "cssgen",
+    "params": {
+      "kind": "shadow"
+    },
+    "cross": []
+  },
+  {
+    "name": "Spacing Calculator",
+    "slug": "spacing-calculator",
+    "category": "design",
+    "desc": "Convert px to rem and build spacing scales as CSS tokens.",
+    "engine": "cssgen",
+    "params": {
+      "kind": "spacing"
+    },
+    "cross": []
+  },
+  {
+    "name": "Sprite Sheet Generator",
+    "slug": "sprite-sheet-generator",
+    "category": "design",
+    "desc": "Pack icons or frames into one PNG, with CSS and JSON to use it.",
+    "engine": "image",
+    "params": {
+      "op": "sprite-sheet"
+    },
+    "cross": [
+      "developer",
+      "images"
+    ]
+  },
+  {
+    "name": "SVG Inspector",
+    "slug": "svg-inspector",
+    "category": "design",
+    "desc": "Inspect an SVG's viewBox, dimensions and elements, with a safety report.",
+    "engine": "custom",
+    "params": {
+      "note": "Reports an SVG's viewBox, size, element counts and risky elements."
+    },
+    "cross": []
+  },
+  {
+    "name": "SVG Optimizer",
+    "slug": "svg-optimizer",
+    "category": "design",
+    "desc": "Minify SVG files and strip out editor metadata.",
+    "engine": "custom",
+    "params": {
+      "note": "Minifies SVG markup and removes editor metadata and comments."
+    },
+    "cross": []
+  },
+  {
+    "name": "SVG to PNG",
+    "slug": "svg-to-png",
+    "category": "design",
+    "desc": "Rasterize an SVG file to PNG at any size.",
+    "engine": "image",
+    "params": {
+      "op": "svg-to-png"
+    },
+    "cross": [
+      "images"
+    ]
+  },
+  {
+    "name": "SVG Viewer",
+    "slug": "svg-viewer",
+    "category": "design",
+    "desc": "Preview and inspect SVG files safely in the browser.",
+    "engine": "image",
+    "params": {
+      "op": "viewer"
+    },
+    "cross": []
+  },
+  {
+    "name": "Text Shadow Generator",
+    "slug": "text-shadow-generator",
+    "category": "design",
+    "desc": "Create layered, 3D and neo-brutal text shadows.",
+    "engine": "cssgen",
+    "params": {
+      "kind": "text-shadow"
+    },
+    "cross": []
+  },
+  {
+    "name": "Type Scale",
+    "slug": "type-scale",
+    "category": "design",
+    "desc": "Create a modular typographic scale and export it as CSS.",
+    "engine": "cssgen",
+    "params": {
+      "kind": "type-scale"
+    },
+    "cross": []
+  },
+  {
+    "name": "Viewport Unit Calculator",
+    "slug": "viewport-unit-calculator",
+    "category": "design",
+    "desc": "Convert viewport units like vw and vh into pixels.",
+    "engine": "converter",
+    "params": {
+      "table": "viewport"
+    },
+    "cross": [
+      "developer",
+      "utilities"
+    ]
+  },
+  {
+    "name": "2FA Code Generator (TOTP)",
+    "slug": "2fa-code-generator-totp",
+    "category": "developer",
+    "desc": "Show the current authenticator code from a secret or setup link, and make a QR code for new setups.",
+    "engine": "misc",
+    "params": {
+      "op": "totp"
+    },
+    "cross": [
+      "security"
+    ]
+  },
+  {
+    "name": "App Icon Generator",
+    "slug": "app-icon-generator",
+    "category": "developer",
+    "desc": "Generate every iOS and Android launcher icon size from a single image.",
+    "engine": "image",
+    "params": {
+      "op": "app-icon"
+    },
+    "cross": [
+      "images"
+    ]
+  },
+  {
+    "name": "ASCII Table",
+    "slug": "ascii-table",
+    "category": "developer",
+    "desc": "See all 128 ASCII characters with their decimal, hex, octal and binary values.",
+    "engine": "reference",
+    "params": {
+      "kind": "ascii-table"
+    },
+    "cross": []
+  },
+  {
+    "name": "Axios Code Generator",
+    "slug": "axios-code-generator",
+    "category": "developer",
+    "desc": "Generate Axios request code for any HTTP request.",
+    "engine": "misc",
+    "params": {
+      "op": "axios-gen"
+    },
+    "cross": []
+  },
+  {
+    "name": "Base32 Encode / Decode",
+    "slug": "base32-encode-decode",
+    "category": "developer",
+    "desc": "Encode and decode RFC 4648 Base32, the format TOTP secrets use.",
+    "engine": "misc",
+    "params": {
+      "op": "base32"
+    },
+    "cross": []
+  },
+  {
+    "name": "Base64 Decoder",
+    "slug": "base64-decoder",
+    "category": "developer",
+    "desc": "Turn Base64 back into readable text or a downloadable file.",
+    "engine": "text2text",
+    "params": {
+      "fn": "base64-decode"
+    },
+    "cross": [
+      "security"
+    ]
+  },
+  {
+    "name": "Base64 Encoder",
+    "slug": "base64-encoder",
+    "category": "developer",
+    "desc": "Turn text or a file into Base64, including a data URL when needed.",
+    "engine": "text2text",
+    "params": {
+      "fn": "base64-encode"
+    },
+    "cross": [
+      "security"
+    ]
+  },
+  {
+    "name": "Browser Info",
+    "slug": "browser-info",
+    "category": "developer",
+    "desc": "Show this browser's screen, features and capabilities.",
+    "engine": "misc",
+    "params": {
+      "op": "browser-info"
+    },
+    "cross": []
+  },
+  {
+    "name": "camelCase",
+    "slug": "camelcase",
+    "category": "developer",
+    "desc": "Rewrite text in camelCase, with the first word lowercased.",
+    "engine": "text2text",
+    "params": {
+      "fn": "camel-case"
+    },
+    "cross": [
+      "text"
+    ]
+  },
+  {
+    "name": "chmod Calculator",
+    "slug": "chmod-calculator",
+    "category": "developer",
+    "desc": "Work out Unix permissions with checkboxes, octal, symbolic notation and umask.",
+    "engine": "misc",
+    "params": {
+      "op": "chmod"
+    },
+    "cross": []
+  },
+  {
+    "name": "CONSTANT_CASE",
+    "slug": "constant-case",
+    "category": "developer",
+    "desc": "Rewrite text in CONSTANT_CASE, with words joined by underscores.",
+    "engine": "text2text",
+    "params": {
+      "fn": "constant-case"
+    },
+    "cross": [
+      "text"
+    ]
+  },
+  {
+    "name": "Conventional Commit Builder",
+    "slug": "conventional-commit-builder",
+    "category": "developer",
+    "desc": "Compose well-formed commit messages with type, scope and breaking changes.",
+    "engine": "generator",
+    "params": {
+      "kind": "commit"
+    },
+    "cross": []
+  },
+  {
+    "name": "Cron Expression Helper",
+    "slug": "cron-expression-helper",
+    "category": "developer",
+    "desc": "Explain a cron schedule in plain words and preview its next runs.",
+    "engine": "misc",
+    "params": {
+      "op": "cron"
+    },
+    "cross": []
+  },
+  {
+    "name": "CSS Minifier",
+    "slug": "css-minifier",
+    "category": "developer",
+    "desc": "Shrink CSS safely, handling strings and comments correctly.",
+    "engine": "htmlcss",
+    "params": {
+      "op": "css-minify"
+    },
+    "cross": []
+  },
+  {
+    "name": "cURL Converter",
+    "slug": "curl-converter",
+    "category": "developer",
+    "desc": "Turn a cURL command into fetch, Axios, Python, Go or PHP code.",
+    "engine": "misc",
+    "params": {
+      "op": "curl-convert"
+    },
+    "cross": []
+  },
+  {
+    "name": "cURL Generator",
+    "slug": "curl-generator",
+    "category": "developer",
+    "desc": "Build a ready-to-run cURL command from a simple request form.",
+    "engine": "misc",
+    "params": {
+      "op": "curl-gen"
+    },
+    "cross": []
+  },
+  {
+    "name": "Diff Checker",
+    "slug": "diff-checker",
+    "category": "developer",
+    "desc": "Compare two texts side by side and highlight every added, removed or changed line.",
+    "engine": "textdiff",
+    "params": {},
+    "cross": []
+  },
+  {
+    "name": "dot.case",
+    "slug": "dot-case",
+    "category": "developer",
+    "desc": "Rewrite text in dot.case, with words joined by dots.",
+    "engine": "text2text",
+    "params": {
+      "fn": "dot-case"
+    },
+    "cross": [
+      "text"
+    ]
+  },
+  {
+    "name": "fetch() Code Generator",
+    "slug": "fetch-code-generator",
+    "category": "developer",
+    "desc": "Generate JavaScript fetch code for any HTTP request.",
+    "engine": "misc",
+    "params": {
+      "op": "fetch-gen"
+    },
+    "cross": []
+  },
+  {
+    "name": "File Hash / Checksum",
+    "slug": "file-hash-checksum",
+    "category": "developer",
+    "desc": "Compute SHA-256, SHA-384, SHA-512 or SHA-1 checksums for a file to confirm a download is intact.",
+    "engine": "file",
+    "params": {
+      "op": "hash"
+    },
+    "cross": [
+      "files",
+      "security"
+    ]
+  },
+  {
+    "name": "Git Branch Name Generator",
+    "slug": "git-branch-name-generator",
+    "category": "developer",
+    "desc": "Turn a ticket and description into a clean, consistent branch name.",
+    "engine": "generator",
+    "params": {
+      "kind": "branch"
+    },
+    "cross": []
+  },
+  {
+    "name": "Git Command Reference",
+    "slug": "git-command-reference",
+    "category": "developer",
+    "desc": "Find everyday git commands, including recipes for undoing mistakes.",
+    "engine": "reference",
+    "params": {
+      "kind": "git-commands"
+    },
+    "cross": []
+  },
+  {
+    "name": "GitHub URL Parser",
+    "slug": "github-url-parser",
+    "category": "developer",
+    "desc": "Pull owner, repo, branch and path from a GitHub URL and get raw, clone and ZIP links.",
+    "engine": "misc",
+    "params": {
+      "op": "github-url"
+    },
+    "cross": []
+  },
+  {
+    "name": "Gitignore Generator",
+    "slug": "gitignore-generator",
+    "category": "developer",
+    "desc": "Combine gitignore templates for languages, frameworks, IDEs and operating systems.",
+    "engine": "generator",
+    "params": {
+      "kind": "gitignore"
+    },
+    "cross": []
+  },
+  {
+    "name": "Hash Generator",
+    "slug": "hash-generator",
+    "category": "developer",
+    "desc": "Compute SHA-1, SHA-256, SHA-384, SHA-512 or HMAC digests for any text you paste in.",
+    "engine": "custom",
+    "params": {
+      "note": "Hash text with SHA-1/256/384/512 and HMAC."
+    },
+    "cross": [
+      "security"
+    ]
+  },
+  {
+    "name": "Hex Decoder",
+    "slug": "hex-decoder",
+    "category": "developer",
+    "desc": "Turn hexadecimal bytes back into readable text.",
+    "engine": "text2text",
+    "params": {
+      "fn": "hex-decode"
+    },
+    "cross": []
+  },
+  {
+    "name": "Hex Encoder",
+    "slug": "hex-encoder",
+    "category": "developer",
+    "desc": "Turn text into hexadecimal UTF-8 bytes.",
+    "engine": "text2text",
+    "params": {
+      "fn": "hex-encode"
+    },
+    "cross": []
+  },
+  {
+    "name": "Hex Viewer",
+    "slug": "hex-viewer",
+    "category": "developer",
+    "desc": "Inspect the raw bytes of any file in hex and ASCII, with search.",
+    "engine": "file",
+    "params": {
+      "op": "hex-viewer"
+    },
+    "cross": [
+      "files"
+    ]
+  },
+  {
+    "name": "HTML / CSS / JS Playground",
+    "slug": "html-css-js-playground",
+    "category": "developer",
+    "desc": "Write HTML, CSS and JavaScript and watch it run in a locked-down sandbox.",
+    "engine": "playground",
+    "params": {
+      "lang": "html"
+    },
+    "cross": []
+  },
+  {
+    "name": "HTML Decoder",
+    "slug": "html-decoder",
+    "category": "developer",
+    "desc": "Convert HTML entities back into the characters they represent.",
+    "engine": "text2text",
+    "params": {
+      "fn": "html-decode"
+    },
+    "cross": []
+  },
+  {
+    "name": "HTML Encoder",
+    "slug": "html-encoder",
+    "category": "developer",
+    "desc": "Escape text into HTML entities so it displays safely as code.",
+    "engine": "text2text",
+    "params": {
+      "fn": "html-encode"
+    },
+    "cross": []
+  },
+  {
+    "name": "HTML Formatter",
+    "slug": "html-formatter",
+    "category": "developer",
+    "desc": "Beautify HTML with consistent, readable indentation.",
+    "engine": "htmlcss",
+    "params": {
+      "op": "html-format"
+    },
+    "cross": []
+  },
+  {
+    "name": "HTML Minifier",
+    "slug": "html-minifier",
+    "category": "developer",
+    "desc": "Remove whitespace and comments to shrink HTML.",
+    "engine": "htmlcss",
+    "params": {
+      "op": "html-minify"
+    },
+    "cross": []
+  },
+  {
+    "name": "HTML to PDF",
+    "slug": "html-to-pdf",
+    "category": "developer",
+    "desc": "Print cleaned-up HTML to PDF using your browser's printing.",
+    "engine": "pdf",
+    "params": {
+      "op": "html-to-pdf"
+    },
+    "cross": [
+      "pdf"
+    ]
+  },
+  {
+    "name": "HTTP Client",
+    "slug": "http-client",
+    "category": "developer",
+    "desc": "Send GET, POST, PUT, PATCH and DELETE requests straight from the browser.",
+    "engine": "misc",
+    "params": {
+      "op": "http-client"
+    },
+    "cross": []
+  },
+  {
+    "name": "HTTP Headers Reference",
+    "slug": "http-headers-reference",
+    "category": "developer",
+    "desc": "Look up what common request and response headers do.",
+    "engine": "reference",
+    "params": {
+      "kind": "http-headers"
+    },
+    "cross": []
+  },
+  {
+    "name": "HTTP Status Codes",
+    "slug": "http-status-codes",
+    "category": "developer",
+    "desc": "Look up what every HTTP status code means and when to use it.",
+    "engine": "reference",
+    "params": {
+      "kind": "http-codes"
+    },
+    "cross": []
+  },
+  {
+    "name": "HTTPie Command Generator",
+    "slug": "httpie-command-generator",
+    "category": "developer",
+    "desc": "Generate HTTPie commands for any HTTP request.",
+    "engine": "misc",
+    "params": {
+      "op": "httpie-gen"
+    },
+    "cross": []
+  },
+  {
+    "name": "Image to Base64",
+    "slug": "image-to-base64",
+    "category": "developer",
+    "desc": "Encode an image as a Base64 data URI for use in HTML or CSS.",
+    "engine": "image",
+    "params": {
+      "op": "image-to-base64"
+    },
+    "cross": [
+      "images"
+    ]
+  },
+  {
+    "name": "IP Address Converter",
+    "slug": "ip-address-converter",
+    "category": "developer",
+    "desc": "Show an IPv4 address as an integer, hex, binary and IPv4-mapped IPv6.",
+    "engine": "misc",
+    "params": {
+      "op": "ip-convert"
+    },
+    "cross": []
+  },
+  {
+    "name": "IP Range to CIDR",
+    "slug": "ip-range-to-cidr",
+    "category": "developer",
+    "desc": "Find the smallest set of CIDR blocks covering an address range.",
+    "engine": "misc",
+    "params": {
+      "op": "ip-range"
+    },
+    "cross": []
+  },
+  {
+    "name": "IPv6 Calculator",
+    "slug": "ipv6-calculator",
+    "category": "developer",
+    "desc": "Compress, expand and analyse IPv6 addresses and prefixes.",
+    "engine": "misc",
+    "params": {
+      "op": "ipv6"
+    },
+    "cross": []
+  },
+  {
+    "name": "JavaScript Playground",
+    "slug": "javascript-playground",
+    "category": "developer",
+    "desc": "Run JavaScript with a console, without any network access.",
+    "engine": "playground",
+    "params": {
+      "lang": "js"
+    },
+    "cross": []
+  },
+  {
+    "name": "JWT Decoder",
+    "slug": "jwt-decoder",
+    "category": "developer",
+    "desc": "Decode a JWT to read its header and claims, and check an HMAC signature.",
+    "engine": "misc",
+    "params": {
+      "op": "jwt-decode"
+    },
+    "cross": [
+      "security"
+    ]
+  },
+  {
+    "name": "JWT Generator / Signer",
+    "slug": "jwt-generator-signer",
+    "category": "developer",
+    "desc": "Sign a JWT with HS256, RS256, PS256, ES256 or EdDSA and get a ready-to-send token.",
+    "engine": "misc",
+    "params": {
+      "op": "jwt-sign"
+    },
+    "cross": [
+      "security"
+    ]
+  },
+  {
+    "name": "kebab-case",
+    "slug": "kebab-case",
+    "category": "developer",
+    "desc": "Rewrite text in kebab-case, with words joined by hyphens.",
+    "engine": "text2text",
+    "params": {
+      "fn": "kebab-case"
+    },
+    "cross": [
+      "text"
+    ]
+  },
+  {
+    "name": "Key Pair Generator",
+    "slug": "key-pair-generator",
+    "category": "developer",
+    "desc": "Create Ed25519, RSA or ECDSA key pairs in OpenSSH, PEM or JWK format.",
+    "engine": "misc",
+    "params": {
+      "op": "keypair"
+    },
+    "cross": [
+      "security"
+    ]
+  },
+  {
+    "name": "Keyboard Inspector",
+    "slug": "keyboard-inspector",
+    "category": "developer",
+    "desc": "See the key, code and modifiers for any keypress, plus common app shortcuts.",
+    "engine": "misc",
+    "params": {
+      "op": "keyboard"
+    },
+    "cross": []
+  },
+  {
+    "name": "lowercase",
+    "slug": "lowercase",
+    "category": "developer",
+    "desc": "Rewrite text entirely in lowercase.",
+    "engine": "text2text",
+    "params": {
+      "fn": "lowercase"
+    },
+    "cross": [
+      "text"
+    ]
+  },
+  {
+    "name": "MIME Type Lookup",
+    "slug": "mime-type-lookup",
+    "category": "developer",
+    "desc": "Find the MIME type for a file extension, or the extension for a type.",
+    "engine": "reference",
+    "params": {
+      "kind": "mime-types"
+    },
+    "cross": [
+      "files"
+    ]
+  },
+  {
+    "name": "Mock JSON Generator",
+    "slug": "mock-json-generator",
+    "category": "developer",
+    "desc": "Generate synthetic JSON records from a schema.",
+    "engine": "generator",
+    "params": {
+      "kind": "mock",
+      "type": "json"
+    },
+    "cross": []
+  },
+  {
+    "name": "Morse Code Translator",
+    "slug": "morse-code-translator",
+    "category": "developer",
+    "desc": "Translate text to Morse code and Morse code back to text.",
+    "engine": "misc",
+    "params": {
+      "op": "morse"
+    },
+    "cross": []
+  },
+  {
+    "name": "Nano ID Generator",
+    "slug": "nano-id-generator",
+    "category": "developer",
+    "desc": "Create short, URL-safe random IDs with a custom alphabet.",
+    "engine": "generator",
+    "params": {
+      "kind": "nanoid"
+    },
+    "cross": []
+  },
+  {
+    "name": "Number Base Converter",
+    "slug": "number-base-converter",
+    "category": "developer",
+    "desc": "Convert numbers between binary, octal, decimal, hex and any base from 2 to 36.",
+    "engine": "converter",
+    "params": {
+      "table": "base"
+    },
+    "cross": [
+      "security",
+      "utilities"
+    ]
+  },
+  {
+    "name": "Open Graph Image (1200×630)",
+    "slug": "open-graph-image-1200x630",
+    "category": "developer",
+    "desc": "Build the preview image that appears when someone shares a page or article link.",
+    "engine": "image",
+    "params": {
+      "op": "og-image"
+    },
+    "cross": [
+      "social"
+    ]
+  },
+  {
+    "name": "PascalCase",
+    "slug": "pascalcase",
+    "category": "developer",
+    "desc": "Rewrite text in PascalCase, with every word capitalised.",
+    "engine": "text2text",
+    "params": {
+      "fn": "pascal-case"
+    },
+    "cross": [
+      "text"
+    ]
+  },
+  {
+    "name": "path/case",
+    "slug": "path-case",
+    "category": "developer",
+    "desc": "Rewrite text in path/case, with words joined by slashes.",
+    "engine": "text2text",
+    "params": {
+      "fn": "path-case"
+    },
+    "cross": [
+      "text"
+    ]
+  },
+  {
+    "name": "Query String Builder",
+    "slug": "query-string-builder",
+    "category": "developer",
+    "desc": "Assemble a properly encoded query string from key-value pairs.",
+    "engine": "misc",
+    "params": {
+      "op": "query-builder"
+    },
+    "cross": []
+  },
+  {
+    "name": "Query String Parser",
+    "slug": "query-string-parser",
+    "category": "developer",
+    "desc": "List every parameter in a URL, decoded and easy to read.",
+    "engine": "misc",
+    "params": {
+      "op": "query-parser"
+    },
+    "cross": []
+  },
+  {
+    "name": "Random String Generator",
+    "slug": "random-string-generator",
+    "category": "developer",
+    "desc": "Generate a random string using exactly the characters you allow.",
+    "engine": "generator",
+    "params": {
+      "kind": "random-string"
+    },
+    "cross": [
+      "security"
+    ]
+  },
+  {
+    "name": "Regex Escape",
+    "slug": "regex-escape",
+    "category": "developer",
+    "desc": "Escape special characters so text matches literally in a pattern.",
+    "engine": "custom",
+    "params": {
+      "note": "Escape regex special characters in plain text."
+    },
+    "cross": []
+  },
+  {
+    "name": "Regex Match Extractor",
+    "slug": "regex-match-extractor",
+    "category": "developer",
+    "desc": "Pull every match and capture group from text into a list.",
+    "engine": "custom",
+    "params": {
+      "note": "List every regex match and capture group."
+    },
+    "cross": []
+  },
+  {
+    "name": "Regex Patterns",
+    "slug": "regex-patterns",
+    "category": "developer",
+    "desc": "Browse a library of ready-made patterns for common formats like emails and dates.",
+    "engine": "misc",
+    "params": {
+      "op": "regex-patterns"
+    },
+    "cross": []
+  },
+  {
+    "name": "Regex Splitter",
+    "slug": "regex-splitter",
+    "category": "developer",
+    "desc": "Split text wherever a regular expression matches.",
+    "engine": "custom",
+    "params": {
+      "note": "Split text on a regular expression."
+    },
+    "cross": []
+  },
+  {
+    "name": "Regex Tester",
+    "slug": "regex-tester",
+    "category": "developer",
+    "desc": "Test a pattern against sample text and inspect matches, groups and replacements live.",
+    "engine": "misc",
+    "params": {
+      "op": "regex"
+    },
+    "cross": []
+  },
+  {
+    "name": "ROT13",
+    "slug": "rot13",
+    "category": "developer",
+    "desc": "Rotate every letter by thirteen places, the classic simple cipher.",
+    "engine": "text2text",
+    "params": {
+      "fn": "rot13"
+    },
+    "cross": []
+  },
+  {
+    "name": "RSA Key Generator",
+    "slug": "rsa-key-generator",
+    "category": "developer",
+    "desc": "Generate RSA keys from 2048 to 4096 bits in PEM format for signing and encryption.",
+    "engine": "misc",
+    "params": {
+      "op": "keypair"
+    },
+    "cross": [
+      "security"
+    ]
+  },
+  {
+    "name": "Secret Key Generator",
+    "slug": "secret-key-generator",
+    "category": "developer",
+    "desc": "Produce a 256-bit secret key shown as hex, Base64 or Base64URL.",
+    "engine": "generator",
+    "params": {
+      "kind": "secret-key"
+    },
+    "cross": [
+      "security"
+    ]
+  },
+  {
+    "name": "SemVer Calculator",
+    "slug": "semver-calculator",
+    "category": "developer",
+    "desc": "Parse, compare and bump semantic versions and check npm ranges.",
+    "engine": "misc",
+    "params": {
+      "op": "semver"
+    },
+    "cross": []
+  },
+  {
+    "name": "SemVer Parser",
+    "slug": "semver-parser",
+    "category": "developer",
+    "desc": "Break a version into major, minor, patch, pre-release and build parts.",
+    "engine": "misc",
+    "params": {
+      "op": "semver"
+    },
+    "cross": []
+  },
+  {
+    "name": "Sentence case",
+    "slug": "sentence-case",
+    "category": "developer",
+    "desc": "Capitalise only the first letter of each sentence.",
+    "engine": "text2text",
+    "params": {
+      "fn": "sentence-case"
+    },
+    "cross": [
+      "text"
+    ]
+  },
+  {
+    "name": "Slug Generator",
+    "slug": "slug-generator",
+    "category": "developer",
+    "desc": "Turn a title into a clean, URL-friendly slug.",
+    "engine": "text2text",
+    "params": {
+      "fn": "slug"
+    },
+    "cross": [
+      "text"
+    ]
+  },
+  {
+    "name": "snake_case",
+    "slug": "snake-case",
+    "category": "developer",
+    "desc": "Rewrite text in snake_case, with words joined by underscores.",
+    "engine": "text2text",
+    "params": {
+      "fn": "snake-case"
+    },
+    "cross": [
+      "text"
+    ]
+  },
+  {
+    "name": "SQL Formatter",
+    "slug": "sql-formatter",
+    "category": "developer",
+    "desc": "Reformat SQL with clean indentation and highlighting for many dialects.",
+    "engine": "sql",
+    "params": {
+      "op": "format"
+    },
+    "cross": []
+  },
+  {
+    "name": "SQL IN Clause Generator",
+    "slug": "sql-in-clause-generator",
+    "category": "developer",
+    "desc": "Turn a list of values into a ready-to-paste SQL IN clause.",
+    "engine": "sql",
+    "params": {
+      "op": "in-clause"
+    },
+    "cross": []
+  },
+  {
+    "name": "SQL INSERT Generator",
+    "slug": "sql-insert-generator",
+    "category": "developer",
+    "desc": "Generate batch INSERT statements for PostgreSQL, MySQL, SQLite and SQL Server.",
+    "engine": "sql",
+    "params": {
+      "op": "insert"
+    },
+    "cross": []
+  },
+  {
+    "name": "SQL Minifier",
+    "slug": "sql-minifier",
+    "category": "developer",
+    "desc": "Squeeze SQL down to a single compact line.",
+    "engine": "sql",
+    "params": {
+      "op": "minify"
+    },
+    "cross": []
+  },
+  {
+    "name": "SSH Key Generator",
+    "slug": "ssh-key-generator",
+    "category": "developer",
+    "desc": "Make an SSH key pair ready to drop into your .ssh folder and onto GitHub.",
+    "engine": "misc",
+    "params": {
+      "op": "keypair"
+    },
+    "cross": [
+      "security"
+    ]
+  },
+  {
+    "name": "Subnet / CIDR Calculator",
+    "slug": "subnet-cidr-calculator",
+    "category": "developer",
+    "desc": "Work out network, broadcast, host range and mask for any IPv4 CIDR.",
+    "engine": "misc",
+    "params": {
+      "op": "subnet"
+    },
+    "cross": []
+  },
+  {
+    "name": "Subnet Splitter",
+    "slug": "subnet-splitter",
+    "category": "developer",
+    "desc": "Divide a network into equal smaller subnets.",
+    "engine": "misc",
+    "params": {
+      "op": "subnet-split"
+    },
+    "cross": []
+  },
+  {
+    "name": "Text ⇄ ASCII Codes",
+    "slug": "text-ascii-codes",
+    "category": "developer",
+    "desc": "Convert characters to decimal byte values and back again.",
+    "engine": "text2text",
+    "params": {
+      "fn": "ascii-encode"
+    },
+    "cross": []
+  },
+  {
+    "name": "Text ⇄ Binary",
+    "slug": "text-binary",
+    "category": "developer",
+    "desc": "Convert text to 8-bit binary and binary back to text.",
+    "engine": "text2text",
+    "params": {
+      "fn": "binary-encode"
+    },
+    "cross": []
+  },
+  {
+    "name": "Text ⇄ Octal",
+    "slug": "text-octal",
+    "category": "developer",
+    "desc": "Convert characters to octal byte values.",
+    "engine": "text2text",
+    "params": {
+      "fn": "octal-encode"
+    },
+    "cross": []
+  },
+  {
+    "name": "Text ⇄ Unicode Code Points",
+    "slug": "text-unicode-code-points",
+    "category": "developer",
+    "desc": "Show every character in U+0041 style code point notation.",
+    "engine": "text2text",
+    "params": {
+      "fn": "codepoints"
+    },
+    "cross": []
+  },
+  {
+    "name": "Timestamp Converter",
+    "slug": "timestamp-converter",
+    "category": "developer",
+    "desc": "Switch a moment between Unix seconds, ISO dates and different time zones.",
+    "engine": "converter",
+    "params": {
+      "table": "timestamp"
+    },
+    "cross": [
+      "utilities"
+    ]
+  },
+  {
+    "name": "Title Case",
+    "slug": "title-case",
+    "category": "developer",
+    "desc": "Capitalise the first letter of every word in your text.",
+    "engine": "text2text",
+    "params": {
+      "fn": "title-case"
+    },
+    "cross": [
+      "text"
+    ]
+  },
+  {
+    "name": "Unicode Character Inspector",
+    "slug": "unicode-character-inspector",
+    "category": "developer",
+    "desc": "Look up the code point, UTF-8 and UTF-16 bytes and type of each character.",
+    "engine": "misc",
+    "params": {
+      "op": "unicode-inspector"
+    },
+    "cross": [
+      "text"
+    ]
+  },
+  {
+    "name": "Unicode Escape Converter",
+    "slug": "unicode-escape-converter",
+    "category": "developer",
+    "desc": "Swap text with backslash-u escapes and code points in either direction.",
+    "engine": "text2text",
+    "params": {
+      "fn": "unicode-escape"
+    },
+    "cross": []
+  },
+  {
+    "name": "Unix Timestamp",
+    "slug": "unix-timestamp",
+    "category": "developer",
+    "desc": "See the current epoch time and turn it into a readable date and time.",
+    "engine": "converter",
+    "params": {
+      "table": "timestamp"
+    },
+    "cross": [
+      "utilities"
+    ]
+  },
+  {
+    "name": "UPPERCASE",
+    "slug": "uppercase",
+    "category": "developer",
+    "desc": "Rewrite text entirely in uppercase.",
+    "engine": "text2text",
+    "params": {
+      "fn": "uppercase"
+    },
+    "cross": [
+      "text"
+    ]
+  },
+  {
+    "name": "URL Cleaner",
+    "slug": "url-cleaner",
+    "category": "developer",
+    "desc": "Paste a messy link and get back a tidy version with tracking parameters stripped out.",
+    "engine": "misc",
+    "params": {
+      "op": "url-cleaner"
+    },
+    "cross": [
+      "security",
+      "social"
+    ]
+  },
+  {
+    "name": "URL Decoder",
+    "slug": "url-decoder",
+    "category": "developer",
+    "desc": "Decode percent-encoded URLs and parameters back to plain text.",
+    "engine": "text2text",
+    "params": {
+      "fn": "url-decode"
+    },
+    "cross": []
+  },
+  {
+    "name": "URL Encoder",
+    "slug": "url-encoder",
+    "category": "developer",
+    "desc": "Percent-encode text and break query strings into their parts.",
+    "engine": "text2text",
+    "params": {
+      "fn": "url-encode"
+    },
+    "cross": []
+  },
+  {
+    "name": "URL Parser",
+    "slug": "url-parser",
+    "category": "developer",
+    "desc": "Split a URL into its protocol, host, path, query and fragment.",
+    "engine": "misc",
+    "params": {
+      "op": "url-parser"
+    },
+    "cross": []
+  },
+  {
+    "name": "User-Agent Inspector",
+    "slug": "user-agent-inspector",
+    "category": "developer",
+    "desc": "Parse a user-agent string into browser, engine, operating system and device.",
+    "engine": "misc",
+    "params": {
+      "op": "user-agent"
+    },
+    "cross": []
+  },
+  {
+    "name": "UTM Cleaner",
+    "slug": "utm-cleaner",
+    "category": "developer",
+    "desc": "Remove UTM campaign parameters from a link while keeping the rest intact.",
+    "engine": "misc",
+    "params": {
+      "op": "url-cleaner"
+    },
+    "cross": []
+  },
+  {
+    "name": "UUID Generator",
+    "slug": "uuid-generator",
+    "category": "developer",
+    "desc": "Generate a random UUID v4, or a time-ordered v7 identifier for database rows.",
+    "engine": "generator",
+    "params": {
+      "kind": "uuid",
+      "version": "v4"
+    },
+    "cross": [
+      "security"
+    ]
+  },
+  {
+    "name": "Whitespace Visualizer",
+    "slug": "whitespace-visualizer",
+    "category": "developer",
+    "desc": "Make tabs, non-breaking spaces and other invisible characters visible.",
+    "engine": "text2text",
+    "params": {
+      "fn": "whitespace-visualize"
+    },
+    "cross": [
+      "text"
+    ]
+  },
+  {
+    "name": "XML Formatter",
+    "slug": "xml-formatter",
+    "category": "developer",
+    "desc": "Pretty-print or minify XML and check that it is well formed.",
+    "engine": "xml",
+    "params": {
+      "op": "format"
+    },
+    "cross": []
+  },
+  {
+    "name": "XML Validator",
+    "slug": "xml-validator",
+    "category": "developer",
+    "desc": "Verify that an XML document is well formed and flag any errors.",
+    "engine": "xml",
+    "params": {
+      "op": "validate"
+    },
+    "cross": []
+  },
+  {
+    "name": "YAML Formatter",
+    "slug": "yaml-formatter",
+    "category": "developer",
+    "desc": "Check YAML for errors, tidy it up and turn it into JSON.",
+    "engine": "yaml",
+    "params": {
+      "op": "format"
+    },
+    "cross": []
+  },
+  {
+    "name": "Archive Browser",
+    "slug": "archive-browser",
+    "category": "files",
+    "desc": "Look inside ZIP archives without extracting them.",
+    "engine": "file",
+    "params": {
+      "op": "archive-browser"
+    },
+    "cross": []
+  },
+  {
+    "name": "Batch Rename",
+    "slug": "batch-rename",
+    "category": "files",
+    "desc": "Rename many files with patterns, then download them as a ZIP.",
+    "engine": "file",
+    "params": {
+      "op": "batch-rename"
+    },
+    "cross": []
+  },
+  {
+    "name": "Decrypt File",
+    "slug": "decrypt-file",
+    "category": "files",
+    "desc": "Open a file that was locked with the matching Encrypt File tool.",
+    "engine": "file",
+    "params": {
+      "op": "decrypt"
+    },
+    "cross": [
+      "security"
+    ]
+  },
+  {
+    "name": "Duplicate File Finder",
+    "slug": "duplicate-file-finder",
+    "category": "files",
+    "desc": "Find identical files by comparing their content hashes.",
+    "engine": "file",
+    "params": {
+      "op": "dup-finder"
+    },
+    "cross": []
+  },
+  {
+    "name": "Encrypt File",
+    "slug": "encrypt-file",
+    "category": "files",
+    "desc": "Lock any file behind a password so only someone with the password can open it.",
+    "engine": "file",
+    "params": {
+      "op": "encrypt"
+    },
+    "cross": [
+      "security"
+    ]
+  },
+  {
+    "name": "File Compare",
+    "slug": "file-compare",
+    "category": "files",
+    "desc": "Check whether two files are byte-for-byte identical.",
+    "engine": "file",
+    "params": {
+      "op": "file-compare"
+    },
+    "cross": []
+  },
+  {
+    "name": "File Inspector",
+    "slug": "file-inspector",
+    "category": "files",
+    "desc": "Inspect any file for its type, signature, metadata and raw hex contents.",
+    "engine": "file",
+    "params": {
+      "op": "inspector"
+    },
+    "cross": [
+      "security"
+    ]
+  },
+  {
+    "name": "File Size Analyzer",
+    "slug": "file-size-analyzer",
+    "category": "files",
+    "desc": "See which files take up the most space in a folder.",
+    "engine": "file",
+    "params": {
+      "op": "size-analyzer"
+    },
+    "cross": []
+  },
+  {
+    "name": "File Type Detector",
+    "slug": "file-type-detector",
+    "category": "files",
+    "desc": "Identify a file by its contents rather than its extension.",
+    "engine": "file",
+    "params": {
+      "op": "type-detect"
+    },
+    "cross": []
+  },
+  {
+    "name": "Folder Overview",
+    "slug": "folder-overview",
+    "category": "files",
+    "desc": "Count the files in a dropped folder, grouped by type.",
+    "engine": "file",
+    "params": {
+      "op": "folder-overview"
+    },
+    "cross": []
+  },
+  {
+    "name": "ZIP Creator",
+    "slug": "zip-creator",
+    "category": "files",
+    "desc": "Bundle files and folders into a single ZIP archive.",
+    "engine": "file",
+    "params": {
+      "op": "zip-create"
+    },
+    "cross": []
+  },
+  {
+    "name": "ZIP Extractor",
+    "slug": "zip-extractor",
+    "category": "files",
+    "desc": "Browse inside a ZIP and extract only the files you want.",
+    "engine": "file",
+    "params": {
+      "op": "zip-extract"
+    },
+    "cross": []
+  },
+  {
+    "name": "Add Border & Frame",
+    "slug": "add-border-frame",
+    "category": "images",
+    "desc": "Add borders, padding, shadows and a background around a photo.",
+    "engine": "image",
+    "params": {
+      "op": "border-frame"
+    },
+    "cross": []
+  },
+  {
+    "name": "Add Caption to Image",
+    "slug": "add-caption-to-image",
+    "category": "images",
+    "desc": "Place a neat caption bar above or below a photo without covering the picture itself.",
+    "engine": "image",
+    "params": {
+      "op": "caption"
+    },
+    "cross": [
+      "social"
+    ]
+  },
+  {
+    "name": "Add Text to Image",
+    "slug": "add-text-to-image",
+    "category": "images",
+    "desc": "Place styled text with outline, font and position on a photo.",
+    "engine": "image",
+    "params": {
+      "op": "add-text"
+    },
+    "cross": []
+  },
+  {
+    "name": "AVIF to JPG",
+    "slug": "avif-to-jpg",
+    "category": "images",
+    "desc": "Convert AVIF images to JPG, one file or many.",
+    "engine": "image",
+    "params": {
+      "format": "jpeg",
+      "from": "avif",
+      "op": "convert"
+    },
+    "cross": []
+  },
+  {
+    "name": "AVIF to PNG",
+    "slug": "avif-to-png",
+    "category": "images",
+    "desc": "Convert AVIF images to PNG, one file or many.",
+    "engine": "image",
+    "params": {
+      "format": "png",
+      "from": "avif",
+      "op": "convert"
+    },
+    "cross": []
+  },
+  {
+    "name": "Batch Compressor",
+    "slug": "batch-compressor",
+    "category": "images",
+    "desc": "Compress an entire folder of images together.",
+    "engine": "image",
+    "params": {
+      "op": "batch-compress"
+    },
+    "cross": []
+  },
+  {
+    "name": "Batch Converter",
+    "slug": "batch-converter",
+    "category": "images",
+    "desc": "Convert many images to a single format in one go.",
+    "engine": "image",
+    "params": {
+      "op": "batch-convert"
+    },
+    "cross": []
+  },
+  {
+    "name": "Batch Crop to Ratio",
+    "slug": "batch-crop-to-ratio",
+    "category": "images",
+    "desc": "Crop many images to ratios like 1:1, 4:5 or 16:9 at once.",
+    "engine": "image",
+    "params": {
+      "batch": true,
+      "op": "crop"
+    },
+    "cross": []
+  },
+  {
+    "name": "Batch Image Processor",
+    "slug": "batch-image-processor",
+    "category": "images",
+    "desc": "Resize, convert and compress many images, then download them as a ZIP.",
+    "engine": "image",
+    "params": {
+      "op": "batch-process"
+    },
+    "cross": [
+      "files"
+    ]
+  },
+  {
+    "name": "Batch Resize",
+    "slug": "batch-resize",
+    "category": "images",
+    "desc": "Resize a whole batch of images to the same dimensions at once.",
+    "engine": "image",
+    "params": {
+      "op": "batch-resize"
+    },
+    "cross": []
+  },
+  {
+    "name": "Batch Rotate",
+    "slug": "batch-rotate",
+    "category": "images",
+    "desc": "Rotate or flip many images in one batch.",
+    "engine": "image",
+    "params": {
+      "batch": true,
+      "op": "rotate"
+    },
+    "cross": []
+  },
+  {
+    "name": "Black & White Threshold",
+    "slug": "black-white-threshold",
+    "category": "images",
+    "desc": "Convert an image to pure black and white with an adjustable cutoff.",
+    "engine": "image",
+    "params": {
+      "op": "threshold"
+    },
+    "cross": []
+  },
+  {
+    "name": "Blur & Redact",
+    "slug": "blur-redact",
+    "category": "images",
+    "desc": "Blur out faces, names and numbers in an image before sharing it with others.",
+    "engine": "image",
+    "params": {
+      "op": "blur-redact"
+    },
+    "cross": [
+      "security"
+    ]
+  },
+  {
+    "name": "Blur Image",
+    "slug": "blur-image",
+    "category": "images",
+    "desc": "Soften a whole image with blur, handy for backgrounds.",
+    "engine": "image",
+    "params": {
+      "op": "blur-all"
+    },
+    "cross": []
+  },
+  {
+    "name": "BMP to PNG",
+    "slug": "bmp-to-png",
+    "category": "images",
+    "desc": "Convert BMP images to PNG, one file or many.",
+    "engine": "image",
+    "params": {
+      "format": "png",
+      "from": "bmp",
+      "op": "convert"
+    },
+    "cross": []
+  },
+  {
+    "name": "Browser Mockup",
+    "slug": "browser-mockup",
+    "category": "images",
+    "desc": "Place a screenshot inside a browser window frame.",
+    "engine": "image",
+    "params": {
+      "frame": "browser",
+      "op": "mockup"
+    },
+    "cross": []
+  },
+  {
+    "name": "Circle Crop",
+    "slug": "circle-crop",
+    "category": "images",
+    "desc": "Crop an image into a circle for avatars and profile pictures.",
+    "engine": "image",
+    "params": {
+      "op": "circle-crop"
+    },
+    "cross": []
+  },
+  {
+    "name": "Color Blindness Check (Image)",
+    "slug": "color-blindness-check-image",
+    "category": "images",
+    "desc": "Preview how a screenshot or chart looks under four types of color blindness.",
+    "engine": "misc",
+    "params": {
+      "op": "color-blind-check"
+    },
+    "cross": []
+  },
+  {
+    "name": "Colorize Image",
+    "slug": "colorize-image",
+    "category": "images",
+    "desc": "Tint an entire image with a single color.",
+    "engine": "image",
+    "params": {
+      "op": "colorize"
+    },
+    "cross": []
+  },
+  {
+    "name": "Contact Sheet",
+    "slug": "contact-sheet",
+    "category": "images",
+    "desc": "Arrange many images into a captioned grid on one page.",
+    "engine": "image",
+    "params": {
+      "op": "contact-sheet"
+    },
+    "cross": [
+      "files"
+    ]
+  },
+  {
+    "name": "Duotone Effect",
+    "slug": "duotone-effect",
+    "category": "images",
+    "desc": "Map an image's shadows and highlights onto two chosen colors.",
+    "engine": "image",
+    "params": {
+      "op": "duotone"
+    },
+    "cross": []
+  },
+  {
+    "name": "Edge Detection",
+    "slug": "edge-detection",
+    "category": "images",
+    "desc": "Trace an image's outlines with Sobel edge detection.",
+    "engine": "image",
+    "params": {
+      "op": "edge-detect"
+    },
+    "cross": []
+  },
+  {
+    "name": "Emboss Effect",
+    "slug": "emboss-effect",
+    "category": "images",
+    "desc": "Give an image a raised, carved relief look.",
+    "engine": "image",
+    "params": {
+      "op": "emboss"
+    },
+    "cross": []
+  },
+  {
+    "name": "Extract PDF Images",
+    "slug": "extract-pdf-images",
+    "category": "images",
+    "desc": "Save the pictures stored inside a PDF as separate files.",
+    "engine": "image",
+    "params": {
+      "op": "pdf-images"
+    },
+    "cross": [
+      "pdf"
+    ]
+  },
+  {
+    "name": "Film Grain",
+    "slug": "film-grain",
+    "category": "images",
+    "desc": "Add analog-style grain and noise to a photo.",
+    "engine": "image",
+    "params": {
+      "op": "grain"
+    },
+    "cross": []
+  },
+  {
+    "name": "Gamma Correction",
+    "slug": "gamma-correction",
+    "category": "images",
+    "desc": "Brighten or darken an image's midtones.",
+    "engine": "image",
+    "params": {
+      "op": "gamma"
+    },
+    "cross": []
+  },
+  {
+    "name": "GIF Frame Extractor",
+    "slug": "gif-frame-extractor",
+    "category": "images",
+    "desc": "Split an animated GIF apart into its individual frames as separate images.",
+    "engine": "image",
+    "params": {
+      "op": "gif-frames"
+    },
+    "cross": [
+      "media"
+    ]
+  },
+  {
+    "name": "GIF Maker",
+    "slug": "gif-maker",
+    "category": "images",
+    "desc": "Turn a sequence of images into a looping animated GIF.",
+    "engine": "image",
+    "params": {
+      "op": "gif-maker"
+    },
+    "cross": [
+      "media"
+    ]
+  },
+  {
+    "name": "GIF to PNG",
+    "slug": "gif-to-png",
+    "category": "images",
+    "desc": "Convert GIF images to PNG, one file or many.",
+    "engine": "image",
+    "params": {
+      "format": "png",
+      "from": "gif",
+      "op": "convert"
+    },
+    "cross": []
+  },
+  {
+    "name": "Grayscale Image",
+    "slug": "grayscale-image",
+    "category": "images",
+    "desc": "Turn a color photo into black and white.",
+    "engine": "image",
+    "params": {
+      "op": "grayscale"
+    },
+    "cross": []
+  },
+  {
+    "name": "Green Screen Remover",
+    "slug": "green-screen-remover",
+    "category": "images",
+    "desc": "Remove green or blue backgrounds with chroma-keying and spill suppression.",
+    "engine": "image",
+    "params": {
+      "op": "green-screen"
+    },
+    "cross": []
+  },
+  {
+    "name": "Halftone Generator",
+    "slug": "halftone-generator",
+    "category": "images",
+    "desc": "Render an image as comic-style halftone dot screens.",
+    "engine": "image",
+    "params": {
+      "op": "halftone"
+    },
+    "cross": []
+  },
+  {
+    "name": "Hue Shift",
+    "slug": "hue-shift",
+    "category": "images",
+    "desc": "Rotate every color in an image around the color wheel.",
+    "engine": "image",
+    "params": {
+      "op": "hue-shift"
+    },
+    "cross": []
+  },
+  {
+    "name": "Image Combiner",
+    "slug": "image-combiner",
+    "category": "images",
+    "desc": "Join several images side by side or stacked vertically.",
+    "engine": "image",
+    "params": {
+      "op": "combiner"
+    },
+    "cross": []
+  },
+  {
+    "name": "Image Compare",
+    "slug": "image-compare",
+    "category": "images",
+    "desc": "Compare two images side by side with a slider or difference view.",
+    "engine": "image",
+    "params": {
+      "op": "compare"
+    },
+    "cross": []
+  },
+  {
+    "name": "Image Compressor",
+    "slug": "image-compressor",
+    "category": "images",
+    "desc": "Shrink image files while previewing quality live before you download.",
+    "engine": "image",
+    "params": {
+      "op": "compress"
+    },
+    "cross": []
+  },
+  {
+    "name": "Image Converter",
+    "slug": "image-converter",
+    "category": "images",
+    "desc": "Switch images between PNG, JPEG, WebP and AVIF formats.",
+    "engine": "image",
+    "params": {
+      "op": "convert"
+    },
+    "cross": []
+  },
+  {
+    "name": "Image Cropper",
+    "slug": "image-cropper",
+    "category": "images",
+    "desc": "Trim an image to any aspect ratio and export the result.",
+    "engine": "image",
+    "params": {
+      "op": "crop"
+    },
+    "cross": []
+  },
+  {
+    "name": "Image Dimensions",
+    "slug": "image-dimensions",
+    "category": "images",
+    "desc": "Check an image's width, height, aspect ratio and megapixel count.",
+    "engine": "image",
+    "params": {
+      "op": "metadata"
+    },
+    "cross": []
+  },
+  {
+    "name": "Image Effects",
+    "slug": "image-effects",
+    "category": "images",
+    "desc": "Apply 21 creative effects including duotone, halftone, sketch and emboss.",
+    "engine": "image",
+    "params": {
+      "op": "filters"
+    },
+    "cross": []
+  },
+  {
+    "name": "Image Filters",
+    "slug": "image-filters",
+    "category": "images",
+    "desc": "Give photos film-inspired looks like Noir, Warm and Matte.",
+    "engine": "image",
+    "params": {
+      "op": "filters"
+    },
+    "cross": []
+  },
+  {
+    "name": "Image Flipper",
+    "slug": "image-flipper",
+    "category": "images",
+    "desc": "Mirror an image horizontally or vertically.",
+    "engine": "image",
+    "params": {
+      "op": "rotate"
+    },
+    "cross": []
+  },
+  {
+    "name": "Image Metadata",
+    "slug": "image-metadata",
+    "category": "images",
+    "desc": "Read an image's EXIF data, camera settings, GPS location and dimensions.",
+    "engine": "image",
+    "params": {
+      "op": "metadata"
+    },
+    "cross": [
+      "security"
+    ]
+  },
+  {
+    "name": "Image Optimizer",
+    "slug": "image-optimizer",
+    "category": "images",
+    "desc": "Optimize images for the web in one click with smart WebP output.",
+    "engine": "image",
+    "params": {
+      "op": "optimize"
+    },
+    "cross": []
+  },
+  {
+    "name": "Image Resizer",
+    "slug": "image-resizer",
+    "category": "images",
+    "desc": "Change an image's dimensions by pixels or percentage while keeping its proportions.",
+    "engine": "image",
+    "params": {
+      "op": "resize"
+    },
+    "cross": []
+  },
+  {
+    "name": "Image Rotator",
+    "slug": "image-rotator",
+    "category": "images",
+    "desc": "Rotate, flip or straighten an image to fix its orientation.",
+    "engine": "image",
+    "params": {
+      "op": "rotate"
+    },
+    "cross": []
+  },
+  {
+    "name": "Image Splitter",
+    "slug": "image-splitter",
+    "category": "images",
+    "desc": "Slice an image into a grid of equal tiles.",
+    "engine": "image",
+    "params": {
+      "op": "splitter"
+    },
+    "cross": []
+  },
+  {
+    "name": "Image to ASCII Art",
+    "slug": "image-to-ascii-art",
+    "category": "images",
+    "desc": "Turn an image into text art, as plain characters, Unicode blocks or coloured HTML.",
+    "engine": "image",
+    "params": {
+      "op": "ascii"
+    },
+    "cross": [
+      "text"
+    ]
+  },
+  {
+    "name": "Image to ICO",
+    "slug": "image-to-ico",
+    "category": "images",
+    "desc": "Convert PNG, JPG or SVG images into a multi-size .ico file.",
+    "engine": "image",
+    "params": {
+      "op": "image-to-ico"
+    },
+    "cross": []
+  },
+  {
+    "name": "Image Viewer",
+    "slug": "image-viewer",
+    "category": "images",
+    "desc": "Browse images with zoom, pan and flip using the keyboard.",
+    "engine": "image",
+    "params": {
+      "op": "viewer"
+    },
+    "cross": []
+  },
+  {
+    "name": "Image Watermark",
+    "slug": "image-watermark",
+    "category": "images",
+    "desc": "Stamp text across one image or a whole batch of them.",
+    "engine": "image",
+    "params": {
+      "op": "watermark"
+    },
+    "cross": []
+  },
+  {
+    "name": "Images to PDF",
+    "slug": "images-to-pdf",
+    "category": "images",
+    "desc": "Turn a set of pictures into one combined PDF document.",
+    "engine": "image",
+    "params": {
+      "op": "images-to-pdf"
+    },
+    "cross": [
+      "pdf"
+    ]
+  },
+  {
+    "name": "Invert Colors",
+    "slug": "invert-colors",
+    "category": "images",
+    "desc": "Flip an image into its negative.",
+    "engine": "image",
+    "params": {
+      "op": "invert"
+    },
+    "cross": []
+  },
+  {
+    "name": "JPG to PNG",
+    "slug": "jpg-to-png",
+    "category": "images",
+    "desc": "Convert JPG images to PNG, one file or many.",
+    "engine": "image",
+    "params": {
+      "format": "png",
+      "from": "jpg",
+      "op": "convert"
+    },
+    "cross": []
+  },
+  {
+    "name": "JPG to WebP",
+    "slug": "jpg-to-webp",
+    "category": "images",
+    "desc": "Convert JPG images to the smaller WebP format, one file or many.",
+    "engine": "image",
+    "params": {
+      "format": "webp",
+      "from": "jpg",
+      "op": "convert"
+    },
+    "cross": []
+  },
+  {
+    "name": "Laptop Mockup",
+    "slug": "laptop-mockup",
+    "category": "images",
+    "desc": "Display a screenshot on a laptop screen.",
+    "engine": "image",
+    "params": {
+      "frame": "laptop",
+      "op": "mockup"
+    },
+    "cross": []
+  },
+  {
+    "name": "macOS Window Frame",
+    "slug": "macos-window-frame",
+    "category": "images",
+    "desc": "Show a screenshot in a macOS window with traffic-light buttons.",
+    "engine": "image",
+    "params": {
+      "frame": "macos",
+      "op": "frame"
+    },
+    "cross": []
+  },
+  {
+    "name": "Meme Generator",
+    "slug": "meme-generator",
+    "category": "images",
+    "desc": "Add classic top and bottom captions to any image and download the result.",
+    "engine": "image",
+    "params": {
+      "op": "meme"
+    },
+    "cross": [
+      "social"
+    ]
+  },
+  {
+    "name": "PDF to Images",
+    "slug": "pdf-to-images",
+    "category": "images",
+    "desc": "Save each PDF page as a PNG or JPEG at the resolution you pick.",
+    "engine": "image",
+    "params": {
+      "op": "pdf-to-images"
+    },
+    "cross": [
+      "pdf"
+    ]
+  },
+  {
+    "name": "Phone Mockup",
+    "slug": "phone-mockup",
+    "category": "images",
+    "desc": "Display a screenshot inside a modern phone frame.",
+    "engine": "image",
+    "params": {
+      "frame": "phone",
+      "op": "mockup"
+    },
+    "cross": []
+  },
+  {
+    "name": "Photo Editor",
+    "slug": "photo-editor",
+    "category": "images",
+    "desc": "Edit photos in the browser with cropping, adjustments, filters, annotations and layers.",
+    "engine": "image",
+    "params": {
+      "op": "editor"
+    },
+    "cross": []
+  },
+  {
+    "name": "Photo to Pencil Sketch",
+    "slug": "photo-to-pencil-sketch",
+    "category": "images",
+    "desc": "Redraw a photo as a pencil sketch.",
+    "engine": "image",
+    "params": {
+      "op": "sketch"
+    },
+    "cross": []
+  },
+  {
+    "name": "Pixelate",
+    "slug": "pixelate",
+    "category": "images",
+    "desc": "Pixelate selected regions of an image to hide sensitive details.",
+    "engine": "image",
+    "params": {
+      "op": "pixelate"
+    },
+    "cross": []
+  },
+  {
+    "name": "Pixelate Image",
+    "slug": "pixelate-image",
+    "category": "images",
+    "desc": "Give a whole image a blocky pixel-art look.",
+    "engine": "image",
+    "params": {
+      "op": "pixelate-all"
+    },
+    "cross": []
+  },
+  {
+    "name": "PNG to JPG",
+    "slug": "png-to-jpg",
+    "category": "images",
+    "desc": "Convert PNG images to JPG, one file or many.",
+    "engine": "image",
+    "params": {
+      "format": "jpeg",
+      "from": "png",
+      "op": "convert"
+    },
+    "cross": []
+  },
+  {
+    "name": "PNG to WebP",
+    "slug": "png-to-webp",
+    "category": "images",
+    "desc": "Convert PNG images to the smaller WebP format, one file or many.",
+    "engine": "image",
+    "params": {
+      "format": "webp",
+      "from": "png",
+      "op": "convert"
+    },
+    "cross": []
+  },
+  {
+    "name": "Posterize Image",
+    "slug": "posterize-image",
+    "category": "images",
+    "desc": "Reduce an image to a small number of flat color levels.",
+    "engine": "image",
+    "params": {
+      "op": "posterize"
+    },
+    "cross": []
+  },
+  {
+    "name": "Remove Metadata",
+    "slug": "remove-metadata",
+    "category": "images",
+    "desc": "Strip EXIF and GPS data from a photo without re-encoding the image itself.",
+    "engine": "image",
+    "params": {
+      "op": "strip-metadata"
+    },
+    "cross": [
+      "security"
+    ]
+  },
+  {
+    "name": "Remove Solid Background",
+    "slug": "remove-solid-background",
+    "category": "images",
+    "desc": "Make plain or white backgrounds transparent for logos, products and signatures.",
+    "engine": "image",
+    "params": {
+      "op": "bg-remove"
+    },
+    "cross": []
+  },
+  {
+    "name": "Remove White Background",
+    "slug": "remove-white-background",
+    "category": "images",
+    "desc": "Turn white pixels transparent, even inside letters.",
+    "engine": "image",
+    "params": {
+      "op": "white-bg-remove"
+    },
+    "cross": []
+  },
+  {
+    "name": "Rotate, Flip & Crop (Batch)",
+    "slug": "rotate-flip-crop-batch",
+    "category": "images",
+    "desc": "Rotate, flip, crop and frame one image or hundreds at once.",
+    "engine": "custom",
+    "params": {
+      "note": "Batch rotate, flip, crop-to-ratio and frame for one or many images."
+    },
+    "cross": []
+  },
+  {
+    "name": "Rounded Corners",
+    "slug": "rounded-corners",
+    "category": "images",
+    "desc": "Round off the corners of an image, exported as a transparent PNG.",
+    "engine": "image",
+    "params": {
+      "op": "rounded-corners"
+    },
+    "cross": []
+  },
+  {
+    "name": "Screenshot Studio",
+    "slug": "screenshot-studio",
+    "category": "images",
+    "desc": "Dress up screenshots with backgrounds, shadows and annotations for sharing.",
+    "engine": "image",
+    "params": {
+      "op": "screenshot-studio"
+    },
+    "cross": []
+  },
+  {
+    "name": "Sepia Filter",
+    "slug": "sepia-filter",
+    "category": "images",
+    "desc": "Give an image warm, vintage brown tones.",
+    "engine": "image",
+    "params": {
+      "op": "sepia"
+    },
+    "cross": []
+  },
+  {
+    "name": "Sharpen Image",
+    "slug": "sharpen-image",
+    "category": "images",
+    "desc": "Make the details in a photo crisper.",
+    "engine": "image",
+    "params": {
+      "op": "sharpen"
+    },
+    "cross": []
+  },
+  {
+    "name": "Solarize",
+    "slug": "solarize",
+    "category": "images",
+    "desc": "Create surreal, partially inverted tones.",
+    "engine": "image",
+    "params": {
+      "op": "solarize"
+    },
+    "cross": []
+  },
+  {
+    "name": "Stitch Images (Side by Side)",
+    "slug": "stitch-images-side-by-side",
+    "category": "images",
+    "desc": "Join images left to right into a single wide image.",
+    "engine": "image",
+    "params": {
+      "direction": "horizontal",
+      "op": "stitch"
+    },
+    "cross": []
+  },
+  {
+    "name": "Stitch Screenshots (Vertical)",
+    "slug": "stitch-screenshots-vertical",
+    "category": "images",
+    "desc": "Stack screenshots into one long vertical image.",
+    "engine": "image",
+    "params": {
+      "direction": "vertical",
+      "op": "stitch"
+    },
+    "cross": []
+  },
+  {
+    "name": "Vignette",
+    "slug": "vignette",
+    "category": "images",
+    "desc": "Darken the edges of a photo to draw focus to the center.",
+    "engine": "image",
+    "params": {
+      "op": "vignette"
+    },
+    "cross": []
+  },
+  {
+    "name": "Webcam Photo",
+    "slug": "webcam-photo",
+    "category": "images",
+    "desc": "Snap a photo with your webcam, with a countdown so you can get ready first.",
+    "engine": "image",
+    "params": {
+      "op": "webcam-photo"
+    },
+    "cross": [
+      "media"
+    ]
+  },
+  {
+    "name": "WebP to JPG",
+    "slug": "webp-to-jpg",
+    "category": "images",
+    "desc": "Convert WebP images to JPG, one file or many.",
+    "engine": "image",
+    "params": {
+      "format": "jpeg",
+      "from": "webp",
+      "op": "convert"
+    },
+    "cross": []
+  },
+  {
+    "name": "WebP to PNG",
+    "slug": "webp-to-png",
+    "category": "images",
+    "desc": "Convert WebP images to PNG, one file or many.",
+    "engine": "image",
+    "params": {
+      "format": "png",
+      "from": "webp",
+      "op": "convert"
+    },
+    "cross": []
+  },
+  {
+    "name": "Windows Window Frame",
+    "slug": "windows-window-frame",
+    "category": "images",
+    "desc": "Show a screenshot in a Windows-style title bar.",
+    "engine": "image",
+    "params": {
+      "frame": "windows",
+      "op": "frame"
+    },
+    "cross": []
+  },
+  {
+    "name": "Audio Fade In / Out",
+    "slug": "audio-fade-in-out",
+    "category": "media",
+    "desc": "Add a gentle fade-in at the start and fade-out at the end of an audio clip.",
+    "engine": "media",
+    "params": {
+      "op": "fade"
+    },
+    "cross": []
+  },
+  {
+    "name": "Audio Inspector",
+    "slug": "audio-inspector",
+    "category": "media",
+    "desc": "Read an audio file's format, length, sample rate, tags and waveform at a glance.",
+    "engine": "media",
+    "params": {
+      "op": "audio-inspector"
+    },
+    "cross": []
+  },
+  {
+    "name": "Audio Joiner",
+    "slug": "audio-joiner",
+    "category": "media",
+    "desc": "Join several audio files into one track, with gaps or crossfades between them.",
+    "engine": "media",
+    "params": {
+      "op": "audio-joiner"
+    },
+    "cross": []
+  },
+  {
+    "name": "Audio Spectrogram",
+    "slug": "audio-spectrogram",
+    "category": "media",
+    "desc": "Plot how an audio clip's frequencies change over time and spot its strongest pitch.",
+    "engine": "media",
+    "params": {
+      "op": "spectrogram"
+    },
+    "cross": []
+  },
+  {
+    "name": "Audio to WAV Converter",
+    "slug": "audio-to-wav-converter",
+    "category": "media",
+    "desc": "Convert MP3, M4A, Ogg, FLAC or video sound into WAV at your chosen bit depth and sample rate.",
+    "engine": "media",
+    "params": {
+      "op": "audio-to-wav"
+    },
+    "cross": []
+  },
+  {
+    "name": "Audio Trimmer",
+    "slug": "audio-trimmer",
+    "category": "media",
+    "desc": "Cut out a section of an audio file and save just that part as WAV.",
+    "engine": "media",
+    "params": {
+      "op": "audio-trim"
+    },
+    "cross": []
+  },
+  {
+    "name": "Binaural Beats",
+    "slug": "binaural-beats",
+    "category": "media",
+    "desc": "Play a slightly different tone in each ear for a binaural effect, best with headphones.",
+    "engine": "media",
+    "params": {
+      "op": "binaural"
+    },
+    "cross": []
+  },
+  {
+    "name": "Change Audio Speed",
+    "slug": "change-audio-speed",
+    "category": "media",
+    "desc": "Speed audio up or slow it down, with the pitch shifting along like a tape.",
+    "engine": "media",
+    "params": {
+      "op": "audio-speed"
+    },
+    "cross": []
+  },
+  {
+    "name": "Change Audio Volume",
+    "slug": "change-audio-volume",
+    "category": "media",
+    "desc": "Turn an audio clip up or down in volume, with smooth fades at the ends if you want them.",
+    "engine": "media",
+    "params": {
+      "op": "volume"
+    },
+    "cross": []
+  },
+  {
+    "name": "Change Tempo (Keep Pitch)",
+    "slug": "change-tempo-keep-pitch",
+    "category": "media",
+    "desc": "Make audio faster or slower while keeping the voices sounding natural.",
+    "engine": "media",
+    "params": {
+      "op": "tempo"
+    },
+    "cross": []
+  },
+  {
+    "name": "Change Video Speed",
+    "slug": "change-video-speed",
+    "category": "media",
+    "desc": "Play a video faster or slower while keeping its audio sounding natural.",
+    "engine": "media",
+    "params": {
+      "op": "video-speed"
+    },
+    "cross": []
+  },
+  {
+    "name": "Compress Video",
+    "slug": "compress-video",
+    "category": "media",
+    "desc": "Shrink a video's file size by lowering its resolution and bitrate.",
+    "engine": "media",
+    "params": {
+      "op": "compress-video"
+    },
+    "cross": []
+  },
+  {
+    "name": "Crop Video",
+    "slug": "crop-video",
+    "category": "media",
+    "desc": "Reframe a video to square, vertical or widescreen shapes for different feeds.",
+    "engine": "media",
+    "params": {
+      "op": "crop-video"
+    },
+    "cross": []
+  },
+  {
+    "name": "DTMF Tone Generator",
+    "slug": "dtmf-tone-generator",
+    "category": "media",
+    "desc": "Play the telephone keypad tones for any number you type in.",
+    "engine": "media",
+    "params": {
+      "op": "dtmf"
+    },
+    "cross": []
+  },
+  {
+    "name": "Extract Audio from Video",
+    "slug": "extract-audio-from-video",
+    "category": "media",
+    "desc": "Pull the soundtrack out of a video and save it as a WAV file, with optional trimming and fades.",
+    "engine": "media",
+    "params": {
+      "op": "extract-audio"
+    },
+    "cross": []
+  },
+  {
+    "name": "Frequency Sweep",
+    "slug": "frequency-sweep",
+    "category": "media",
+    "desc": "Glide a tone smoothly from low to high to test speakers or your hearing range.",
+    "engine": "media",
+    "params": {
+      "op": "sweep"
+    },
+    "cross": []
+  },
+  {
+    "name": "Images to GIF",
+    "slug": "images-to-gif",
+    "category": "media",
+    "desc": "Stitch a set of still images together into one animated GIF.",
+    "engine": "media",
+    "params": {
+      "op": "images-to-gif"
+    },
+    "cross": []
+  },
+  {
+    "name": "Metronome",
+    "slug": "metronome",
+    "category": "media",
+    "desc": "Keep time with precise clicks and accents anywhere from 30 to 260 beats per minute.",
+    "engine": "media",
+    "params": {
+      "op": "metronome"
+    },
+    "cross": [
+      "utilities"
+    ]
+  },
+  {
+    "name": "Normalize Audio",
+    "slug": "normalize-audio",
+    "category": "media",
+    "desc": "Boost an audio clip so its loudest peak reaches the level you choose.",
+    "engine": "media",
+    "params": {
+      "op": "normalize"
+    },
+    "cross": []
+  },
+  {
+    "name": "Pitch Shifter",
+    "slug": "pitch-shifter",
+    "category": "media",
+    "desc": "Raise or lower an audio clip's pitch by semitones without changing its length.",
+    "engine": "media",
+    "params": {
+      "op": "pitch"
+    },
+    "cross": []
+  },
+  {
+    "name": "Remove Audio from Video",
+    "slug": "remove-audio-from-video",
+    "category": "media",
+    "desc": "Save a copy of your video with the sound track removed entirely.",
+    "engine": "media",
+    "params": {
+      "op": "remove-audio"
+    },
+    "cross": []
+  },
+  {
+    "name": "Remove Silence",
+    "slug": "remove-silence",
+    "category": "media",
+    "desc": "Cut out long pauses and trim quiet starts and ends from a recording.",
+    "engine": "media",
+    "params": {
+      "op": "remove-silence"
+    },
+    "cross": []
+  },
+  {
+    "name": "Resize Video",
+    "slug": "resize-video",
+    "category": "media",
+    "desc": "Scale a video down to any smaller size while keeping it playable.",
+    "engine": "media",
+    "params": {
+      "op": "resize-video"
+    },
+    "cross": []
+  },
+  {
+    "name": "Reverse Audio",
+    "slug": "reverse-audio",
+    "category": "media",
+    "desc": "Flip an audio recording around so it plays backwards from end to start.",
+    "engine": "media",
+    "params": {
+      "op": "reverse-audio"
+    },
+    "cross": []
+  },
+  {
+    "name": "Rotate / Flip Video",
+    "slug": "rotate-flip-video",
+    "category": "media",
+    "desc": "Turn a sideways video upright or mirror it to fix its orientation.",
+    "engine": "media",
+    "params": {
+      "op": "rotate-flip-video"
+    },
+    "cross": []
+  },
+  {
+    "name": "Screen Recorder",
+    "slug": "screen-recorder",
+    "category": "media",
+    "desc": "Capture your screen, a window or a browser tab on video, with microphone and system sound.",
+    "engine": "media",
+    "params": {
+      "op": "screen-record"
+    },
+    "cross": []
+  },
+  {
+    "name": "Stereo ↔ Mono",
+    "slug": "stereo-mono",
+    "category": "media",
+    "desc": "Mix stereo audio down to mono, duplicate mono to stereo, or swap and pull out channels.",
+    "engine": "media",
+    "params": {
+      "op": "stereo-mono"
+    },
+    "cross": []
+  },
+  {
+    "name": "Tone Generator",
+    "slug": "tone-generator",
+    "category": "media",
+    "desc": "Play a steady sine, square, sawtooth or triangle tone at any frequency you pick.",
+    "engine": "media",
+    "params": {
+      "op": "tone"
+    },
+    "cross": [
+      "utilities"
+    ]
+  },
+  {
+    "name": "Trim Video",
+    "slug": "trim-video",
+    "category": "media",
+    "desc": "Cut a shorter clip out of a longer video and save it as a new file.",
+    "engine": "media",
+    "params": {
+      "op": "trim-video"
+    },
+    "cross": []
+  },
+  {
+    "name": "Video Converter (WebM / MP4)",
+    "slug": "video-converter-webm-mp4",
+    "category": "media",
+    "desc": "Re-encode a video into WebM or MP4, whichever format this browser can produce.",
+    "engine": "media",
+    "params": {
+      "op": "video-convert"
+    },
+    "cross": []
+  },
+  {
+    "name": "Video Frame Extractor",
+    "slug": "video-frame-extractor",
+    "category": "media",
+    "desc": "Save still frames from a video at a chosen time or at regular intervals.",
+    "engine": "media",
+    "params": {
+      "op": "frame-extract"
+    },
+    "cross": []
+  },
+  {
+    "name": "Video Metadata",
+    "slug": "video-metadata",
+    "category": "media",
+    "desc": "See a video's duration, resolution and a frame preview before you edit it.",
+    "engine": "media",
+    "params": {
+      "op": "video-meta"
+    },
+    "cross": []
+  },
+  {
+    "name": "Video Thumbnails",
+    "slug": "video-thumbnails",
+    "category": "media",
+    "desc": "Make a contact sheet of evenly spaced stills that summarise a whole video.",
+    "engine": "media",
+    "params": {
+      "op": "thumbnails"
+    },
+    "cross": []
+  },
+  {
+    "name": "Video to GIF",
+    "slug": "video-to-gif",
+    "category": "media",
+    "desc": "Convert a short video clip into a looping animated GIF.",
+    "engine": "media",
+    "params": {
+      "op": "video-to-gif"
+    },
+    "cross": []
+  },
+  {
+    "name": "Voice Recorder",
+    "slug": "voice-recorder",
+    "category": "media",
+    "desc": "Record your voice from the microphone and save it as WebM, M4A or WAV.",
+    "engine": "media",
+    "params": {
+      "op": "voice-record"
+    },
+    "cross": []
+  },
+  {
+    "name": "Waveform Viewer",
+    "slug": "waveform-viewer",
+    "category": "media",
+    "desc": "Draw the waveform of any audio file as an image you can save or share.",
+    "engine": "media",
+    "params": {
+      "op": "waveform"
+    },
+    "cross": []
+  },
+  {
+    "name": "Webcam Recorder",
+    "slug": "webcam-recorder",
+    "category": "media",
+    "desc": "Record video from your webcam together with your microphone audio.",
+    "engine": "media",
+    "params": {
+      "op": "webcam-record"
+    },
+    "cross": []
+  },
+  {
+    "name": "White / Pink / Brown Noise",
+    "slug": "white-pink-brown-noise",
+    "category": "media",
+    "desc": "Play white, pink or brown noise for focus, sleep or testing your speakers.",
+    "engine": "media",
+    "params": {
+      "op": "noise"
+    },
+    "cross": [
+      "utilities"
+    ]
+  },
+  {
+    "name": "Add Date to PDF",
+    "slug": "add-date-to-pdf",
+    "category": "pdf",
+    "desc": "Stamp a date of your choosing onto every page.",
+    "engine": "pdf",
+    "params": {
+      "op": "add-date"
+    },
+    "cross": []
+  },
+  {
+    "name": "Add Margins to PDF",
+    "slug": "add-margins-to-pdf",
+    "category": "pdf",
+    "desc": "Add white space around pages for binding or handwritten notes.",
+    "engine": "pdf",
+    "params": {
+      "op": "margins"
+    },
+    "cross": []
+  },
+  {
+    "name": "Add Page Numbers",
+    "slug": "add-page-numbers",
+    "category": "pdf",
+    "desc": "Add page numbers in the format and position you prefer.",
+    "engine": "pdf",
+    "params": {
+      "op": "page-numbers"
+    },
+    "cross": []
+  },
+  {
+    "name": "Add Watermark",
+    "slug": "add-watermark",
+    "category": "pdf",
+    "desc": "Stamp text across each page at an angle.",
+    "engine": "pdf",
+    "params": {
+      "op": "watermark"
+    },
+    "cross": []
+  },
+  {
+    "name": "Bates Numbering",
+    "slug": "bates-numbering",
+    "category": "pdf",
+    "desc": "Add sequential legal-style numbers such as ACME-000001 to pages.",
+    "engine": "pdf",
+    "params": {
+      "op": "bates"
+    },
+    "cross": []
+  },
+  {
+    "name": "Change PDF Password",
+    "slug": "change-pdf-password",
+    "category": "pdf",
+    "desc": "Swap the password or access permissions on a PDF that is already protected.",
+    "engine": "pdf",
+    "params": {
+      "op": "change-password"
+    },
+    "cross": [
+      "security"
+    ]
+  },
+  {
+    "name": "Compare PDFs",
+    "slug": "compare-pdfs",
+    "category": "pdf",
+    "desc": "Spot differences between two PDFs with side-by-side, overlay and blink views plus a change score per page.",
+    "engine": "pdf",
+    "params": {
+      "op": "compare"
+    },
+    "cross": []
+  },
+  {
+    "name": "Compress PDF",
+    "slug": "compress-pdf",
+    "category": "pdf",
+    "desc": "Make a PDF smaller so it is easier to share or store.",
+    "engine": "custom",
+    "params": {},
+    "cross": []
+  },
+  {
+    "name": "Crop PDF",
+    "slug": "crop-pdf",
+    "category": "pdf",
+    "desc": "Trim page edges, with automatic detection of blank white space.",
+    "engine": "pdf",
+    "params": {
+      "op": "crop"
+    },
+    "cross": []
+  },
+  {
+    "name": "Delete Pages",
+    "slug": "delete-pages",
+    "category": "pdf",
+    "desc": "Drop pages you no longer need from a document.",
+    "engine": "pdf",
+    "params": {
+      "op": "delete-pages"
+    },
+    "cross": []
+  },
+  {
+    "name": "Duplicate Pages",
+    "slug": "duplicate-pages",
+    "category": "pdf",
+    "desc": "Make extra copies of pages inside the same document.",
+    "engine": "pdf",
+    "params": {
+      "op": "duplicate"
+    },
+    "cross": []
+  },
+  {
+    "name": "Extract Odd or Even Pages",
+    "slug": "extract-odd-or-even-pages",
+    "category": "pdf",
+    "desc": "Pull out just the odd or just the even pages, handy for duplex scans.",
+    "engine": "pdf",
+    "params": {
+      "op": "odd-even"
+    },
+    "cross": []
+  },
+  {
+    "name": "Extract Pages",
+    "slug": "extract-pages",
+    "category": "pdf",
+    "desc": "Pull selected pages out of a PDF and save them as a fresh file.",
+    "engine": "pdf",
+    "params": {
+      "op": "extract-pages"
+    },
+    "cross": []
+  },
+  {
+    "name": "Flatten PDF Form",
+    "slug": "flatten-pdf-form",
+    "category": "pdf",
+    "desc": "Turn filled form fields into permanent printed content on the page.",
+    "engine": "pdf",
+    "params": {
+      "op": "flatten"
+    },
+    "cross": []
+  },
+  {
+    "name": "LaTeX Editor",
+    "slug": "latex-editor",
+    "category": "pdf",
+    "desc": "Write LaTeX and compile it into a real PDF with TeX Live, right in the browser.",
+    "engine": "misc",
+    "params": {
+      "op": "latex"
+    },
+    "cross": [
+      "text"
+    ]
+  },
+  {
+    "name": "Markdown to PDF",
+    "slug": "markdown-to-pdf",
+    "category": "pdf",
+    "desc": "Render Markdown as a nicely styled PDF in any language.",
+    "engine": "pdf",
+    "params": {
+      "op": "md-to-pdf"
+    },
+    "cross": [
+      "text"
+    ]
+  },
+  {
+    "name": "Merge Front & Back Scans",
+    "slug": "merge-front-back-scans",
+    "category": "pdf",
+    "desc": "Weave two scanned PDFs together, alternating front and back pages.",
+    "engine": "pdf",
+    "params": {
+      "op": "interleave"
+    },
+    "cross": []
+  },
+  {
+    "name": "Merge PDF",
+    "slug": "merge-pdf",
+    "category": "pdf",
+    "desc": "Join several PDFs together in whatever order you choose.",
+    "engine": "pdf",
+    "params": {
+      "op": "merge"
+    },
+    "cross": []
+  },
+  {
+    "name": "N-up PDF (Pages per Sheet)",
+    "slug": "n-up-pdf",
+    "category": "pdf",
+    "desc": "Fit several pages onto each sheet — 2, 4, 6, 9 or 16 — to use less paper.",
+    "engine": "pdf",
+    "params": {
+      "op": "n-up"
+    },
+    "cross": []
+  },
+  {
+    "name": "Page Organizer",
+    "slug": "page-organizer",
+    "category": "pdf",
+    "desc": "See every page as thumbnails and reorganise the whole document visually.",
+    "engine": "pdf",
+    "params": {
+      "op": "organizer"
+    },
+    "cross": []
+  },
+  {
+    "name": "PDF Annotator",
+    "slug": "pdf-annotator",
+    "category": "pdf",
+    "desc": "Mark up PDFs with highlights, underlines, drawings and comments.",
+    "engine": "pdf",
+    "params": {
+      "op": "annotate"
+    },
+    "cross": []
+  },
+  {
+    "name": "PDF Attachment Extractor",
+    "slug": "pdf-attachment-extractor",
+    "category": "pdf",
+    "desc": "List files tucked inside a PDF and save them out.",
+    "engine": "pdf",
+    "params": {
+      "op": "attachments"
+    },
+    "cross": []
+  },
+  {
+    "name": "PDF Booklet Maker",
+    "slug": "pdf-booklet-maker",
+    "category": "pdf",
+    "desc": "Arrange pages so a printed stack folds into a booklet.",
+    "engine": "pdf",
+    "params": {
+      "op": "booklet"
+    },
+    "cross": []
+  },
+  {
+    "name": "PDF Color Space Inspector",
+    "slug": "pdf-color-space-inspector",
+    "category": "pdf",
+    "desc": "Check the colour spaces of images and the kinds of annotations in a PDF.",
+    "engine": "pdf",
+    "params": {
+      "op": "color-space"
+    },
+    "cross": []
+  },
+  {
+    "name": "PDF Editor",
+    "slug": "pdf-editor",
+    "category": "pdf",
+    "desc": "Edit PDFs in the browser: add text and images, fill in forms, rearrange pages and black out content.",
+    "engine": "pdf",
+    "params": {
+      "op": "editor"
+    },
+    "cross": []
+  },
+  {
+    "name": "PDF Font Inspector",
+    "slug": "pdf-font-inspector",
+    "category": "pdf",
+    "desc": "See which fonts a PDF uses and whether each one is embedded.",
+    "engine": "pdf",
+    "params": {
+      "op": "font-inspector"
+    },
+    "cross": []
+  },
+  {
+    "name": "PDF Header & Footer",
+    "slug": "pdf-header-footer",
+    "category": "pdf",
+    "desc": "Put file names, dates and page numbers at the top and bottom of pages.",
+    "engine": "pdf",
+    "params": {
+      "op": "header-footer"
+    },
+    "cross": []
+  },
+  {
+    "name": "PDF Metadata",
+    "slug": "pdf-metadata",
+    "category": "pdf",
+    "desc": "Look at a PDF's title, author and other details, and change them.",
+    "engine": "pdf",
+    "params": {
+      "op": "metadata"
+    },
+    "cross": []
+  },
+  {
+    "name": "PDF Page Counter",
+    "slug": "pdf-page-counter",
+    "category": "pdf",
+    "desc": "Count a PDF's pages and check paper sizes and orientation.",
+    "engine": "pdf",
+    "params": {
+      "op": "page-counter"
+    },
+    "cross": []
+  },
+  {
+    "name": "PDF Page Size & Orientation",
+    "slug": "pdf-page-size-orientation",
+    "category": "pdf",
+    "desc": "Check each page's exact dimensions, paper name, rotation and bounding boxes.",
+    "engine": "pdf",
+    "params": {
+      "op": "page-size"
+    },
+    "cross": []
+  },
+  {
+    "name": "PDF Presentation Mode",
+    "slug": "pdf-presentation-mode",
+    "category": "pdf",
+    "desc": "Show a PDF full-screen like slides and move through it with the keyboard.",
+    "engine": "pdf",
+    "params": {
+      "op": "presentation"
+    },
+    "cross": []
+  },
+  {
+    "name": "PDF Screenshot",
+    "slug": "pdf-screenshot",
+    "category": "pdf",
+    "desc": "Capture part of a PDF page as a sharp PNG image.",
+    "engine": "pdf",
+    "params": {
+      "op": "screenshot"
+    },
+    "cross": []
+  },
+  {
+    "name": "PDF Size Analyzer",
+    "slug": "pdf-size-analyzer",
+    "category": "pdf",
+    "desc": "Break down what is taking up space in a PDF: images, fonts and pages.",
+    "engine": "pdf",
+    "params": {
+      "op": "size-analyzer"
+    },
+    "cross": []
+  },
+  {
+    "name": "PDF Structure Inspector",
+    "slug": "pdf-structure-inspector",
+    "category": "pdf",
+    "desc": "Inspect a PDF's version, fonts, attachments, colour spaces and annotations.",
+    "engine": "pdf",
+    "params": {
+      "op": "structure"
+    },
+    "cross": []
+  },
+  {
+    "name": "PDF Studio",
+    "slug": "pdf-studio",
+    "category": "pdf",
+    "desc": "A single workspace for arranging, marking up, signing and watermarking PDFs.",
+    "engine": "pdf",
+    "params": {
+      "op": "studio"
+    },
+    "cross": []
+  },
+  {
+    "name": "PDF to HTML",
+    "slug": "pdf-to-html",
+    "category": "pdf",
+    "desc": "Convert a PDF's text into simple, structured HTML.",
+    "engine": "pdf",
+    "params": {
+      "op": "to-html"
+    },
+    "cross": []
+  },
+  {
+    "name": "PDF to JPG",
+    "slug": "pdf-to-jpg",
+    "category": "pdf",
+    "desc": "Render PDF pages as JPEG images.",
+    "engine": "pdf",
+    "params": {
+      "op": "to-jpg"
+    },
+    "cross": []
+  },
+  {
+    "name": "PDF to PNG",
+    "slug": "pdf-to-png",
+    "category": "pdf",
+    "desc": "Render PDF pages as lossless PNG images.",
+    "engine": "pdf",
+    "params": {
+      "op": "to-png"
+    },
+    "cross": []
+  },
+  {
+    "name": "PDF to Text",
+    "slug": "pdf-to-text",
+    "category": "pdf",
+    "desc": "Pull the readable text out of every page of a PDF.",
+    "engine": "pdf",
+    "params": {
+      "op": "to-text"
+    },
+    "cross": [
+      "text"
+    ]
+  },
+  {
+    "name": "PDF to WebP",
+    "slug": "pdf-to-webp",
+    "category": "pdf",
+    "desc": "Render PDF pages as WebP images where your browser supports it.",
+    "engine": "pdf",
+    "params": {
+      "op": "to-webp"
+    },
+    "cross": []
+  },
+  {
+    "name": "PDF Version Checker",
+    "slug": "pdf-version-checker",
+    "category": "pdf",
+    "desc": "Find a PDF's version and check encryption, tagging and fast web view support.",
+    "engine": "pdf",
+    "params": {
+      "op": "version"
+    },
+    "cross": []
+  },
+  {
+    "name": "PDF Viewer",
+    "slug": "pdf-viewer",
+    "category": "pdf",
+    "desc": "Open and read PDFs quickly without uploading them anywhere.",
+    "engine": "pdf",
+    "params": {
+      "op": "viewer"
+    },
+    "cross": []
+  },
+  {
+    "name": "PDF Word Counter",
+    "slug": "pdf-word-counter",
+    "category": "pdf",
+    "desc": "Count words and characters in a PDF and estimate reading time, page by page.",
+    "engine": "pdf",
+    "params": {
+      "op": "word-counter"
+    },
+    "cross": []
+  },
+  {
+    "name": "PowerPoint to PDF",
+    "slug": "powerpoint-to-pdf",
+    "category": "pdf",
+    "desc": "Turn a presentation into a PDF with one slide on each page.",
+    "engine": "pdf",
+    "params": {
+      "op": "pptx-to-pdf"
+    },
+    "cross": []
+  },
+  {
+    "name": "Protect PDF",
+    "slug": "protect-pdf",
+    "category": "pdf",
+    "desc": "Encrypt a PDF behind a password so only the right reader can open it.",
+    "engine": "pdf",
+    "params": {
+      "op": "protect"
+    },
+    "cross": [
+      "security"
+    ]
+  },
+  {
+    "name": "Redact PDF (secure)",
+    "slug": "redact-pdf",
+    "category": "pdf",
+    "desc": "Permanently black out text in a PDF so it cannot be recovered, then flatten the file.",
+    "engine": "pdf",
+    "params": {
+      "op": "redact"
+    },
+    "cross": []
+  },
+  {
+    "name": "Remove Pages by Range",
+    "slug": "remove-pages-by-range",
+    "category": "pdf",
+    "desc": "Delete whole page ranges, such as 2-4 or 9, in one go.",
+    "engine": "pdf",
+    "params": {
+      "op": "remove-range"
+    },
+    "cross": []
+  },
+  {
+    "name": "Remove PDF Metadata",
+    "slug": "remove-pdf-metadata",
+    "category": "pdf",
+    "desc": "Remove author, software and XMP details from a PDF document.",
+    "engine": "pdf",
+    "params": {
+      "op": "strip-metadata"
+    },
+    "cross": [
+      "security"
+    ]
+  },
+  {
+    "name": "Reorder Pages",
+    "slug": "reorder-pages",
+    "category": "pdf",
+    "desc": "Rearrange a PDF's pages by dragging them into place.",
+    "engine": "pdf",
+    "params": {
+      "op": "reorder"
+    },
+    "cross": []
+  },
+  {
+    "name": "Resize PDF Pages",
+    "slug": "resize-pdf-pages",
+    "category": "pdf",
+    "desc": "Scale pages to standard sizes such as A4, Letter, A3, A5 or Legal.",
+    "engine": "pdf",
+    "params": {
+      "op": "resize-pages"
+    },
+    "cross": []
+  },
+  {
+    "name": "Restrict PDF Permissions",
+    "slug": "restrict-pdf-permissions",
+    "category": "pdf",
+    "desc": "Stop a PDF from being copied, edited or printed, without adding an open password.",
+    "engine": "pdf",
+    "params": {
+      "op": "restrict"
+    },
+    "cross": [
+      "security"
+    ]
+  },
+  {
+    "name": "Reverse Pages",
+    "slug": "reverse-pages",
+    "category": "pdf",
+    "desc": "Flip a PDF so its pages run in the opposite order.",
+    "engine": "pdf",
+    "params": {
+      "op": "reverse"
+    },
+    "cross": []
+  },
+  {
+    "name": "Rotate Pages",
+    "slug": "rotate-pages",
+    "category": "pdf",
+    "desc": "Turn one page, a selection, or every page in a PDF.",
+    "engine": "pdf",
+    "params": {
+      "op": "rotate"
+    },
+    "cross": []
+  },
+  {
+    "name": "Sign PDF",
+    "slug": "sign-pdf",
+    "category": "pdf",
+    "desc": "Add a drawn or typed signature wherever it belongs on the page.",
+    "engine": "pdf",
+    "params": {
+      "op": "sign"
+    },
+    "cross": []
+  },
+  {
+    "name": "Split PDF",
+    "slug": "split-pdf",
+    "category": "pdf",
+    "desc": "Break a PDF apart by page ranges, single pages or every N pages.",
+    "engine": "pdf",
+    "params": {
+      "op": "split"
+    },
+    "cross": []
+  },
+  {
+    "name": "Text to PDF",
+    "slug": "text-to-pdf",
+    "category": "pdf",
+    "desc": "Turn plain text into a tidy PDF with proper pages.",
+    "engine": "pdf",
+    "params": {
+      "op": "text-to-pdf"
+    },
+    "cross": [
+      "text"
+    ]
+  },
+  {
+    "name": "Unlock PDF",
+    "slug": "unlock-pdf",
+    "category": "pdf",
+    "desc": "Lift a PDF's password or its printing and copying restrictions.",
+    "engine": "pdf",
+    "params": {
+      "op": "unlock"
+    },
+    "cross": [
+      "security"
+    ]
+  },
+  {
+    "name": "Word to PDF",
+    "slug": "word-to-pdf",
+    "category": "pdf",
+    "desc": "Convert a Word document into a PDF with text you can still select.",
+    "engine": "pdf",
+    "params": {
+      "op": "docx-to-pdf"
+    },
+    "cross": []
+  },
+  {
+    "name": "Decrypt Text",
+    "slug": "decrypt-text",
+    "category": "security",
+    "desc": "Decode a message that was scrambled with the matching Encrypt Text tool.",
+    "engine": "misc",
+    "params": {
+      "op": "decrypt-text"
+    },
+    "cross": [
+      "text"
+    ]
+  },
+  {
+    "name": "Encrypt Text",
+    "slug": "encrypt-text",
+    "category": "security",
+    "desc": "Scramble a message with a password and get back protected Base64 text you can share safely.",
+    "engine": "misc",
+    "params": {
+      "op": "encrypt-text"
+    },
+    "cross": [
+      "text"
+    ]
+  },
+  {
+    "name": "EXIF Remover",
+    "slug": "exif-remover",
+    "category": "security",
+    "desc": "Wipe location and camera details from a photo before you share it.",
+    "engine": "misc",
+    "params": {
+      "op": "exif-remover"
+    },
+    "cross": [
+      "images"
+    ]
+  },
+  {
+    "name": "EXIF Viewer",
+    "slug": "exif-viewer",
+    "category": "security",
+    "desc": "Read the hidden details embedded in a photo, including camera settings and location.",
+    "engine": "misc",
+    "params": {
+      "op": "exif-viewer"
+    },
+    "cross": [
+      "images"
+    ]
+  },
+  {
+    "name": "Passphrase Generator",
+    "slug": "passphrase-generator",
+    "category": "security",
+    "desc": "Build a passphrase from several random words that is easy to remember and hard to guess.",
+    "engine": "generator",
+    "params": {
+      "kind": "passphrase"
+    },
+    "cross": []
+  },
+  {
+    "name": "Password Generator",
+    "slug": "password-generator",
+    "category": "security",
+    "desc": "Create a strong random password from your chosen character sets, with a strength estimate.",
+    "engine": "generator",
+    "params": {
+      "digits": true,
+      "kind": "password",
+      "length": 16,
+      "lower": true,
+      "symbols": true,
+      "upper": true
+    },
+    "cross": []
+  },
+  {
+    "name": "PIN Generator",
+    "slug": "pin-generator",
+    "category": "security",
+    "desc": "Generate a random numeric PIN of the length you choose.",
+    "engine": "generator",
+    "params": {
+      "kind": "pin"
+    },
+    "cross": []
+  },
+  {
+    "name": "Random Base64 / Key Generator",
+    "slug": "random-base64-key-generator",
+    "category": "security",
+    "desc": "Create secure random bytes and view them as hex, Base64 or Base64URL.",
+    "engine": "generator",
+    "params": {
+      "kind": "random-base64"
+    },
+    "cross": []
+  },
+  {
+    "name": "Random Hex Generator",
+    "slug": "random-hex-generator",
+    "category": "security",
+    "desc": "Generate a secure random string made only of hexadecimal characters.",
+    "engine": "generator",
+    "params": {
+      "kind": "random-hex"
+    },
+    "cross": []
+  },
+  {
+    "name": "Redact PDF (secure)",
+    "slug": "redact-pdf-secure",
+    "category": "security",
+    "desc": "Black out sensitive passages in a PDF so the underlying text is truly gone, then flatten the file.",
+    "engine": "pdf",
+    "params": {
+      "op": "redact"
+    },
+    "cross": [
+      "pdf"
+    ]
+  },
+  {
+    "name": "Text Redactor",
+    "slug": "text-redactor",
+    "category": "security",
+    "desc": "Black out emails, phone numbers, card numbers and names in a piece of text.",
+    "engine": "misc",
+    "params": {
+      "op": "text-redactor"
+    },
+    "cross": [
+      "text"
+    ]
+  },
+  {
+    "name": "Token Inspector",
+    "slug": "token-inspector",
+    "category": "security",
+    "desc": "Inspect a token's claims and expiry date before you trust or use it.",
+    "engine": "misc",
+    "params": {
+      "op": "jwt-decode"
+    },
+    "cross": []
+  },
+  {
+    "name": "Bold Text Generator",
+    "slug": "bold-text-generator",
+    "category": "social",
+    "desc": "Convert your words into bold Unicode letters for posts and bios.",
+    "engine": "textgen",
+    "params": {
+      "kind": "bold"
+    },
+    "cross": [
+      "text"
+    ]
+  },
+  {
+    "name": "Bubble Text",
+    "slug": "bubble-text",
+    "category": "social",
+    "desc": "Wrap your letters in circles or squares for a bubbly, standout style.",
+    "engine": "textgen",
+    "params": {
+      "kind": "bubble"
+    },
+    "cross": [
+      "text"
+    ]
+  },
+  {
+    "name": "Caption Formatter",
+    "slug": "caption-formatter",
+    "category": "social",
+    "desc": "Tidy a caption so its line breaks survive pasting and its hashtags sit neatly at the end.",
+    "engine": "custom",
+    "params": {
+      "note": "Formats a caption with preserved line breaks and hashtags grouped at the end."
+    },
+    "cross": []
+  },
+  {
+    "name": "Cursive Text Generator",
+    "slug": "cursive-text-generator",
+    "category": "social",
+    "desc": "Rewrite your words in flowing script-style Unicode letters.",
+    "engine": "textgen",
+    "params": {
+      "kind": "cursive"
+    },
+    "cross": [
+      "text"
+    ]
+  },
+  {
+    "name": "Extract Hashtags",
+    "slug": "extract-hashtags",
+    "category": "social",
+    "desc": "Pull every hashtag out of a block of posts into one clean list.",
+    "engine": "text2text",
+    "params": {
+      "fn": "extract-hashtags"
+    },
+    "cross": [
+      "text"
+    ]
+  },
+  {
+    "name": "Extract Mentions",
+    "slug": "extract-mentions",
+    "category": "social",
+    "desc": "Collect every @mention from a piece of text into one clean list.",
+    "engine": "text2text",
+    "params": {
+      "fn": "extract-mentions"
+    },
+    "cross": [
+      "text"
+    ]
+  },
+  {
+    "name": "Fancy Text Generator",
+    "slug": "fancy-text-generator",
+    "category": "social",
+    "desc": "Style text in 30 Unicode looks, from bold and script to bubbles and upside-down.",
+    "engine": "textgen",
+    "params": {
+      "kind": "fancy"
+    },
+    "cross": [
+      "text"
+    ]
+  },
+  {
+    "name": "Hashtag Formatter",
+    "slug": "hashtag-formatter",
+    "category": "social",
+    "desc": "Turn a list of words into tidy, deduplicated hashtags written in CamelCase.",
+    "engine": "custom",
+    "params": {
+      "note": "Converts words into unique #CamelCase hashtags."
+    },
+    "cross": [
+      "text"
+    ]
+  },
+  {
+    "name": "Instagram Post (1080×1080)",
+    "slug": "instagram-post-1080x1080",
+    "category": "social",
+    "desc": "Lay out a square image at exactly the size Instagram shows for feed posts.",
+    "engine": "image",
+    "params": {
+      "height": 1080,
+      "label": "Instagram Post",
+      "op": "social-size",
+      "width": 1080
+    },
+    "cross": []
+  },
+  {
+    "name": "Instagram Story (1080×1920)",
+    "slug": "instagram-story-1080x1920",
+    "category": "social",
+    "desc": "Build a tall story canvas with guides showing where text stays visible on screen.",
+    "engine": "image",
+    "params": {
+      "height": 1920,
+      "label": "Instagram Story",
+      "op": "social-size",
+      "width": 1080
+    },
+    "cross": []
+  },
+  {
+    "name": "Italic Text Generator",
+    "slug": "italic-text-generator",
+    "category": "social",
+    "desc": "Convert your words into slanted Unicode letters that paste into any app.",
+    "engine": "textgen",
+    "params": {
+      "kind": "italic"
+    },
+    "cross": [
+      "text"
+    ]
+  },
+  {
+    "name": "Line Break Formatter",
+    "slug": "line-break-formatter",
+    "category": "social",
+    "desc": "Keep the blank lines in a post intact so Instagram and LinkedIn do not collapse them.",
+    "engine": "custom",
+    "params": {
+      "note": "Inserts invisible placeholder characters on blank lines so breaks survive pasting."
+    },
+    "cross": []
+  },
+  {
+    "name": "LinkedIn Banner (1584×396)",
+    "slug": "linkedin-banner-1584x396",
+    "category": "social",
+    "desc": "Design a wide profile background sized for the top of a LinkedIn page.",
+    "engine": "image",
+    "params": {
+      "height": 396,
+      "label": "LinkedIn Banner",
+      "op": "social-size",
+      "width": 1584
+    },
+    "cross": []
+  },
+  {
+    "name": "LinkedIn Post (1200×627)",
+    "slug": "linkedin-post-1200x627",
+    "category": "social",
+    "desc": "Make a feed image or article cover at the dimensions LinkedIn displays best.",
+    "engine": "image",
+    "params": {
+      "height": 627,
+      "label": "LinkedIn Post",
+      "op": "social-size",
+      "width": 1200
+    },
+    "cross": []
+  },
+  {
+    "name": "Profile Picture Maker",
+    "slug": "profile-picture-maker",
+    "category": "social",
+    "desc": "Crop any photo into a clean square or round avatar ready for a profile.",
+    "engine": "image",
+    "params": {
+      "op": "profile-picture"
+    },
+    "cross": []
+  },
+  {
+    "name": "Small Caps Text",
+    "slug": "small-caps-text",
+    "category": "social",
+    "desc": "Render your words in small capital Unicode letters for a distinctive look.",
+    "engine": "textgen",
+    "params": {
+      "kind": "small-caps"
+    },
+    "cross": [
+      "text"
+    ]
+  },
+  {
+    "name": "Social Character Counter",
+    "slug": "social-character-counter",
+    "category": "social",
+    "desc": "Check your draft against live length limits for the major social platforms, search and SMS.",
+    "engine": "text2stats",
+    "params": {
+      "mode": "social-limits"
+    },
+    "cross": []
+  },
+  {
+    "name": "Social Image Maker",
+    "slug": "social-image-maker",
+    "category": "social",
+    "desc": "Design a share-ready post image with your photo, a background and a headline, sized for any platform.",
+    "engine": "image",
+    "params": {
+      "op": "social-maker"
+    },
+    "cross": []
+  },
+  {
+    "name": "Social Image Resizer",
+    "slug": "social-image-resizer",
+    "category": "social",
+    "desc": "Rescale a photo to fit a social platform's dimensions while keeping the important parts inside the safe area.",
+    "engine": "image",
+    "params": {
+      "op": "social-size"
+    },
+    "cross": []
+  },
+  {
+    "name": "Strikethrough Text",
+    "slug": "strikethrough-text",
+    "category": "social",
+    "desc": "Strike through your text using combining marks so it looks crossed out anywhere.",
+    "engine": "textgen",
+    "params": {
+      "kind": "strike"
+    },
+    "cross": [
+      "text"
+    ]
+  },
+  {
+    "name": "Thread Splitter",
+    "slug": "thread-splitter",
+    "category": "social",
+    "desc": "Break a long piece of writing into numbered, post-sized chunks for threaded platforms.",
+    "engine": "custom",
+    "params": {
+      "note": "Splits long text into numbered posts at word boundaries under the length limit."
+    },
+    "cross": []
+  },
+  {
+    "name": "Upside Down Text",
+    "slug": "upside-down-text",
+    "category": "social",
+    "desc": "Flip your text upside down for a playful effect in posts and messages.",
+    "engine": "textgen",
+    "params": {
+      "kind": "upside-down"
+    },
+    "cross": [
+      "text"
+    ]
+  },
+  {
+    "name": "X / Twitter Header (1500×500)",
+    "slug": "x-twitter-header-1500x500",
+    "category": "social",
+    "desc": "Create a profile header with a guide for where your avatar overlaps the banner.",
+    "engine": "image",
+    "params": {
+      "height": 500,
+      "label": "X / Twitter Header",
+      "op": "social-size",
+      "width": 1500
+    },
+    "cross": []
+  },
+  {
+    "name": "X / Twitter Post Image (1600×900)",
+    "slug": "x-twitter-post-image-1600x900",
+    "category": "social",
+    "desc": "Size an in-feed image so X displays it in full instead of cropping the edges.",
+    "engine": "image",
+    "params": {
+      "height": 900,
+      "label": "X / Twitter Post Image",
+      "op": "social-size",
+      "width": 1600
+    },
+    "cross": []
+  },
+  {
+    "name": "YouTube Banner (2560×1440)",
+    "slug": "youtube-banner-2560x1440",
+    "category": "social",
+    "desc": "Create channel art with guides for the areas visible on TV, desktop and mobile.",
+    "engine": "image",
+    "params": {
+      "height": 1440,
+      "label": "YouTube Banner",
+      "op": "social-size",
+      "width": 2560
+    },
+    "cross": []
+  },
+  {
+    "name": "YouTube Thumbnail (1280×720)",
+    "slug": "youtube-thumbnail-1280x720",
+    "category": "social",
+    "desc": "Put together a bold, high-contrast thumbnail with large text that reads at a glance.",
+    "engine": "image",
+    "params": {
+      "height": 720,
+      "label": "YouTube Thumbnail",
+      "op": "social-size",
+      "width": 1280
+    },
+    "cross": []
+  },
+  {
+    "name": "Case Converter",
+    "slug": "case-converter",
+    "category": "text",
+    "desc": "Switch text between upper, lower, title, sentence and code cases.",
+    "engine": "custom",
+    "params": {
+      "note": "Converts text between upper, lower, title, sentence and code cases."
+    },
+    "cross": [
+      "developer"
+    ]
+  },
+  {
+    "name": "Character Counter",
+    "slug": "character-counter",
+    "category": "text",
+    "desc": "Count characters with and without spaces, plus the byte size.",
+    "engine": "text2stats",
+    "params": {
+      "mode": "counts"
+    },
+    "cross": []
+  },
+  {
+    "name": "Duplicate Word Finder",
+    "slug": "duplicate-word-finder",
+    "category": "text",
+    "desc": "Spot overused words and accidental repeats such as doubled words.",
+    "engine": "text2stats",
+    "params": {
+      "mode": "duplicate-words"
+    },
+    "cross": []
+  },
+  {
+    "name": "Extract Emails",
+    "slug": "extract-emails",
+    "category": "text",
+    "desc": "Find all the email addresses hidden in your text.",
+    "engine": "text2text",
+    "params": {
+      "fn": "extract-emails"
+    },
+    "cross": []
+  },
+  {
+    "name": "Extract Numbers",
+    "slug": "extract-numbers",
+    "category": "text",
+    "desc": "Pull every number out of a block of text.",
+    "engine": "text2text",
+    "params": {
+      "fn": "extract-numbers"
+    },
+    "cross": []
+  },
+  {
+    "name": "Extract Phone Numbers",
+    "slug": "extract-phone-numbers",
+    "category": "text",
+    "desc": "Find the phone numbers contained in your text.",
+    "engine": "text2text",
+    "params": {
+      "fn": "extract-phones"
+    },
+    "cross": []
+  },
+  {
+    "name": "Extract URLs",
+    "slug": "extract-urls",
+    "category": "text",
+    "desc": "Pull every web link out of a block of text.",
+    "engine": "text2text",
+    "params": {
+      "fn": "extract-urls"
+    },
+    "cross": []
+  },
+  {
+    "name": "Fancy Text to Plain Text",
+    "slug": "fancy-text-to-plain-text",
+    "category": "text",
+    "desc": "Turn Unicode-styled text back into ordinary letters.",
+    "engine": "text2text",
+    "params": {
+      "fn": "fancy-to-plain"
+    },
+    "cross": []
+  },
+  {
+    "name": "Find & Replace",
+    "slug": "find-replace",
+    "category": "text",
+    "desc": "Search and replace text using plain matching or regular expressions.",
+    "engine": "custom",
+    "params": {
+      "note": "Finds and replaces text with plain or regex search."
+    },
+    "cross": []
+  },
+  {
+    "name": "HTML to Markdown",
+    "slug": "html-to-markdown",
+    "category": "text",
+    "desc": "Turn sanitised HTML back into readable Markdown.",
+    "engine": "htmlcss",
+    "params": {
+      "op": "html-to-md"
+    },
+    "cross": []
+  },
+  {
+    "name": "Line Counter",
+    "slug": "line-counter",
+    "category": "text",
+    "desc": "Count lines and blank lines, and find the longest line.",
+    "engine": "text2stats",
+    "params": {
+      "mode": "line"
+    },
+    "cross": []
+  },
+  {
+    "name": "Line Numbers",
+    "slug": "line-numbers",
+    "category": "text",
+    "desc": "Add line numbers to text, or strip existing ones away.",
+    "engine": "text2text",
+    "params": {
+      "fn": "add-line-numbers"
+    },
+    "cross": []
+  },
+  {
+    "name": "Lorem Ipsum",
+    "slug": "lorem-ipsum",
+    "category": "text",
+    "desc": "Generate filler paragraphs, sentences or words for a layout.",
+    "engine": "generator",
+    "params": {
+      "kind": "lorem",
+      "unit": "paragraphs"
+    },
+    "cross": [
+      "design"
+    ]
+  },
+  {
+    "name": "Markdown Diff",
+    "slug": "markdown-diff",
+    "category": "text",
+    "desc": "Compare two Markdown documents line by line to spot changes.",
+    "engine": "markdown",
+    "params": {
+      "op": "diff"
+    },
+    "cross": []
+  },
+  {
+    "name": "Markdown Editor",
+    "slug": "markdown-editor",
+    "category": "text",
+    "desc": "Draft Markdown with a live preview that updates as you type.",
+    "engine": "markdown",
+    "params": {
+      "op": "editor"
+    },
+    "cross": []
+  },
+  {
+    "name": "Markdown Formatter",
+    "slug": "markdown-formatter",
+    "category": "text",
+    "desc": "Tidy Markdown with consistent headings, bullets and spacing.",
+    "engine": "markdown",
+    "params": {
+      "op": "format"
+    },
+    "cross": []
+  },
+  {
+    "name": "Markdown Link Extractor",
+    "slug": "markdown-link-extractor",
+    "category": "text",
+    "desc": "List every link, image and reference found in a Markdown file.",
+    "engine": "markdown",
+    "params": {
+      "op": "links"
+    },
+    "cross": []
+  },
+  {
+    "name": "Markdown Preview",
+    "slug": "markdown-preview",
+    "category": "text",
+    "desc": "See a Markdown file rendered full-width as formatted text.",
+    "engine": "markdown",
+    "params": {
+      "op": "preview"
+    },
+    "cross": []
+  },
+  {
+    "name": "Markdown to HTML",
+    "slug": "markdown-to-html",
+    "category": "text",
+    "desc": "Turn Markdown into clean, sanitised HTML.",
+    "engine": "markdown",
+    "params": {
+      "op": "to-html"
+    },
+    "cross": []
+  },
+  {
+    "name": "Markdown TOC Generator",
+    "slug": "markdown-toc-generator",
+    "category": "text",
+    "desc": "Build a table of contents with GitHub-style anchors for a Markdown file.",
+    "engine": "markdown",
+    "params": {
+      "op": "toc"
+    },
+    "cross": []
+  },
+  {
+    "name": "Paragraph Counter",
+    "slug": "paragraph-counter",
+    "category": "text",
+    "desc": "Count paragraphs and see the average words per paragraph.",
+    "engine": "text2stats",
+    "params": {
+      "mode": "paragraph"
+    },
+    "cross": []
+  },
+  {
+    "name": "Reading Time",
+    "slug": "reading-time",
+    "category": "text",
+    "desc": "Work out roughly how long a passage takes to read or say aloud.",
+    "engine": "text2stats",
+    "params": {
+      "mode": "reading-time"
+    },
+    "cross": []
+  },
+  {
+    "name": "Remove Duplicate Lines",
+    "slug": "remove-duplicate-lines",
+    "category": "text",
+    "desc": "Keep only the first copy of each repeated line.",
+    "engine": "text2text",
+    "params": {
+      "fn": "remove-duplicate-lines"
+    },
+    "cross": []
+  },
+  {
+    "name": "Remove Empty Lines",
+    "slug": "remove-empty-lines",
+    "category": "text",
+    "desc": "Delete every blank line from your text.",
+    "engine": "text2text",
+    "params": {
+      "fn": "remove-empty-lines"
+    },
+    "cross": []
+  },
+  {
+    "name": "Remove Extra Spaces",
+    "slug": "remove-extra-spaces",
+    "category": "text",
+    "desc": "Collapse runs of spaces down to a single space.",
+    "engine": "text2text",
+    "params": {
+      "fn": "remove-extra-spaces"
+    },
+    "cross": []
+  },
+  {
+    "name": "Repeated Phrase Finder",
+    "slug": "repeated-phrase-finder",
+    "category": "text",
+    "desc": "Find phrases you have used more than once in a passage.",
+    "engine": "text2stats",
+    "params": {
+      "mode": "repeated-phrases"
+    },
+    "cross": []
+  },
+  {
+    "name": "Reverse Lines",
+    "slug": "reverse-lines",
+    "category": "text",
+    "desc": "Flip the order of every line in your text.",
+    "engine": "text2text",
+    "params": {
+      "fn": "reverse-lines"
+    },
+    "cross": []
+  },
+  {
+    "name": "Sentence Counter",
+    "slug": "sentence-counter",
+    "category": "text",
+    "desc": "Count sentences and see average length and readability.",
+    "engine": "text2stats",
+    "params": {
+      "mode": "sentence"
+    },
+    "cross": []
+  },
+  {
+    "name": "Shuffle Lines",
+    "slug": "shuffle-lines",
+    "category": "text",
+    "desc": "Randomise the order of lines in your text.",
+    "engine": "text2text",
+    "params": {
+      "fn": "shuffle-lines"
+    },
+    "cross": []
+  },
+  {
+    "name": "Smart Quotes to Straight",
+    "slug": "smart-quotes-to-straight",
+    "category": "text",
+    "desc": "Replace curly quotes and apostrophes with straight ones.",
+    "engine": "text2text",
+    "params": {
+      "fn": "smart-quotes"
+    },
+    "cross": []
+  },
+  {
+    "name": "Sort Lines",
+    "slug": "sort-lines",
+    "category": "text",
+    "desc": "Order lines alphabetically, naturally or by length.",
+    "engine": "text2text",
+    "params": {
+      "fn": "sort-lines"
+    },
+    "cross": []
+  },
+  {
+    "name": "Strip HTML Tags",
+    "slug": "strip-html-tags",
+    "category": "text",
+    "desc": "Remove HTML markup and leave just the plain text behind.",
+    "engine": "text2text",
+    "params": {
+      "fn": "strip-html-tags"
+    },
+    "cross": []
+  },
+  {
+    "name": "Text Analyzer",
+    "slug": "text-analyzer",
+    "category": "text",
+    "desc": "Get a quick breakdown of words, sentences, paragraphs and reading time.",
+    "engine": "text2stats",
+    "params": {
+      "mode": "counts"
+    },
+    "cross": []
+  },
+  {
+    "name": "Text Cleaner",
+    "slug": "text-cleaner",
+    "category": "text",
+    "desc": "Tidy messy text by trimming, deduping and sorting it in one pass.",
+    "engine": "custom",
+    "params": {
+      "note": "Cleans text with trim, dedupe, sort and blank-line removal options."
+    },
+    "cross": []
+  },
+  {
+    "name": "Text Diff",
+    "slug": "text-diff",
+    "category": "text",
+    "desc": "Compare two versions of a text side by side, line by line.",
+    "engine": "textdiff",
+    "params": {},
+    "cross": []
+  },
+  {
+    "name": "Trim Whitespace",
+    "slug": "trim-whitespace",
+    "category": "text",
+    "desc": "Remove leading and trailing spaces from every line.",
+    "engine": "text2text",
+    "params": {
+      "fn": "trim-lines"
+    },
+    "cross": []
+  },
+  {
+    "name": "Word Counter",
+    "slug": "word-counter",
+    "category": "text",
+    "desc": "Count the words in whatever you type or paste, live.",
+    "engine": "text2stats",
+    "params": {
+      "mode": "counts"
+    },
+    "cross": []
+  },
+  {
+    "name": "Add / Subtract Days",
+    "slug": "add-subtract-days",
+    "category": "utilities",
+    "desc": "Find the date a given number of days before or after another date.",
+    "engine": "custom",
+    "params": {},
+    "cross": []
+  },
+  {
+    "name": "Age Calculator",
+    "slug": "age-calculator",
+    "category": "utilities",
+    "desc": "Work out an exact age in years, months and days, plus the next birthday.",
+    "engine": "custom",
+    "params": {},
+    "cross": []
+  },
+  {
+    "name": "Area Converter",
+    "slug": "area-converter",
+    "category": "utilities",
+    "desc": "Change an area from one unit to another in seconds.",
+    "engine": "converter",
+    "params": {
+      "table": "area"
+    },
+    "cross": []
+  },
+  {
+    "name": "Average Calculator",
+    "slug": "average-calculator",
+    "category": "utilities",
+    "desc": "Find the mean of up to five numbers, along with their total.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "a",
+          "label": "Number 1",
+          "type": "number",
+          "def": 10
+        },
+        {
+          "id": "b",
+          "label": "Number 2",
+          "type": "number",
+          "def": 20
+        },
+        {
+          "id": "c",
+          "label": "Number 3",
+          "type": "number",
+          "def": 30
+        },
+        {
+          "id": "d",
+          "label": "Number 4",
+          "type": "number",
+          "def": 0
+        },
+        {
+          "id": "e",
+          "label": "Number 5",
+          "type": "number",
+          "def": 0
+        }
+      ],
+      "formula": "(a+b+c+d+e)/5",
+      "outputs": [
+        {
+          "id": "m",
+          "label": "Average",
+          "format": "number"
+        }
+      ]
+    },
+    "cross": []
+  },
+  {
+    "name": "BMI Calculator",
+    "slug": "bmi-calculator",
+    "category": "utilities",
+    "desc": "Work out body mass index and the healthy weight range for your height.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "w",
+          "label": "Weight",
+          "type": "number",
+          "def": 70,
+          "unit": "kg"
+        },
+        {
+          "id": "h",
+          "label": "Height",
+          "type": "number",
+          "def": 175,
+          "unit": "cm"
+        }
+      ],
+      "formula": "w/Math.pow(h/100,2)",
+      "outputs": [
+        {
+          "id": "b",
+          "label": "BMI",
+          "format": "decimal2"
+        }
+      ]
+    },
+    "cross": []
+  },
+  {
+    "name": "Bytes Converter",
+    "slug": "bytes-converter",
+    "category": "utilities",
+    "desc": "Change a data size between bytes, kilobytes, megabytes and larger units.",
+    "engine": "converter",
+    "params": {
+      "table": "bytes"
+    },
+    "cross": []
+  },
+  {
+    "name": "CAGR Calculator",
+    "slug": "cagr-calculator",
+    "category": "utilities",
+    "desc": "Find the steady yearly growth rate between a starting and ending value.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "s",
+          "label": "Start value",
+          "type": "number",
+          "def": 1000,
+          "unit": "$"
+        },
+        {
+          "id": "e",
+          "label": "End value",
+          "type": "number",
+          "def": 2000,
+          "unit": "$"
+        },
+        {
+          "id": "y",
+          "label": "Years",
+          "type": "number",
+          "def": 5
+        }
+      ],
+      "formula": "(Math.pow(e/s,1/y)-1)*100",
+      "outputs": [
+        {
+          "id": "r",
+          "label": "CAGR",
+          "format": "percent"
+        }
+      ]
+    },
+    "cross": []
+  },
+  {
+    "name": "Calorie Calculator (TDEE)",
+    "slug": "calorie-calculator-tdee",
+    "category": "utilities",
+    "desc": "Estimate daily calories for maintaining, losing or gaining weight.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "w",
+          "label": "Weight",
+          "type": "number",
+          "def": 70,
+          "unit": "kg"
+        },
+        {
+          "id": "h",
+          "label": "Height",
+          "type": "number",
+          "def": 175,
+          "unit": "cm"
+        },
+        {
+          "id": "a",
+          "label": "Age",
+          "type": "number",
+          "def": 25
+        }
+      ],
+      "formula": "10*w+6.25*h-5*a+5",
+      "outputs": [
+        {
+          "id": "c",
+          "label": "Daily calories (estimate)",
+          "format": "int"
+        }
+      ]
+    },
+    "cross": []
+  },
+  {
+    "name": "Compound Interest",
+    "slug": "compound-interest",
+    "category": "utilities",
+    "desc": "See how a lump sum grows when interest is added on top of interest.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "p",
+          "label": "Principal",
+          "type": "number",
+          "def": 1000,
+          "unit": "$"
+        },
+        {
+          "id": "r",
+          "label": "Annual rate",
+          "type": "number",
+          "def": 5,
+          "unit": "%"
+        },
+        {
+          "id": "t",
+          "label": "Years",
+          "type": "number",
+          "def": 10
+        }
+      ],
+      "formula": "p*Math.pow(1+r/100,t)",
+      "outputs": [
+        {
+          "id": "f",
+          "label": "Future value",
+          "format": "money"
+        }
+      ]
+    },
+    "cross": []
+  },
+  {
+    "name": "Countdown",
+    "slug": "countdown",
+    "category": "utilities",
+    "desc": "Watch a live countdown to a date, or time passed since one.",
+    "engine": "timer",
+    "params": {
+      "kind": "countdown"
+    },
+    "cross": []
+  },
+  {
+    "name": "Countdown Timer",
+    "slug": "countdown-timer",
+    "category": "utilities",
+    "desc": "Run a minutes-and-seconds timer that sounds an alarm when done.",
+    "engine": "timer",
+    "params": {
+      "kind": "countdown-timer"
+    },
+    "cross": []
+  },
+  {
+    "name": "Date Difference",
+    "slug": "date-difference",
+    "category": "utilities",
+    "desc": "Count the days, weeks and working days between two dates.",
+    "engine": "custom",
+    "params": {},
+    "cross": []
+  },
+  {
+    "name": "Dice Roller & Coin Flip",
+    "slug": "dice-roller-coin-flip",
+    "category": "utilities",
+    "desc": "Roll dice of any size or flip a coin for a quick decision.",
+    "engine": "generator",
+    "params": {
+      "kind": "dice"
+    },
+    "cross": []
+  },
+  {
+    "name": "Discount Calculator",
+    "slug": "discount-calculator",
+    "category": "utilities",
+    "desc": "Find the sale price and how much you save on a discounted item.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "p",
+          "label": "Original price",
+          "type": "number",
+          "def": 100,
+          "unit": "$"
+        },
+        {
+          "id": "d",
+          "label": "Discount",
+          "type": "number",
+          "def": 20,
+          "unit": "%"
+        }
+      ],
+      "formula": "p*(1-d/100)",
+      "outputs": [
+        {
+          "id": "s",
+          "label": "Sale price",
+          "format": "money"
+        }
+      ]
+    },
+    "cross": []
+  },
+  {
+    "name": "Duration Calculator",
+    "slug": "duration-calculator",
+    "category": "utilities",
+    "desc": "Add up lengths of time and convert the total between units.",
+    "engine": "converter",
+    "params": {
+      "table": "time"
+    },
+    "cross": []
+  },
+  {
+    "name": "EAN-13 Barcode",
+    "slug": "ean-13-barcode",
+    "category": "utilities",
+    "desc": "Make a retail product barcode with its check digit worked out for you.",
+    "engine": "qr",
+    "params": {
+      "kind": "ean-13"
+    },
+    "cross": []
+  },
+  {
+    "name": "Electricity Cost Calculator",
+    "slug": "electricity-cost-calculator",
+    "category": "utilities",
+    "desc": "Work out what running a device costs per day, month and year.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "w",
+          "label": "Power",
+          "type": "number",
+          "def": 100,
+          "unit": "W"
+        },
+        {
+          "id": "h",
+          "label": "Hours per day",
+          "type": "number",
+          "def": 8
+        },
+        {
+          "id": "r",
+          "label": "Electricity rate",
+          "type": "number",
+          "def": 0.15,
+          "unit": "$/kWh"
+        }
+      ],
+      "formula": "w*h/1000*r",
+      "outputs": [
+        {
+          "id": "c",
+          "label": "Cost per day",
+          "format": "money"
+        }
+      ]
+    },
+    "cross": []
+  },
+  {
+    "name": "EMI Calculator",
+    "slug": "emi-calculator",
+    "category": "utilities",
+    "desc": "Work out the fixed monthly instalment for any loan.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "p",
+          "label": "Loan amount",
+          "type": "number",
+          "def": 10000,
+          "unit": "$"
+        },
+        {
+          "id": "r",
+          "label": "Annual rate",
+          "type": "number",
+          "def": 6,
+          "unit": "%"
+        },
+        {
+          "id": "y",
+          "label": "Years",
+          "type": "number",
+          "def": 5
+        }
+      ],
+      "formula": "p*(r/1200)*Math.pow(1+r/1200,y*12)/(Math.pow(1+r/1200,y*12)-1)",
+      "outputs": [
+        {
+          "id": "m",
+          "label": "Monthly EMI",
+          "format": "money"
+        }
+      ]
+    },
+    "cross": []
+  },
+  {
+    "name": "Exponent & Root Calculator",
+    "slug": "exponent-root-calculator",
+    "category": "utilities",
+    "desc": "Raise a number to a power or take its nth root.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "b",
+          "label": "Base",
+          "type": "number",
+          "def": 2
+        },
+        {
+          "id": "e",
+          "label": "Exponent",
+          "type": "number",
+          "def": 10
+        }
+      ],
+      "formula": "Math.pow(b,e)",
+      "outputs": [
+        {
+          "id": "r",
+          "label": "Result",
+          "format": "number"
+        }
+      ]
+    },
+    "cross": []
+  },
+  {
+    "name": "Factorial Calculator",
+    "slug": "factorial-calculator",
+    "category": "utilities",
+    "desc": "Work out n factorial exactly, even for large numbers.",
+    "engine": "custom",
+    "params": {},
+    "cross": []
+  },
+  {
+    "name": "Fraction Calculator",
+    "slug": "fraction-calculator",
+    "category": "utilities",
+    "desc": "Work out fractions by adding, subtracting, multiplying and dividing them.",
+    "engine": "custom",
+    "params": {},
+    "cross": []
+  },
+  {
+    "name": "Fuel Cost Calculator",
+    "slug": "fuel-cost-calculator",
+    "category": "utilities",
+    "desc": "Estimate what a trip will cost in fuel from distance, economy and price.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "d",
+          "label": "Distance",
+          "type": "number",
+          "def": 100,
+          "unit": "km"
+        },
+        {
+          "id": "e",
+          "label": "Fuel economy",
+          "type": "number",
+          "def": 15,
+          "unit": "km/l"
+        },
+        {
+          "id": "p",
+          "label": "Fuel price",
+          "type": "number",
+          "def": 1.5,
+          "unit": "$/l"
+        }
+      ],
+      "formula": "d/e*p",
+      "outputs": [
+        {
+          "id": "c",
+          "label": "Fuel cost",
+          "format": "money"
+        }
+      ]
+    },
+    "cross": []
+  },
+  {
+    "name": "GCD & LCM Calculator",
+    "slug": "gcd-lcm-calculator",
+    "category": "utilities",
+    "desc": "Find the largest shared divisor and the smallest shared multiple of two numbers.",
+    "engine": "custom",
+    "params": {},
+    "cross": []
+  },
+  {
+    "name": "Inflation Calculator",
+    "slug": "inflation-calculator",
+    "category": "utilities",
+    "desc": "See what something will cost in future and what money will be worth then.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "a",
+          "label": "Amount today",
+          "type": "number",
+          "def": 100,
+          "unit": "$"
+        },
+        {
+          "id": "r",
+          "label": "Inflation rate",
+          "type": "number",
+          "def": 3,
+          "unit": "%"
+        },
+        {
+          "id": "y",
+          "label": "Years",
+          "type": "number",
+          "def": 10
+        }
+      ],
+      "formula": "a*Math.pow(1+r/100,y)",
+      "outputs": [
+        {
+          "id": "f",
+          "label": "Future cost",
+          "format": "money"
+        }
+      ]
+    },
+    "cross": []
+  },
+  {
+    "name": "ISO 8601 Formatter",
+    "slug": "iso-8601-formatter",
+    "category": "utilities",
+    "desc": "Show a date in standard ISO, RFC and Unix formats.",
+    "engine": "converter",
+    "params": {
+      "table": "timestamp"
+    },
+    "cross": []
+  },
+  {
+    "name": "Length Converter",
+    "slug": "length-converter",
+    "category": "utilities",
+    "desc": "Change a length from one unit to another in seconds.",
+    "engine": "converter",
+    "params": {
+      "table": "length"
+    },
+    "cross": []
+  },
+  {
+    "name": "Loan Calculator",
+    "slug": "loan-calculator",
+    "category": "utilities",
+    "desc": "Work out the monthly repayment and total cost of a loan.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "p",
+          "label": "Loan amount",
+          "type": "number",
+          "def": 10000,
+          "unit": "$"
+        },
+        {
+          "id": "r",
+          "label": "Annual rate",
+          "type": "number",
+          "def": 6,
+          "unit": "%"
+        },
+        {
+          "id": "y",
+          "label": "Years",
+          "type": "number",
+          "def": 5
+        }
+      ],
+      "formula": "p*(r/1200)*Math.pow(1+r/1200,y*12)/(Math.pow(1+r/1200,y*12)-1)",
+      "outputs": [
+        {
+          "id": "m",
+          "label": "Monthly payment",
+          "format": "money"
+        }
+      ]
+    },
+    "cross": []
+  },
+  {
+    "name": "Logarithm Calculator",
+    "slug": "logarithm-calculator",
+    "category": "utilities",
+    "desc": "Find the logarithm of a number in any base, including natural and base-2 logs.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "v",
+          "label": "Value",
+          "type": "number",
+          "def": 100
+        },
+        {
+          "id": "b",
+          "label": "Base",
+          "type": "number",
+          "def": 10
+        }
+      ],
+      "formula": "Math.log(v)/Math.log(b)",
+      "outputs": [
+        {
+          "id": "r",
+          "label": "Logarithm",
+          "format": "number"
+        }
+      ]
+    },
+    "cross": []
+  },
+  {
+    "name": "Modulo Calculator",
+    "slug": "modulo-calculator",
+    "category": "utilities",
+    "desc": "Find the remainder after division and the whole-number quotient.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "a",
+          "label": "Dividend",
+          "type": "number",
+          "def": 17
+        },
+        {
+          "id": "b",
+          "label": "Divisor",
+          "type": "number",
+          "def": 5
+        }
+      ],
+      "formula": "a%b",
+      "outputs": [
+        {
+          "id": "r",
+          "label": "Remainder",
+          "format": "int"
+        }
+      ]
+    },
+    "cross": []
+  },
+  {
+    "name": "Number to Words",
+    "slug": "number-to-words",
+    "category": "utilities",
+    "desc": "Write any number out in full English words.",
+    "engine": "converter",
+    "params": {
+      "table": "words"
+    },
+    "cross": []
+  },
+  {
+    "name": "Percentage Calculator",
+    "slug": "percentage-calculator",
+    "category": "utilities",
+    "desc": "Find what a percentage of a number comes to.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "v",
+          "label": "Value",
+          "type": "number",
+          "def": 200
+        },
+        {
+          "id": "p",
+          "label": "Percent",
+          "type": "number",
+          "def": 15,
+          "unit": "%"
+        }
+      ],
+      "formula": "v*p/100",
+      "outputs": [
+        {
+          "id": "r",
+          "label": "Result",
+          "format": "number"
+        }
+      ]
+    },
+    "cross": []
+  },
+  {
+    "name": "Percentage Change",
+    "slug": "percentage-change",
+    "category": "utilities",
+    "desc": "See how much a value rose or fell as a percentage.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "o",
+          "label": "Old value",
+          "type": "number",
+          "def": 100
+        },
+        {
+          "id": "n",
+          "label": "New value",
+          "type": "number",
+          "def": 120
+        }
+      ],
+      "formula": "(n-o)/o*100",
+      "outputs": [
+        {
+          "id": "r",
+          "label": "Change",
+          "format": "percent"
+        }
+      ]
+    },
+    "cross": []
+  },
+  {
+    "name": "Pomodoro Timer",
+    "slug": "pomodoro-timer",
+    "category": "utilities",
+    "desc": "Run focus and break rounds with sound to structure work sessions.",
+    "engine": "timer",
+    "params": {
+      "kind": "pomodoro"
+    },
+    "cross": []
+  },
+  {
+    "name": "Prime Number Checker",
+    "slug": "prime-number-checker",
+    "category": "utilities",
+    "desc": "Check whether a number is prime and see its factors.",
+    "engine": "custom",
+    "params": {},
+    "cross": []
+  },
+  {
+    "name": "Proportion Calculator",
+    "slug": "proportion-calculator",
+    "category": "utilities",
+    "desc": "Solve a proportion for its missing value and simplify the ratio.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "a",
+          "label": "First value (a)",
+          "type": "number",
+          "def": 2
+        },
+        {
+          "id": "b",
+          "label": "Second value (b)",
+          "type": "number",
+          "def": 3
+        },
+        {
+          "id": "c",
+          "label": "Third value (c)",
+          "type": "number",
+          "def": 4
+        }
+      ],
+      "formula": "b*c/a",
+      "outputs": [
+        {
+          "id": "x",
+          "label": "Missing value (x)",
+          "format": "number"
+        }
+      ]
+    },
+    "cross": []
+  },
+  {
+    "name": "QR Code Scanner",
+    "slug": "qr-code-scanner",
+    "category": "utilities",
+    "desc": "Read the contents of a QR code from an image or your camera.",
+    "engine": "qr",
+    "params": {
+      "kind": "scan"
+    },
+    "cross": []
+  },
+  {
+    "name": "Quadratic Equation Solver",
+    "slug": "quadratic-equation-solver",
+    "category": "utilities",
+    "desc": "Solve a quadratic equation and get its real or complex roots.",
+    "engine": "custom",
+    "params": {},
+    "cross": []
+  },
+  {
+    "name": "Random Color Generator",
+    "slug": "random-color-generator",
+    "category": "utilities",
+    "desc": "Generate random colours and see them in HEX, RGB and HSL.",
+    "engine": "generator",
+    "params": {
+      "kind": "color"
+    },
+    "cross": []
+  },
+  {
+    "name": "Random Name Generator",
+    "slug": "random-name-generator",
+    "category": "utilities",
+    "desc": "Generate made-up names and usernames for testing or placeholder use.",
+    "engine": "generator",
+    "params": {
+      "kind": "name"
+    },
+    "cross": []
+  },
+  {
+    "name": "Random Number Generator",
+    "slug": "random-number-generator",
+    "category": "utilities",
+    "desc": "Generate secure random numbers in any range, unique or sorted.",
+    "engine": "generator",
+    "params": {
+      "kind": "number",
+      "min": 1,
+      "max": 100
+    },
+    "cross": []
+  },
+  {
+    "name": "Random Picker",
+    "slug": "random-picker",
+    "category": "utilities",
+    "desc": "Pick winners fairly or shuffle a list into a random order.",
+    "engine": "custom",
+    "params": {},
+    "cross": []
+  },
+  {
+    "name": "Ratio Calculator",
+    "slug": "ratio-calculator",
+    "category": "utilities",
+    "desc": "Simplify a ratio or find the missing value in a proportion.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "a",
+          "label": "First value (a)",
+          "type": "number",
+          "def": 2
+        },
+        {
+          "id": "b",
+          "label": "Second value (b)",
+          "type": "number",
+          "def": 3
+        },
+        {
+          "id": "c",
+          "label": "Third value (c)",
+          "type": "number",
+          "def": 4
+        }
+      ],
+      "formula": "b*c/a",
+      "outputs": [
+        {
+          "id": "x",
+          "label": "Missing value (x)",
+          "format": "number"
+        }
+      ]
+    },
+    "cross": []
+  },
+  {
+    "name": "Relative Time",
+    "slug": "relative-time",
+    "category": "utilities",
+    "desc": "Turn any date into a friendly phrase like three days ago or in two hours.",
+    "engine": "custom",
+    "params": {},
+    "cross": []
+  },
+  {
+    "name": "Resolution Calculator",
+    "slug": "resolution-calculator",
+    "category": "utilities",
+    "desc": "Work out megapixels and pixel density from an image's dimensions.",
+    "engine": "converter",
+    "params": {
+      "table": "resolution"
+    },
+    "cross": []
+  },
+  {
+    "name": "Roman Numeral Converter",
+    "slug": "roman-numeral-converter",
+    "category": "utilities",
+    "desc": "Convert numbers to Roman numerals and back again.",
+    "engine": "converter",
+    "params": {
+      "table": "roman"
+    },
+    "cross": []
+  },
+  {
+    "name": "Rule of 72",
+    "slug": "rule-of-72",
+    "category": "utilities",
+    "desc": "Estimate how many years it takes for an investment to double.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "r",
+          "label": "Annual return",
+          "type": "number",
+          "def": 6,
+          "unit": "%"
+        }
+      ],
+      "formula": "72/r",
+      "outputs": [
+        {
+          "id": "y",
+          "label": "Years to double",
+          "format": "number"
+        }
+      ]
+    },
+    "cross": []
+  },
+  {
+    "name": "Running Pace Calculator",
+    "slug": "running-pace-calculator",
+    "category": "utilities",
+    "desc": "Work out your pace and predicted times for other race distances.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "d",
+          "label": "Distance",
+          "type": "number",
+          "def": 10,
+          "unit": "km"
+        },
+        {
+          "id": "m",
+          "label": "Time",
+          "type": "number",
+          "def": 60,
+          "unit": "min"
+        }
+      ],
+      "formula": "m/d",
+      "outputs": [
+        {
+          "id": "p",
+          "label": "Pace (min/km)",
+          "format": "decimal2"
+        }
+      ]
+    },
+    "cross": []
+  },
+  {
+    "name": "Savings Goal Calculator",
+    "slug": "savings-goal-calculator",
+    "category": "utilities",
+    "desc": "Find how many months of saving it takes to reach a target amount.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "g",
+          "label": "Savings goal",
+          "type": "number",
+          "def": 5000,
+          "unit": "$"
+        },
+        {
+          "id": "m",
+          "label": "Monthly saving",
+          "type": "number",
+          "def": 200,
+          "unit": "$"
+        }
+      ],
+      "formula": "g/m",
+      "outputs": [
+        {
+          "id": "n",
+          "label": "Months needed",
+          "format": "int"
+        }
+      ]
+    },
+    "cross": []
+  },
+  {
+    "name": "Scientific Calculator",
+    "slug": "scientific-calculator",
+    "category": "utilities",
+    "desc": "A scientific calculator with trig, logs, powers, factorials and a history log.",
+    "engine": "custom",
+    "params": {
+      "note": "Full keypad calculator UI with trig, logs, powers, factorials and history."
+    },
+    "cross": []
+  },
+  {
+    "name": "Scientific Calculator Pro",
+    "slug": "scientific-calculator-pro",
+    "category": "utilities",
+    "desc": "A full-featured scientific calculator with advanced functions, memory and a history log.",
+    "engine": "custom",
+    "params": {
+      "note": "Full keypad calculator UI with trig, logs, powers, roots, factorials, nCr, memory and history."
+    },
+    "cross": []
+  },
+  {
+    "name": "SIP Calculator",
+    "slug": "sip-calculator",
+    "category": "utilities",
+    "desc": "Estimate what regular monthly investing could grow to over time.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "m",
+          "label": "Monthly investment",
+          "type": "number",
+          "def": 100,
+          "unit": "$"
+        },
+        {
+          "id": "r",
+          "label": "Annual return",
+          "type": "number",
+          "def": 10,
+          "unit": "%"
+        },
+        {
+          "id": "y",
+          "label": "Years",
+          "type": "number",
+          "def": 10
+        }
+      ],
+      "formula": "m*((Math.pow(1+r/1200,y*12)-1)/(r/1200))*(1+r/1200)",
+      "outputs": [
+        {
+          "id": "f",
+          "label": "Future value",
+          "format": "money"
+        }
+      ]
+    },
+    "cross": []
+  },
+  {
+    "name": "Speed Converter",
+    "slug": "speed-converter",
+    "category": "utilities",
+    "desc": "Change a speed from one unit to another in seconds.",
+    "engine": "converter",
+    "params": {
+      "table": "speed"
+    },
+    "cross": []
+  },
+  {
+    "name": "Split Bill Calculator",
+    "slug": "split-bill-calculator",
+    "category": "utilities",
+    "desc": "Split a bill and tip evenly between everyone at the table.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "b",
+          "label": "Bill",
+          "type": "number",
+          "def": 100,
+          "unit": "$"
+        },
+        {
+          "id": "t",
+          "label": "Tip",
+          "type": "number",
+          "def": 10,
+          "unit": "%"
+        },
+        {
+          "id": "n",
+          "label": "People",
+          "type": "number",
+          "def": 4
+        }
+      ],
+      "formula": "b*(1+t/100)/n",
+      "outputs": [
+        {
+          "id": "s",
+          "label": "Each person pays",
+          "format": "money"
+        }
+      ]
+    },
+    "cross": []
+  },
+  {
+    "name": "Stopwatch",
+    "slug": "stopwatch",
+    "category": "utilities",
+    "desc": "Time something precisely with lap times.",
+    "engine": "timer",
+    "params": {
+      "kind": "stopwatch"
+    },
+    "cross": []
+  },
+  {
+    "name": "Temperature Converter",
+    "slug": "temperature-converter",
+    "category": "utilities",
+    "desc": "Change a temperature between Celsius, Fahrenheit and Kelvin.",
+    "engine": "converter",
+    "params": {
+      "table": "temp"
+    },
+    "cross": []
+  },
+  {
+    "name": "Time Calculator",
+    "slug": "time-calculator",
+    "category": "utilities",
+    "desc": "Convert a length of time between hours, minutes and seconds.",
+    "engine": "converter",
+    "params": {
+      "table": "time"
+    },
+    "cross": []
+  },
+  {
+    "name": "Time Zone Converter",
+    "slug": "time-zone-converter",
+    "category": "utilities",
+    "desc": "See what the same moment is in another time zone.",
+    "engine": "converter",
+    "params": {
+      "table": "timezone"
+    },
+    "cross": []
+  },
+  {
+    "name": "Tip Calculator",
+    "slug": "tip-calculator",
+    "category": "utilities",
+    "desc": "Add a tip to a bill and see the total to pay.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "b",
+          "label": "Bill",
+          "type": "number",
+          "def": 50,
+          "unit": "$"
+        },
+        {
+          "id": "t",
+          "label": "Tip",
+          "type": "number",
+          "def": 15,
+          "unit": "%"
+        }
+      ],
+      "formula": "b*(1+t/100)",
+      "outputs": [
+        {
+          "id": "r",
+          "label": "Total with tip",
+          "format": "money"
+        }
+      ]
+    },
+    "cross": []
+  },
+  {
+    "name": "Unit Converter",
+    "slug": "unit-converter",
+    "category": "utilities",
+    "desc": "Convert measurements between different unit systems in one place.",
+    "engine": "custom",
+    "params": {},
+    "cross": []
+  },
+  {
+    "name": "Unit Price Comparison",
+    "slug": "unit-price-comparison",
+    "category": "utilities",
+    "desc": "Compare packs by working out the price of a single gram, millilitre or piece.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "p",
+          "label": "Pack price",
+          "type": "number",
+          "def": 5,
+          "unit": "$"
+        },
+        {
+          "id": "q",
+          "label": "Pack quantity",
+          "type": "number",
+          "def": 500
+        }
+      ],
+      "formula": "p/q",
+      "outputs": [
+        {
+          "id": "u",
+          "label": "Price per unit",
+          "format": "decimal2"
+        }
+      ]
+    },
+    "cross": []
+  },
+  {
+    "name": "UPC-A Barcode",
+    "slug": "upc-a-barcode",
+    "category": "utilities",
+    "desc": "Make a barcode in the format used by shops in the US and Canada.",
+    "engine": "qr",
+    "params": {
+      "kind": "upc-a"
+    },
+    "cross": []
+  },
+  {
+    "name": "Volume Converter",
+    "slug": "volume-converter",
+    "category": "utilities",
+    "desc": "Change a volume from one unit to another in seconds.",
+    "engine": "converter",
+    "params": {
+      "table": "volume"
+    },
+    "cross": []
+  },
+  {
+    "name": "Week Number",
+    "slug": "week-number",
+    "category": "utilities",
+    "desc": "Find the ISO week number and day of the year for any date.",
+    "engine": "timer",
+    "params": {
+      "kind": "week-number"
+    },
+    "cross": []
+  },
+  {
+    "name": "Weight Converter",
+    "slug": "weight-converter",
+    "category": "utilities",
+    "desc": "Change a weight from one unit to another in seconds.",
+    "engine": "converter",
+    "params": {
+      "table": "mass"
+    },
+    "cross": []
+  },
+  {
+    "name": "Weighted Average",
+    "slug": "weighted-average-calculator",
+    "category": "utilities",
+    "desc": "Find an average where some values count more than others.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "a",
+          "label": "Value 1",
+          "type": "number",
+          "def": 80
+        },
+        {
+          "id": "w",
+          "label": "Weight 1",
+          "type": "number",
+          "def": 2
+        },
+        {
+          "id": "b",
+          "label": "Value 2",
+          "type": "number",
+          "def": 90
+        },
+        {
+          "id": "x",
+          "label": "Weight 2",
+          "type": "number",
+          "def": 3
+        }
+      ],
+      "formula": "(a*w+b*x)/(w+x)",
+      "outputs": [
+        {
+          "id": "m",
+          "label": "Weighted average",
+          "format": "number"
+        }
+      ]
+    },
+    "cross": []
+  },
+  {
+    "name": "Wi-Fi QR Code",
+    "slug": "wifi-qr-code",
+    "category": "utilities",
+    "desc": "Create a QR code that lets guests join your Wi-Fi with one scan.",
+    "engine": "qr",
+    "params": {
+      "kind": "wifi"
+    },
+    "cross": []
+  },
+  {
+    "name": "Working Days Calculator",
+    "slug": "working-days-calculator",
+    "category": "utilities",
+    "desc": "Count the working days between two dates, skipping weekends and holidays.",
+    "engine": "custom",
+    "params": {},
+    "cross": []
+  },
+  {
+    "name": "World Clock",
+    "slug": "world-clock",
+    "category": "utilities",
+    "desc": "Check the current time in cities around the world.",
+    "engine": "timer",
+    "params": {
+      "kind": "world-clock"
+    },
+    "cross": []
+  }
+]
