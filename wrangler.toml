@@ -1,0 +1,14 @@
+# Cloudflare Worker — jellykit-clone
+# Static site served via Workers Static Assets (site root = project root).
+# Deploy: wrangler login && npx wrangler deploy
+# No build step: the site is plain HTML/CSS/JS with relative paths, so the
+# exact same files also deploy to GitHub Pages.
+
+name = "jellykit-clone"
+compatibility_date = "2026-12-07"
+
+main = "worker.js"
+
+[assets]
+directory = "./"
+binding = "ASSETS"

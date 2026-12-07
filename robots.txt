@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://parithosh-varma.github.io/Jellykit-clone/sitemap.xml
