@@ -1,0 +1,739 @@
+[
+  {
+    "name": "QR Code Generator",
+    "slug": "qr-code-generator",
+    "category": "business",
+    "desc": "Make a QR code for a link, text, Wi-Fi or contact and download it as an image.",
+    "engine": "qr",
+    "params": {
+      "kind": "qr"
+    },
+    "cross": [
+      "utilities",
+      "social"
+    ]
+  },
+  {
+    "name": "Invoice Generator",
+    "slug": "invoice-generator",
+    "category": "business",
+    "desc": "Create a professional invoice with line items, tax and discounts, ready to save as PDF.",
+    "engine": "docgen",
+    "params": {
+      "kind": "invoice"
+    }
+  },
+  {
+    "name": "Receipt Generator",
+    "slug": "receipt-generator",
+    "category": "business",
+    "desc": "Create a payment receipt you can print or save as a PDF.",
+    "engine": "docgen",
+    "params": {
+      "kind": "receipt"
+    }
+  },
+  {
+    "name": "Quote / Estimate Generator",
+    "slug": "quote-estimate-generator",
+    "category": "business",
+    "desc": "Put together a price quote with a validity date for a customer.",
+    "engine": "docgen",
+    "params": {
+      "kind": "quote"
+    }
+  },
+  {
+    "name": "Simple Bill Generator",
+    "slug": "simple-bill-generator",
+    "category": "business",
+    "desc": "Make a quick, simple bill for a customer in moments.",
+    "engine": "docgen",
+    "params": {
+      "kind": "bill"
+    }
+  },
+  {
+    "name": "Expense Report",
+    "slug": "expense-report",
+    "category": "business",
+    "desc": "List itemised expenses in a tidy report for reimbursement.",
+    "engine": "docgen",
+    "params": {
+      "kind": "expense"
+    }
+  },
+  {
+    "name": "Packing Slip",
+    "slug": "packing-slip",
+    "category": "business",
+    "desc": "List what is inside a shipment, without showing any prices.",
+    "engine": "docgen",
+    "params": {
+      "kind": "packing-slip"
+    }
+  },
+  {
+    "name": "Profit Margin Calculator",
+    "slug": "profit-margin-calculator",
+    "category": "business",
+    "desc": "Work out margin, markup and profit from what something costs and sells for.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "c",
+          "label": "Cost",
+          "type": "number",
+          "def": 60,
+          "unit": "$"
+        },
+        {
+          "id": "p",
+          "label": "Price",
+          "type": "number",
+          "def": 100,
+          "unit": "$"
+        }
+      ],
+      "formula": "(p-c)/p*100",
+      "outputs": [
+        {
+          "id": "m",
+          "label": "Profit margin",
+          "format": "percent"
+        }
+      ]
+    }
+  },
+  {
+    "name": "Markup Calculator",
+    "slug": "markup-calculator",
+    "category": "business",
+    "desc": "Set a selling price from cost plus a markup percentage.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "c",
+          "label": "Cost",
+          "type": "number",
+          "def": 60,
+          "unit": "$"
+        },
+        {
+          "id": "m",
+          "label": "Markup",
+          "type": "number",
+          "def": 40,
+          "unit": "%"
+        }
+      ],
+      "formula": "c*(1+m/100)",
+      "outputs": [
+        {
+          "id": "s",
+          "label": "Selling price",
+          "format": "money"
+        }
+      ]
+    }
+  },
+  {
+    "name": "Break-even Calculator",
+    "slug": "break-even-calculator",
+    "category": "business",
+    "desc": "Find how many units you must sell to cover your costs.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "f",
+          "label": "Fixed costs",
+          "type": "number",
+          "def": 5000,
+          "unit": "$"
+        },
+        {
+          "id": "p",
+          "label": "Price per unit",
+          "type": "number",
+          "def": 50,
+          "unit": "$"
+        },
+        {
+          "id": "v",
+          "label": "Variable cost per unit",
+          "type": "number",
+          "def": 20,
+          "unit": "$"
+        }
+      ],
+      "formula": "f/(p-v)",
+      "outputs": [
+        {
+          "id": "u",
+          "label": "Units to break even",
+          "format": "int"
+        }
+      ]
+    }
+  },
+  {
+    "name": "Revenue Calculator",
+    "slug": "revenue-calculator",
+    "category": "business",
+    "desc": "Work out revenue now and how it could grow month by month.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "p",
+          "label": "Price per unit",
+          "type": "number",
+          "def": 50,
+          "unit": "$"
+        },
+        {
+          "id": "u",
+          "label": "Units sold",
+          "type": "number",
+          "def": 100
+        }
+      ],
+      "formula": "p*u",
+      "outputs": [
+        {
+          "id": "r",
+          "label": "Revenue",
+          "format": "money"
+        }
+      ]
+    }
+  },
+  {
+    "name": "Commission Calculator",
+    "slug": "commission-calculator",
+    "category": "business",
+    "desc": "Work out sales commission and total earnings from a deal.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "s",
+          "label": "Sales amount",
+          "type": "number",
+          "def": 10000,
+          "unit": "$"
+        },
+        {
+          "id": "r",
+          "label": "Commission rate",
+          "type": "number",
+          "def": 5,
+          "unit": "%"
+        }
+      ],
+      "formula": "s*r/100",
+      "outputs": [
+        {
+          "id": "c",
+          "label": "Commission",
+          "format": "money"
+        }
+      ]
+    }
+  },
+  {
+    "name": "Hourly ↔ Annual Salary",
+    "slug": "hourly-annual-salary",
+    "category": "business",
+    "desc": "Convert pay between hourly, weekly, monthly and yearly figures.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "h",
+          "label": "Hourly rate",
+          "type": "number",
+          "def": 25,
+          "unit": "$"
+        },
+        {
+          "id": "w",
+          "label": "Hours per week",
+          "type": "number",
+          "def": 40
+        }
+      ],
+      "formula": "h*w*52",
+      "outputs": [
+        {
+          "id": "a",
+          "label": "Annual salary",
+          "format": "money"
+        }
+      ]
+    },
+    "cross": [
+      "utilities"
+    ]
+  },
+  {
+    "name": "ROI Calculator",
+    "slug": "roi-calculator",
+    "category": "business",
+    "desc": "Measure the return on an investment, including the yearly rate.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "g",
+          "label": "Final value",
+          "type": "number",
+          "def": 1200,
+          "unit": "$"
+        },
+        {
+          "id": "c",
+          "label": "Cost",
+          "type": "number",
+          "def": 1000,
+          "unit": "$"
+        }
+      ],
+      "formula": "(g-c)/c*100",
+      "outputs": [
+        {
+          "id": "r",
+          "label": "ROI",
+          "format": "percent"
+        }
+      ]
+    },
+    "cross": [
+      "utilities"
+    ]
+  },
+  {
+    "name": "ROAS Calculator",
+    "slug": "roas-calculator",
+    "category": "business",
+    "desc": "Measure the return earned on advertising spend.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "r",
+          "label": "Revenue from ads",
+          "type": "number",
+          "def": 5000,
+          "unit": "$"
+        },
+        {
+          "id": "s",
+          "label": "Ad spend",
+          "type": "number",
+          "def": 1000,
+          "unit": "$"
+        }
+      ],
+      "formula": "r/s*100",
+      "outputs": [
+        {
+          "id": "o",
+          "label": "ROAS",
+          "format": "percent"
+        }
+      ]
+    }
+  },
+  {
+    "name": "Conversion Rate Calculator",
+    "slug": "conversion-rate-calculator",
+    "category": "business",
+    "desc": "See what share of visitors turn into customers or sign-ups.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "c",
+          "label": "Conversions",
+          "type": "number",
+          "def": 50
+        },
+        {
+          "id": "v",
+          "label": "Visitors",
+          "type": "number",
+          "def": 1000
+        }
+      ],
+      "formula": "c/v*100",
+      "outputs": [
+        {
+          "id": "r",
+          "label": "Conversion rate",
+          "format": "percent"
+        }
+      ]
+    }
+  },
+  {
+    "name": "CTR Calculator",
+    "slug": "ctr-calculator",
+    "category": "business",
+    "desc": "Work out the click-through rate from impressions and clicks.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "c",
+          "label": "Clicks",
+          "type": "number",
+          "def": 100
+        },
+        {
+          "id": "i",
+          "label": "Impressions",
+          "type": "number",
+          "def": 10000
+        }
+      ],
+      "formula": "c/i*100",
+      "outputs": [
+        {
+          "id": "r",
+          "label": "CTR",
+          "format": "percent"
+        }
+      ]
+    }
+  },
+  {
+    "name": "CPM Calculator",
+    "slug": "cpm-calculator",
+    "category": "business",
+    "desc": "Work out the cost of a thousand ad impressions.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "c",
+          "label": "Cost",
+          "type": "number",
+          "def": 50,
+          "unit": "$"
+        },
+        {
+          "id": "i",
+          "label": "Impressions",
+          "type": "number",
+          "def": 10000
+        }
+      ],
+      "formula": "c/i*1000",
+      "outputs": [
+        {
+          "id": "r",
+          "label": "CPM",
+          "format": "money"
+        }
+      ]
+    }
+  },
+  {
+    "name": "CPC Calculator",
+    "slug": "cpc-calculator",
+    "category": "business",
+    "desc": "Work out the average cost of a single ad click.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "c",
+          "label": "Cost",
+          "type": "number",
+          "def": 100,
+          "unit": "$"
+        },
+        {
+          "id": "cl",
+          "label": "Clicks",
+          "type": "number",
+          "def": 200
+        }
+      ],
+      "formula": "c/cl",
+      "outputs": [
+        {
+          "id": "r",
+          "label": "CPC",
+          "format": "money"
+        }
+      ]
+    }
+  },
+  {
+    "name": "Timesheet to Invoice",
+    "slug": "timesheet-to-invoice",
+    "category": "business",
+    "desc": "Turn hours worked at a rate into a finished invoice.",
+    "engine": "docgen",
+    "params": {
+      "kind": "timesheet"
+    }
+  },
+  {
+    "name": "Purchase Order Generator",
+    "slug": "purchase-order-generator",
+    "category": "business",
+    "desc": "Create a purchase order to send to a supplier.",
+    "engine": "docgen",
+    "params": {
+      "kind": "purchase-order"
+    }
+  },
+  {
+    "name": "Proforma Invoice",
+    "slug": "proforma-invoice",
+    "category": "business",
+    "desc": "Create a preliminary invoice for a quote or customs paperwork.",
+    "engine": "docgen",
+    "params": {
+      "kind": "proforma"
+    }
+  },
+  {
+    "name": "Credit Note",
+    "slug": "credit-note",
+    "category": "business",
+    "desc": "Issue a credit note for a refund or to correct an invoice.",
+    "engine": "docgen",
+    "params": {
+      "kind": "credit-note"
+    }
+  },
+  {
+    "name": "Freelance Rate Calculator",
+    "slug": "freelance-rate-calculator",
+    "category": "business",
+    "desc": "Work out an hourly or day rate from your income goal, costs and tax.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "g",
+          "label": "Annual income goal",
+          "type": "number",
+          "def": 60000,
+          "unit": "$"
+        },
+        {
+          "id": "h",
+          "label": "Billable hours per year",
+          "type": "number",
+          "def": 1000
+        }
+      ],
+      "formula": "g/h",
+      "outputs": [
+        {
+          "id": "r",
+          "label": "Hourly rate",
+          "format": "money"
+        }
+      ]
+    },
+    "cross": [
+      "utilities"
+    ]
+  },
+  {
+    "name": "Signature Extractor",
+    "slug": "signature-extractor",
+    "category": "business",
+    "desc": "Lift a handwritten signature off paper and save it as a transparent image.",
+    "engine": "image",
+    "params": {
+      "op": "signature-extractor"
+    },
+    "cross": [
+      "images"
+    ]
+  },
+  {
+    "name": "UTM Link Builder",
+    "slug": "utm-link-builder",
+    "category": "business",
+    "desc": "Build campaign links with tracking parameters for source, medium and campaign.",
+    "engine": "misc",
+    "params": {
+      "op": "utm-builder"
+    },
+    "cross": [
+      "developer",
+      "social"
+    ]
+  },
+  {
+    "name": "Simple Interest",
+    "slug": "simple-interest",
+    "category": "business",
+    "desc": "Work out interest on a sum without any compounding.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "p",
+          "label": "Principal",
+          "type": "number",
+          "def": 1000,
+          "unit": "$"
+        },
+        {
+          "id": "r",
+          "label": "Annual rate",
+          "type": "number",
+          "def": 5,
+          "unit": "%"
+        },
+        {
+          "id": "t",
+          "label": "Years",
+          "type": "number",
+          "def": 3
+        }
+      ],
+      "formula": "p*r*t/100",
+      "outputs": [
+        {
+          "id": "i",
+          "label": "Interest",
+          "format": "money"
+        }
+      ]
+    },
+    "cross": [
+      "utilities"
+    ]
+  },
+  {
+    "name": "VAT / GST / Sales Tax",
+    "slug": "vat-gst-sales-tax",
+    "category": "business",
+    "desc": "Add tax to a price or strip it out to see the net amount.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "p",
+          "label": "Price",
+          "type": "number",
+          "def": 100,
+          "unit": "$"
+        },
+        {
+          "id": "r",
+          "label": "Tax rate",
+          "type": "number",
+          "def": 18,
+          "unit": "%"
+        }
+      ],
+      "formula": "p*(1+r/100)",
+      "outputs": [
+        {
+          "id": "t",
+          "label": "Price including tax",
+          "format": "money"
+        }
+      ]
+    },
+    "cross": [
+      "utilities"
+    ]
+  },
+  {
+    "name": "Mortgage Calculator",
+    "slug": "mortgage-calculator",
+    "category": "business",
+    "desc": "Work out the monthly payment and total cost of a home loan.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "p",
+          "label": "Loan amount",
+          "type": "number",
+          "def": 200000,
+          "unit": "$"
+        },
+        {
+          "id": "r",
+          "label": "Annual rate",
+          "type": "number",
+          "def": 5,
+          "unit": "%"
+        },
+        {
+          "id": "y",
+          "label": "Years",
+          "type": "number",
+          "def": 30
+        }
+      ],
+      "formula": "p*(r/1200)*Math.pow(1+r/1200,y*12)/(Math.pow(1+r/1200,y*12)-1)",
+      "outputs": [
+        {
+          "id": "m",
+          "label": "Monthly payment",
+          "format": "money"
+        }
+      ]
+    },
+    "cross": [
+      "utilities"
+    ]
+  },
+  {
+    "name": "Contact QR Code (vCard)",
+    "slug": "contact-qr-code-vcard",
+    "category": "business",
+    "desc": "Turn contact details into a scannable digital business card.",
+    "engine": "qr",
+    "params": {
+      "kind": "vcard"
+    },
+    "cross": [
+      "utilities",
+      "social"
+    ]
+  },
+  {
+    "name": "Barcode Generator",
+    "slug": "barcode-generator",
+    "category": "business",
+    "desc": "Create retail barcodes in common formats for products.",
+    "engine": "qr",
+    "params": {
+      "kind": "barcode"
+    },
+    "cross": [
+      "utilities"
+    ]
+  },
+  {
+    "name": "Amount in Words (Cheque Writer)",
+    "slug": "amount-in-words-cheque-writer",
+    "category": "business",
+    "desc": "Write a money amount out in words for cheques and invoices.",
+    "engine": "converter",
+    "params": {
+      "table": "words"
+    },
+    "cross": [
+      "utilities"
+    ]
+  }
+]

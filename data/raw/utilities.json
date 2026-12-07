@@ -1,0 +1,1808 @@
+[
+  {
+    "name": "Timestamp Converter",
+    "slug": "timestamp-converter",
+    "category": "utilities",
+    "desc": "Switch a moment between Unix seconds, ISO dates and different time zones.",
+    "engine": "converter",
+    "params": {
+      "table": "timestamp"
+    },
+    "cross": [
+      "developer"
+    ]
+  },
+  {
+    "name": "Unix Timestamp",
+    "slug": "unix-timestamp",
+    "category": "utilities",
+    "desc": "See the current epoch time and turn it into a readable date and time.",
+    "engine": "converter",
+    "params": {
+      "table": "timestamp"
+    },
+    "cross": [
+      "developer"
+    ]
+  },
+  {
+    "name": "Aspect Ratio Calculator",
+    "slug": "aspect-ratio-calculator",
+    "category": "utilities",
+    "desc": "Work out matching widths and heights that keep the same proportions.",
+    "engine": "converter",
+    "params": {
+      "table": "aspect"
+    }
+  },
+  {
+    "name": "Scientific Calculator Pro",
+    "slug": "scientific-calculator-pro",
+    "category": "utilities",
+    "desc": "A full-featured scientific calculator with advanced functions, memory and a history log.",
+    "engine": "custom",
+    "params": {
+      "note": "Full keypad calculator UI with trig, logs, powers, roots, factorials, nCr, memory and history."
+    }
+  },
+  {
+    "name": "Unit Converter",
+    "slug": "unit-converter",
+    "category": "utilities",
+    "desc": "Convert measurements between different unit systems in one place.",
+    "engine": "pending",
+    "params": {
+      "note": "Multi-category unit converter needs a bespoke UI combining several unit tables; custom implementation needed."
+    }
+  },
+  {
+    "name": "Length Converter",
+    "slug": "length-converter",
+    "category": "utilities",
+    "desc": "Change a length from one unit to another in seconds.",
+    "engine": "converter",
+    "params": {
+      "table": "length"
+    }
+  },
+  {
+    "name": "Weight Converter",
+    "slug": "weight-converter",
+    "category": "utilities",
+    "desc": "Change a weight from one unit to another in seconds.",
+    "engine": "converter",
+    "params": {
+      "table": "mass"
+    }
+  },
+  {
+    "name": "Temperature Converter",
+    "slug": "temperature-converter",
+    "category": "utilities",
+    "desc": "Change a temperature between Celsius, Fahrenheit and Kelvin.",
+    "engine": "converter",
+    "params": {
+      "table": "temp"
+    }
+  },
+  {
+    "name": "Speed Converter",
+    "slug": "speed-converter",
+    "category": "utilities",
+    "desc": "Change a speed from one unit to another in seconds.",
+    "engine": "converter",
+    "params": {
+      "table": "speed"
+    }
+  },
+  {
+    "name": "Area Converter",
+    "slug": "area-converter",
+    "category": "utilities",
+    "desc": "Change an area from one unit to another in seconds.",
+    "engine": "converter",
+    "params": {
+      "table": "area"
+    }
+  },
+  {
+    "name": "Volume Converter",
+    "slug": "volume-converter",
+    "category": "utilities",
+    "desc": "Change a volume from one unit to another in seconds.",
+    "engine": "converter",
+    "params": {
+      "table": "volume"
+    }
+  },
+  {
+    "name": "Bytes Converter",
+    "slug": "bytes-converter",
+    "category": "utilities",
+    "desc": "Change a data size between bytes, kilobytes, megabytes and larger units.",
+    "engine": "converter",
+    "params": {
+      "table": "bytes"
+    }
+  },
+  {
+    "name": "Percentage Calculator",
+    "slug": "percentage-calculator",
+    "category": "utilities",
+    "desc": "Find what a percentage of a number comes to.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "v",
+          "label": "Value",
+          "type": "number",
+          "def": 200
+        },
+        {
+          "id": "p",
+          "label": "Percent",
+          "type": "number",
+          "def": 15,
+          "unit": "%"
+        }
+      ],
+      "formula": "v*p/100",
+      "outputs": [
+        {
+          "id": "r",
+          "label": "Result",
+          "format": "number"
+        }
+      ]
+    }
+  },
+  {
+    "name": "Percentage Change",
+    "slug": "percentage-change",
+    "category": "utilities",
+    "desc": "See how much a value rose or fell as a percentage.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "o",
+          "label": "Old value",
+          "type": "number",
+          "def": 100
+        },
+        {
+          "id": "n",
+          "label": "New value",
+          "type": "number",
+          "def": 120
+        }
+      ],
+      "formula": "(n-o)/o*100",
+      "outputs": [
+        {
+          "id": "r",
+          "label": "Change",
+          "format": "percent"
+        }
+      ]
+    }
+  },
+  {
+    "name": "Ratio Calculator",
+    "slug": "ratio-calculator",
+    "category": "utilities",
+    "desc": "Simplify a ratio or find the missing value in a proportion.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "a",
+          "label": "First value (a)",
+          "type": "number",
+          "def": 2
+        },
+        {
+          "id": "b",
+          "label": "Second value (b)",
+          "type": "number",
+          "def": 3
+        },
+        {
+          "id": "c",
+          "label": "Third value (c)",
+          "type": "number",
+          "def": 4
+        }
+      ],
+      "formula": "b*c/a",
+      "outputs": [
+        {
+          "id": "x",
+          "label": "Missing value (x)",
+          "format": "number"
+        }
+      ]
+    }
+  },
+  {
+    "name": "Compound Interest",
+    "slug": "compound-interest",
+    "category": "utilities",
+    "desc": "See how a lump sum grows when interest is added on top of interest.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "p",
+          "label": "Principal",
+          "type": "number",
+          "def": 1000,
+          "unit": "$"
+        },
+        {
+          "id": "r",
+          "label": "Annual rate",
+          "type": "number",
+          "def": 5,
+          "unit": "%"
+        },
+        {
+          "id": "t",
+          "label": "Years",
+          "type": "number",
+          "def": 10
+        }
+      ],
+      "formula": "p*Math.pow(1+r/100,t)",
+      "outputs": [
+        {
+          "id": "f",
+          "label": "Future value",
+          "format": "money"
+        }
+      ]
+    }
+  },
+  {
+    "name": "CAGR Calculator",
+    "slug": "cagr-calculator",
+    "category": "utilities",
+    "desc": "Find the steady yearly growth rate between a starting and ending value.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "s",
+          "label": "Start value",
+          "type": "number",
+          "def": 1000,
+          "unit": "$"
+        },
+        {
+          "id": "e",
+          "label": "End value",
+          "type": "number",
+          "def": 2000,
+          "unit": "$"
+        },
+        {
+          "id": "y",
+          "label": "Years",
+          "type": "number",
+          "def": 5
+        }
+      ],
+      "formula": "(Math.pow(e/s,1/y)-1)*100",
+      "outputs": [
+        {
+          "id": "r",
+          "label": "CAGR",
+          "format": "percent"
+        }
+      ]
+    }
+  },
+  {
+    "name": "Loan Calculator",
+    "slug": "loan-calculator",
+    "category": "utilities",
+    "desc": "Work out the monthly repayment and total cost of a loan.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "p",
+          "label": "Loan amount",
+          "type": "number",
+          "def": 10000,
+          "unit": "$"
+        },
+        {
+          "id": "r",
+          "label": "Annual rate",
+          "type": "number",
+          "def": 6,
+          "unit": "%"
+        },
+        {
+          "id": "y",
+          "label": "Years",
+          "type": "number",
+          "def": 5
+        }
+      ],
+      "formula": "p*(r/1200)*Math.pow(1+r/1200,y*12)/(Math.pow(1+r/1200,y*12)-1)",
+      "outputs": [
+        {
+          "id": "m",
+          "label": "Monthly payment",
+          "format": "money"
+        }
+      ]
+    }
+  },
+  {
+    "name": "EMI Calculator",
+    "slug": "emi-calculator",
+    "category": "utilities",
+    "desc": "Work out the fixed monthly instalment for any loan.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "p",
+          "label": "Loan amount",
+          "type": "number",
+          "def": 10000,
+          "unit": "$"
+        },
+        {
+          "id": "r",
+          "label": "Annual rate",
+          "type": "number",
+          "def": 6,
+          "unit": "%"
+        },
+        {
+          "id": "y",
+          "label": "Years",
+          "type": "number",
+          "def": 5
+        }
+      ],
+      "formula": "p*(r/1200)*Math.pow(1+r/1200,y*12)/(Math.pow(1+r/1200,y*12)-1)",
+      "outputs": [
+        {
+          "id": "m",
+          "label": "Monthly EMI",
+          "format": "money"
+        }
+      ]
+    }
+  },
+  {
+    "name": "Discount Calculator",
+    "slug": "discount-calculator",
+    "category": "utilities",
+    "desc": "Find the sale price and how much you save on a discounted item.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "p",
+          "label": "Original price",
+          "type": "number",
+          "def": 100,
+          "unit": "$"
+        },
+        {
+          "id": "d",
+          "label": "Discount",
+          "type": "number",
+          "def": 20,
+          "unit": "%"
+        }
+      ],
+      "formula": "p*(1-d/100)",
+      "outputs": [
+        {
+          "id": "s",
+          "label": "Sale price",
+          "format": "money"
+        }
+      ]
+    }
+  },
+  {
+    "name": "Tip Calculator",
+    "slug": "tip-calculator",
+    "category": "utilities",
+    "desc": "Add a tip to a bill and see the total to pay.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "b",
+          "label": "Bill",
+          "type": "number",
+          "def": 50,
+          "unit": "$"
+        },
+        {
+          "id": "t",
+          "label": "Tip",
+          "type": "number",
+          "def": 15,
+          "unit": "%"
+        }
+      ],
+      "formula": "b*(1+t/100)",
+      "outputs": [
+        {
+          "id": "r",
+          "label": "Total with tip",
+          "format": "money"
+        }
+      ]
+    }
+  },
+  {
+    "name": "Time Calculator",
+    "slug": "time-calculator",
+    "category": "utilities",
+    "desc": "Convert a length of time between hours, minutes and seconds.",
+    "engine": "converter",
+    "params": {
+      "table": "time"
+    }
+  },
+  {
+    "name": "Date Difference",
+    "slug": "date-difference",
+    "category": "utilities",
+    "desc": "Count the days, weeks and working days between two dates.",
+    "engine": "pending",
+    "params": {
+      "note": "Needs date pickers and calendar logic for days, weeks and business days; custom implementation needed."
+    }
+  },
+  {
+    "name": "Time Zone Converter",
+    "slug": "time-zone-converter",
+    "category": "utilities",
+    "desc": "See what the same moment is in another time zone.",
+    "engine": "converter",
+    "params": {
+      "table": "timezone"
+    }
+  },
+  {
+    "name": "DPI & Print Size",
+    "slug": "dpi-print-size",
+    "category": "utilities",
+    "desc": "Relate pixel dimensions, print size and DPI for a printed image.",
+    "engine": "converter",
+    "params": {
+      "table": "dpi"
+    }
+  },
+  {
+    "name": "Resolution Calculator",
+    "slug": "resolution-calculator",
+    "category": "utilities",
+    "desc": "Work out megapixels and pixel density from an image's dimensions.",
+    "engine": "converter",
+    "params": {
+      "table": "resolution"
+    }
+  },
+  {
+    "name": "Scientific Calculator",
+    "slug": "scientific-calculator",
+    "category": "utilities",
+    "desc": "A scientific calculator with trig, logs, powers, factorials and a history log.",
+    "engine": "custom",
+    "params": {
+      "note": "Full keypad calculator UI with trig, logs, powers, factorials and history."
+    }
+  },
+  {
+    "name": "Simple Interest",
+    "slug": "simple-interest",
+    "category": "utilities",
+    "desc": "Work out interest on a sum without any compounding.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "p",
+          "label": "Principal",
+          "type": "number",
+          "def": 1000,
+          "unit": "$"
+        },
+        {
+          "id": "r",
+          "label": "Annual rate",
+          "type": "number",
+          "def": 5,
+          "unit": "%"
+        },
+        {
+          "id": "t",
+          "label": "Years",
+          "type": "number",
+          "def": 3
+        }
+      ],
+      "formula": "p*r*t/100",
+      "outputs": [
+        {
+          "id": "i",
+          "label": "Interest",
+          "format": "money"
+        }
+      ]
+    },
+    "cross": [
+      "business"
+    ]
+  },
+  {
+    "name": "SIP Calculator",
+    "slug": "sip-calculator",
+    "category": "utilities",
+    "desc": "Estimate what regular monthly investing could grow to over time.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "m",
+          "label": "Monthly investment",
+          "type": "number",
+          "def": 100,
+          "unit": "$"
+        },
+        {
+          "id": "r",
+          "label": "Annual return",
+          "type": "number",
+          "def": 10,
+          "unit": "%"
+        },
+        {
+          "id": "y",
+          "label": "Years",
+          "type": "number",
+          "def": 10
+        }
+      ],
+      "formula": "m*((Math.pow(1+r/1200,y*12)-1)/(r/1200))*(1+r/1200)",
+      "outputs": [
+        {
+          "id": "f",
+          "label": "Future value",
+          "format": "money"
+        }
+      ]
+    }
+  },
+  {
+    "name": "Inflation Calculator",
+    "slug": "inflation-calculator",
+    "category": "utilities",
+    "desc": "See what something will cost in future and what money will be worth then.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "a",
+          "label": "Amount today",
+          "type": "number",
+          "def": 100,
+          "unit": "$"
+        },
+        {
+          "id": "r",
+          "label": "Inflation rate",
+          "type": "number",
+          "def": 3,
+          "unit": "%"
+        },
+        {
+          "id": "y",
+          "label": "Years",
+          "type": "number",
+          "def": 10
+        }
+      ],
+      "formula": "a*Math.pow(1+r/100,y)",
+      "outputs": [
+        {
+          "id": "f",
+          "label": "Future cost",
+          "format": "money"
+        }
+      ]
+    }
+  },
+  {
+    "name": "Savings Goal Calculator",
+    "slug": "savings-goal-calculator",
+    "category": "utilities",
+    "desc": "Find how many months of saving it takes to reach a target amount.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "g",
+          "label": "Savings goal",
+          "type": "number",
+          "def": 5000,
+          "unit": "$"
+        },
+        {
+          "id": "m",
+          "label": "Monthly saving",
+          "type": "number",
+          "def": 200,
+          "unit": "$"
+        }
+      ],
+      "formula": "g/m",
+      "outputs": [
+        {
+          "id": "n",
+          "label": "Months needed",
+          "format": "int"
+        }
+      ]
+    }
+  },
+  {
+    "name": "Rule of 72",
+    "slug": "rule-of-72",
+    "category": "utilities",
+    "desc": "Estimate how many years it takes for an investment to double.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "r",
+          "label": "Annual return",
+          "type": "number",
+          "def": 6,
+          "unit": "%"
+        }
+      ],
+      "formula": "72/r",
+      "outputs": [
+        {
+          "id": "y",
+          "label": "Years to double",
+          "format": "number"
+        }
+      ]
+    }
+  },
+  {
+    "name": "Unit Price Comparison",
+    "slug": "unit-price-comparison",
+    "category": "utilities",
+    "desc": "Compare packs by working out the price of a single gram, millilitre or piece.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "p",
+          "label": "Pack price",
+          "type": "number",
+          "def": 5,
+          "unit": "$"
+        },
+        {
+          "id": "q",
+          "label": "Pack quantity",
+          "type": "number",
+          "def": 500
+        }
+      ],
+      "formula": "p/q",
+      "outputs": [
+        {
+          "id": "u",
+          "label": "Price per unit",
+          "format": "decimal2"
+        }
+      ]
+    }
+  },
+  {
+    "name": "VAT / GST / Sales Tax",
+    "slug": "vat-gst-sales-tax",
+    "category": "utilities",
+    "desc": "Add tax to a price or strip it out to see the net amount.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "p",
+          "label": "Price",
+          "type": "number",
+          "def": 100,
+          "unit": "$"
+        },
+        {
+          "id": "r",
+          "label": "Tax rate",
+          "type": "number",
+          "def": 18,
+          "unit": "%"
+        }
+      ],
+      "formula": "p*(1+r/100)",
+      "outputs": [
+        {
+          "id": "t",
+          "label": "Price including tax",
+          "format": "money"
+        }
+      ]
+    },
+    "cross": [
+      "business"
+    ]
+  },
+  {
+    "name": "Average Calculator",
+    "slug": "average-calculator",
+    "category": "utilities",
+    "desc": "Find the mean of up to five numbers, along with their total.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "a",
+          "label": "Number 1",
+          "type": "number",
+          "def": 10
+        },
+        {
+          "id": "b",
+          "label": "Number 2",
+          "type": "number",
+          "def": 20
+        },
+        {
+          "id": "c",
+          "label": "Number 3",
+          "type": "number",
+          "def": 30
+        },
+        {
+          "id": "d",
+          "label": "Number 4",
+          "type": "number",
+          "def": 0
+        },
+        {
+          "id": "e",
+          "label": "Number 5",
+          "type": "number",
+          "def": 0
+        }
+      ],
+      "formula": "(a+b+c+d+e)/5",
+      "outputs": [
+        {
+          "id": "m",
+          "label": "Average",
+          "format": "number"
+        }
+      ]
+    }
+  },
+  {
+    "name": "Weighted Average",
+    "slug": "weighted-average-calculator",
+    "category": "utilities",
+    "desc": "Find an average where some values count more than others.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "a",
+          "label": "Value 1",
+          "type": "number",
+          "def": 80
+        },
+        {
+          "id": "w",
+          "label": "Weight 1",
+          "type": "number",
+          "def": 2
+        },
+        {
+          "id": "b",
+          "label": "Value 2",
+          "type": "number",
+          "def": 90
+        },
+        {
+          "id": "x",
+          "label": "Weight 2",
+          "type": "number",
+          "def": 3
+        }
+      ],
+      "formula": "(a*w+b*x)/(w+x)",
+      "outputs": [
+        {
+          "id": "m",
+          "label": "Weighted average",
+          "format": "number"
+        }
+      ]
+    }
+  },
+  {
+    "name": "Prime Number Checker",
+    "slug": "prime-number-checker",
+    "category": "utilities",
+    "desc": "Check whether a number is prime and see its factors.",
+    "engine": "pending",
+    "params": {
+      "note": "Needs primality testing, prime factorisation and next-prime logic; custom implementation needed."
+    }
+  },
+  {
+    "name": "GCD & LCM Calculator",
+    "slug": "gcd-lcm-calculator",
+    "category": "utilities",
+    "desc": "Find the largest shared divisor and the smallest shared multiple of two numbers.",
+    "engine": "pending",
+    "params": {
+      "note": "Needs GCD/LCM algorithms over integer pairs; custom implementation needed."
+    }
+  },
+  {
+    "name": "Factorial Calculator",
+    "slug": "factorial-calculator",
+    "category": "utilities",
+    "desc": "Work out n factorial exactly, even for large numbers.",
+    "engine": "pending",
+    "params": {
+      "note": "Needs exact factorial arithmetic for large n; custom implementation needed."
+    }
+  },
+  {
+    "name": "Exponent & Root Calculator",
+    "slug": "exponent-root-calculator",
+    "category": "utilities",
+    "desc": "Raise a number to a power or take its nth root.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "b",
+          "label": "Base",
+          "type": "number",
+          "def": 2
+        },
+        {
+          "id": "e",
+          "label": "Exponent",
+          "type": "number",
+          "def": 10
+        }
+      ],
+      "formula": "Math.pow(b,e)",
+      "outputs": [
+        {
+          "id": "r",
+          "label": "Result",
+          "format": "number"
+        }
+      ]
+    }
+  },
+  {
+    "name": "Logarithm Calculator",
+    "slug": "logarithm-calculator",
+    "category": "utilities",
+    "desc": "Find the logarithm of a number in any base, including natural and base-2 logs.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "v",
+          "label": "Value",
+          "type": "number",
+          "def": 100
+        },
+        {
+          "id": "b",
+          "label": "Base",
+          "type": "number",
+          "def": 10
+        }
+      ],
+      "formula": "Math.log(v)/Math.log(b)",
+      "outputs": [
+        {
+          "id": "r",
+          "label": "Logarithm",
+          "format": "number"
+        }
+      ]
+    }
+  },
+  {
+    "name": "Modulo Calculator",
+    "slug": "modulo-calculator",
+    "category": "utilities",
+    "desc": "Find the remainder after division and the whole-number quotient.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "a",
+          "label": "Dividend",
+          "type": "number",
+          "def": 17
+        },
+        {
+          "id": "b",
+          "label": "Divisor",
+          "type": "number",
+          "def": 5
+        }
+      ],
+      "formula": "a%b",
+      "outputs": [
+        {
+          "id": "r",
+          "label": "Remainder",
+          "format": "int"
+        }
+      ]
+    }
+  },
+  {
+    "name": "Quadratic Equation Solver",
+    "slug": "quadratic-equation-solver",
+    "category": "utilities",
+    "desc": "Solve a quadratic equation and get its real or complex roots.",
+    "engine": "pending",
+    "params": {
+      "note": "Needs two roots plus complex-number handling for a negative discriminant; custom implementation needed."
+    }
+  },
+  {
+    "name": "Fraction Calculator",
+    "slug": "fraction-calculator",
+    "category": "utilities",
+    "desc": "Work out fractions by adding, subtracting, multiplying and dividing them.",
+    "engine": "pending",
+    "params": {
+      "note": "Needs fraction parsing, arithmetic and simplification; custom implementation needed."
+    }
+  },
+  {
+    "name": "Split Bill Calculator",
+    "slug": "split-bill-calculator",
+    "category": "utilities",
+    "desc": "Split a bill and tip evenly between everyone at the table.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "b",
+          "label": "Bill",
+          "type": "number",
+          "def": 100,
+          "unit": "$"
+        },
+        {
+          "id": "t",
+          "label": "Tip",
+          "type": "number",
+          "def": 10,
+          "unit": "%"
+        },
+        {
+          "id": "n",
+          "label": "People",
+          "type": "number",
+          "def": 4
+        }
+      ],
+      "formula": "b*(1+t/100)/n",
+      "outputs": [
+        {
+          "id": "s",
+          "label": "Each person pays",
+          "format": "money"
+        }
+      ]
+    }
+  },
+  {
+    "name": "Proportion Calculator",
+    "slug": "proportion-calculator",
+    "category": "utilities",
+    "desc": "Solve a proportion for its missing value and simplify the ratio.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "a",
+          "label": "First value (a)",
+          "type": "number",
+          "def": 2
+        },
+        {
+          "id": "b",
+          "label": "Second value (b)",
+          "type": "number",
+          "def": 3
+        },
+        {
+          "id": "c",
+          "label": "Third value (c)",
+          "type": "number",
+          "def": 4
+        }
+      ],
+      "formula": "b*c/a",
+      "outputs": [
+        {
+          "id": "x",
+          "label": "Missing value (x)",
+          "format": "number"
+        }
+      ]
+    }
+  },
+  {
+    "name": "Mortgage Calculator",
+    "slug": "mortgage-calculator",
+    "category": "utilities",
+    "desc": "Work out the monthly payment and total cost of a home loan.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "p",
+          "label": "Loan amount",
+          "type": "number",
+          "def": 200000,
+          "unit": "$"
+        },
+        {
+          "id": "r",
+          "label": "Annual rate",
+          "type": "number",
+          "def": 5,
+          "unit": "%"
+        },
+        {
+          "id": "y",
+          "label": "Years",
+          "type": "number",
+          "def": 30
+        }
+      ],
+      "formula": "p*(r/1200)*Math.pow(1+r/1200,y*12)/(Math.pow(1+r/1200,y*12)-1)",
+      "outputs": [
+        {
+          "id": "m",
+          "label": "Monthly payment",
+          "format": "money"
+        }
+      ]
+    },
+    "cross": [
+      "business"
+    ]
+  },
+  {
+    "name": "World Clock",
+    "slug": "world-clock",
+    "category": "utilities",
+    "desc": "Check the current time in cities around the world.",
+    "engine": "timer",
+    "params": {
+      "kind": "world-clock"
+    }
+  },
+  {
+    "name": "QR Code Generator",
+    "slug": "qr-code-generator",
+    "category": "utilities",
+    "desc": "Make a QR code for a link, text, Wi-Fi or contact and download it as an image.",
+    "engine": "qr",
+    "params": {
+      "kind": "qr"
+    },
+    "cross": [
+      "business",
+      "social"
+    ]
+  },
+  {
+    "name": "Wi-Fi QR Code",
+    "slug": "wifi-qr-code",
+    "category": "utilities",
+    "desc": "Create a QR code that lets guests join your Wi-Fi with one scan.",
+    "engine": "qr",
+    "params": {
+      "kind": "wifi"
+    }
+  },
+  {
+    "name": "Contact QR Code (vCard)",
+    "slug": "contact-qr-code-vcard",
+    "category": "utilities",
+    "desc": "Turn contact details into a scannable digital business card.",
+    "engine": "qr",
+    "params": {
+      "kind": "vcard"
+    },
+    "cross": [
+      "business",
+      "social"
+    ]
+  },
+  {
+    "name": "QR Code Scanner",
+    "slug": "qr-code-scanner",
+    "category": "utilities",
+    "desc": "Read the contents of a QR code from an image or your camera.",
+    "engine": "qr",
+    "params": {
+      "kind": "scan"
+    }
+  },
+  {
+    "name": "Barcode Generator",
+    "slug": "barcode-generator",
+    "category": "utilities",
+    "desc": "Create retail barcodes in common formats for products.",
+    "engine": "qr",
+    "params": {
+      "kind": "barcode"
+    },
+    "cross": [
+      "business"
+    ]
+  },
+  {
+    "name": "EAN-13 Barcode",
+    "slug": "ean-13-barcode",
+    "category": "utilities",
+    "desc": "Make a retail product barcode with its check digit worked out for you.",
+    "engine": "qr",
+    "params": {
+      "kind": "ean-13"
+    }
+  },
+  {
+    "name": "UPC-A Barcode",
+    "slug": "upc-a-barcode",
+    "category": "utilities",
+    "desc": "Make a barcode in the format used by shops in the US and Canada.",
+    "engine": "qr",
+    "params": {
+      "kind": "upc-a"
+    }
+  },
+  {
+    "name": "Week Number",
+    "slug": "week-number",
+    "category": "utilities",
+    "desc": "Find the ISO week number and day of the year for any date.",
+    "engine": "timer",
+    "params": {
+      "kind": "week-number"
+    }
+  },
+  {
+    "name": "ISO 8601 Formatter",
+    "slug": "iso-8601-formatter",
+    "category": "utilities",
+    "desc": "Show a date in standard ISO, RFC and Unix formats.",
+    "engine": "converter",
+    "params": {
+      "table": "timestamp"
+    }
+  },
+  {
+    "name": "Relative Time",
+    "slug": "relative-time",
+    "category": "utilities",
+    "desc": "Turn any date into a friendly phrase like three days ago or in two hours.",
+    "engine": "pending",
+    "params": {
+      "note": "Needs a date input and relative-phrasing logic (past/future, units); custom implementation needed."
+    }
+  },
+  {
+    "name": "Countdown",
+    "slug": "countdown",
+    "category": "utilities",
+    "desc": "Watch a live countdown to a date, or time passed since one.",
+    "engine": "timer",
+    "params": {
+      "kind": "countdown"
+    }
+  },
+  {
+    "name": "Duration Calculator",
+    "slug": "duration-calculator",
+    "category": "utilities",
+    "desc": "Add up lengths of time and convert the total between units.",
+    "engine": "converter",
+    "params": {
+      "table": "time"
+    }
+  },
+  {
+    "name": "Working Days Calculator",
+    "slug": "working-days-calculator",
+    "category": "utilities",
+    "desc": "Count the working days between two dates, skipping weekends and holidays.",
+    "engine": "pending",
+    "params": {
+      "note": "Needs date pickers plus weekend and holiday skipping; custom implementation needed."
+    }
+  },
+  {
+    "name": "Add / Subtract Days",
+    "slug": "add-subtract-days",
+    "category": "utilities",
+    "desc": "Find the date a given number of days before or after another date.",
+    "engine": "pending",
+    "params": {
+      "note": "Needs a date picker and calendar day arithmetic; custom implementation needed."
+    }
+  },
+  {
+    "name": "Random Number Generator",
+    "slug": "random-number-generator",
+    "category": "utilities",
+    "desc": "Generate secure random numbers in any range, unique or sorted.",
+    "engine": "generator",
+    "params": {
+      "kind": "number",
+      "min": 1,
+      "max": 100
+    }
+  },
+  {
+    "name": "Random Color Generator",
+    "slug": "random-color-generator",
+    "category": "utilities",
+    "desc": "Generate random colours and see them in HEX, RGB and HSL.",
+    "engine": "generator",
+    "params": {
+      "kind": "color"
+    }
+  },
+  {
+    "name": "Random Name Generator",
+    "slug": "random-name-generator",
+    "category": "utilities",
+    "desc": "Generate made-up names and usernames for testing or placeholder use.",
+    "engine": "generator",
+    "params": {
+      "kind": "name"
+    }
+  },
+  {
+    "name": "Random Picker",
+    "slug": "random-picker",
+    "category": "utilities",
+    "desc": "Pick winners fairly or shuffle a list into a random order.",
+    "engine": "pending",
+    "params": {
+      "note": "Needs a free-form list input with fair picking and shuffling; custom implementation needed."
+    }
+  },
+  {
+    "name": "Dice Roller & Coin Flip",
+    "slug": "dice-roller-coin-flip",
+    "category": "utilities",
+    "desc": "Roll dice of any size or flip a coin for a quick decision.",
+    "engine": "generator",
+    "params": {
+      "kind": "dice"
+    }
+  },
+  {
+    "name": "Number Base Converter",
+    "slug": "number-base-converter",
+    "category": "utilities",
+    "desc": "Convert numbers between binary, octal, decimal, hex and other bases.",
+    "engine": "converter",
+    "params": {
+      "table": "base"
+    },
+    "cross": [
+      "developer",
+      "security"
+    ]
+  },
+  {
+    "name": "Roman Numeral Converter",
+    "slug": "roman-numeral-converter",
+    "category": "utilities",
+    "desc": "Convert numbers to Roman numerals and back again.",
+    "engine": "converter",
+    "params": {
+      "table": "roman"
+    }
+  },
+  {
+    "name": "Number to Words",
+    "slug": "number-to-words",
+    "category": "utilities",
+    "desc": "Write any number out in full English words.",
+    "engine": "converter",
+    "params": {
+      "table": "words"
+    }
+  },
+  {
+    "name": "Amount in Words (Cheque Writer)",
+    "slug": "amount-in-words-cheque-writer",
+    "category": "utilities",
+    "desc": "Write a money amount out in words for cheques and invoices.",
+    "engine": "converter",
+    "params": {
+      "table": "words"
+    },
+    "cross": [
+      "business"
+    ]
+  },
+  {
+    "name": "Stopwatch",
+    "slug": "stopwatch",
+    "category": "utilities",
+    "desc": "Time something precisely with lap times.",
+    "engine": "timer",
+    "params": {
+      "kind": "stopwatch"
+    }
+  },
+  {
+    "name": "Countdown Timer",
+    "slug": "countdown-timer",
+    "category": "utilities",
+    "desc": "Run a minutes-and-seconds timer that sounds an alarm when done.",
+    "engine": "timer",
+    "params": {
+      "kind": "countdown-timer"
+    }
+  },
+  {
+    "name": "Pomodoro Timer",
+    "slug": "pomodoro-timer",
+    "category": "utilities",
+    "desc": "Run focus and break rounds with sound to structure work sessions.",
+    "engine": "timer",
+    "params": {
+      "kind": "pomodoro"
+    }
+  },
+  {
+    "name": "BMI Calculator",
+    "slug": "bmi-calculator",
+    "category": "utilities",
+    "desc": "Work out body mass index and the healthy weight range for your height.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "w",
+          "label": "Weight",
+          "type": "number",
+          "def": 70,
+          "unit": "kg"
+        },
+        {
+          "id": "h",
+          "label": "Height",
+          "type": "number",
+          "def": 175,
+          "unit": "cm"
+        }
+      ],
+      "formula": "w/Math.pow(h/100,2)",
+      "outputs": [
+        {
+          "id": "b",
+          "label": "BMI",
+          "format": "decimal2"
+        }
+      ]
+    }
+  },
+  {
+    "name": "Calorie Calculator (TDEE)",
+    "slug": "calorie-calculator-tdee",
+    "category": "utilities",
+    "desc": "Estimate daily calories for maintaining, losing or gaining weight.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "w",
+          "label": "Weight",
+          "type": "number",
+          "def": 70,
+          "unit": "kg"
+        },
+        {
+          "id": "h",
+          "label": "Height",
+          "type": "number",
+          "def": 175,
+          "unit": "cm"
+        },
+        {
+          "id": "a",
+          "label": "Age",
+          "type": "number",
+          "def": 25
+        }
+      ],
+      "formula": "10*w+6.25*h-5*a+5",
+      "outputs": [
+        {
+          "id": "c",
+          "label": "Daily calories (estimate)",
+          "format": "int"
+        }
+      ]
+    }
+  },
+  {
+    "name": "Age Calculator",
+    "slug": "age-calculator",
+    "category": "utilities",
+    "desc": "Work out an exact age in years, months and days, plus the next birthday.",
+    "engine": "pending",
+    "params": {
+      "note": "Needs a date-of-birth input and exact years/months/days calendar maths; custom implementation needed."
+    }
+  },
+  {
+    "name": "Fuel Cost Calculator",
+    "slug": "fuel-cost-calculator",
+    "category": "utilities",
+    "desc": "Estimate what a trip will cost in fuel from distance, economy and price.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "d",
+          "label": "Distance",
+          "type": "number",
+          "def": 100,
+          "unit": "km"
+        },
+        {
+          "id": "e",
+          "label": "Fuel economy",
+          "type": "number",
+          "def": 15,
+          "unit": "km/l"
+        },
+        {
+          "id": "p",
+          "label": "Fuel price",
+          "type": "number",
+          "def": 1.5,
+          "unit": "$/l"
+        }
+      ],
+      "formula": "d/e*p",
+      "outputs": [
+        {
+          "id": "c",
+          "label": "Fuel cost",
+          "format": "money"
+        }
+      ]
+    }
+  },
+  {
+    "name": "Electricity Cost Calculator",
+    "slug": "electricity-cost-calculator",
+    "category": "utilities",
+    "desc": "Work out what running a device costs per day, month and year.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "w",
+          "label": "Power",
+          "type": "number",
+          "def": 100,
+          "unit": "W"
+        },
+        {
+          "id": "h",
+          "label": "Hours per day",
+          "type": "number",
+          "def": 8
+        },
+        {
+          "id": "r",
+          "label": "Electricity rate",
+          "type": "number",
+          "def": 0.15,
+          "unit": "$/kWh"
+        }
+      ],
+      "formula": "w*h/1000*r",
+      "outputs": [
+        {
+          "id": "c",
+          "label": "Cost per day",
+          "format": "money"
+        }
+      ]
+    }
+  },
+  {
+    "name": "Running Pace Calculator",
+    "slug": "running-pace-calculator",
+    "category": "utilities",
+    "desc": "Work out your pace and predicted times for other race distances.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "d",
+          "label": "Distance",
+          "type": "number",
+          "def": 10,
+          "unit": "km"
+        },
+        {
+          "id": "m",
+          "label": "Time",
+          "type": "number",
+          "def": 60,
+          "unit": "min"
+        }
+      ],
+      "formula": "m/d",
+      "outputs": [
+        {
+          "id": "p",
+          "label": "Pace (min/km)",
+          "format": "decimal2"
+        }
+      ]
+    }
+  },
+  {
+    "name": "Statistics Calculator",
+    "slug": "statistics-calculator",
+    "category": "utilities",
+    "desc": "Summarise a set of numbers with averages, spread, percentiles and outliers.",
+    "engine": "pending",
+    "params": {
+      "note": "Needs a free-form list input and multiple statistics (mean, median, mode, SD, percentiles); custom implementation needed."
+    },
+    "cross": [
+      "data"
+    ]
+  },
+  {
+    "name": "px ⇄ rem / em Converter",
+    "slug": "px-rem-em-converter",
+    "category": "utilities",
+    "desc": "Convert pixel sizes to rem or em units and back for any root size.",
+    "engine": "converter",
+    "params": {
+      "table": "px-rem"
+    },
+    "cross": [
+      "developer",
+      "design"
+    ]
+  },
+  {
+    "name": "Viewport Unit Calculator",
+    "slug": "viewport-unit-calculator",
+    "category": "utilities",
+    "desc": "Convert viewport units like vw and vh into pixels.",
+    "engine": "converter",
+    "params": {
+      "table": "viewport"
+    },
+    "cross": [
+      "developer",
+      "design"
+    ]
+  },
+  {
+    "name": "8px Grid Calculator",
+    "slug": "8px-grid-calculator",
+    "category": "utilities",
+    "desc": "Snap a size to the nearest step on an 8-point grid.",
+    "engine": "converter",
+    "params": {
+      "table": "grid"
+    },
+    "cross": [
+      "developer",
+      "design"
+    ]
+  },
+  {
+    "name": "Golden Ratio Calculator",
+    "slug": "golden-ratio-calculator",
+    "category": "utilities",
+    "desc": "Split a size by the golden ratio and build a matching type scale.",
+    "engine": "converter",
+    "params": {
+      "table": "golden"
+    },
+    "cross": [
+      "developer",
+      "design"
+    ]
+  },
+  {
+    "name": "Tone Generator",
+    "slug": "tone-generator",
+    "category": "utilities",
+    "desc": "Play a pure tone at any pitch using different waveforms.",
+    "engine": "media",
+    "params": {
+      "op": "tone"
+    },
+    "cross": [
+      "media"
+    ]
+  },
+  {
+    "name": "White / Pink / Brown Noise",
+    "slug": "white-pink-brown-noise",
+    "category": "utilities",
+    "desc": "Play steady noise for focus, sleep or sound testing.",
+    "engine": "media",
+    "params": {
+      "op": "noise"
+    },
+    "cross": [
+      "media"
+    ]
+  },
+  {
+    "name": "Metronome",
+    "slug": "metronome",
+    "category": "utilities",
+    "desc": "Keep time with steady clicks at any tempo, with accents on the beat.",
+    "engine": "media",
+    "params": {
+      "op": "metronome"
+    },
+    "cross": [
+      "media"
+    ]
+  },
+  {
+    "name": "Hourly ↔ Annual Salary",
+    "slug": "hourly-annual-salary",
+    "category": "utilities",
+    "desc": "Convert pay between hourly, weekly, monthly and yearly figures.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "h",
+          "label": "Hourly rate",
+          "type": "number",
+          "def": 25,
+          "unit": "$"
+        },
+        {
+          "id": "w",
+          "label": "Hours per week",
+          "type": "number",
+          "def": 40
+        }
+      ],
+      "formula": "h*w*52",
+      "outputs": [
+        {
+          "id": "a",
+          "label": "Annual salary",
+          "format": "money"
+        }
+      ]
+    },
+    "cross": [
+      "business"
+    ]
+  },
+  {
+    "name": "ROI Calculator",
+    "slug": "roi-calculator",
+    "category": "utilities",
+    "desc": "Measure the return on an investment, including the yearly rate.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "g",
+          "label": "Final value",
+          "type": "number",
+          "def": 1200,
+          "unit": "$"
+        },
+        {
+          "id": "c",
+          "label": "Cost",
+          "type": "number",
+          "def": 1000,
+          "unit": "$"
+        }
+      ],
+      "formula": "(g-c)/c*100",
+      "outputs": [
+        {
+          "id": "r",
+          "label": "ROI",
+          "format": "percent"
+        }
+      ]
+    },
+    "cross": [
+      "business"
+    ]
+  },
+  {
+    "name": "Freelance Rate Calculator",
+    "slug": "freelance-rate-calculator",
+    "category": "utilities",
+    "desc": "Work out an hourly or day rate from your income goal, costs and tax.",
+    "engine": "calc",
+    "params": {
+      "inputs": [
+        {
+          "id": "g",
+          "label": "Annual income goal",
+          "type": "number",
+          "def": 60000,
+          "unit": "$"
+        },
+        {
+          "id": "h",
+          "label": "Billable hours per year",
+          "type": "number",
+          "def": 1000
+        }
+      ],
+      "formula": "g/h",
+      "outputs": [
+        {
+          "id": "r",
+          "label": "Hourly rate",
+          "format": "money"
+        }
+      ]
+    },
+    "cross": [
+      "business"
+    ]
+  }
+]

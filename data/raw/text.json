@@ -1,0 +1,730 @@
+[
+  {
+    "name": "Markdown Editor",
+    "slug": "markdown-editor",
+    "category": "text",
+    "desc": "Draft Markdown with a live preview that updates as you type.",
+    "engine": "markdown",
+    "params": {
+      "op": "editor"
+    }
+  },
+  {
+    "name": "Markdown Preview",
+    "slug": "markdown-preview",
+    "category": "text",
+    "desc": "See a Markdown file rendered full-width as formatted text.",
+    "engine": "markdown",
+    "params": {
+      "op": "preview"
+    }
+  },
+  {
+    "name": "LaTeX Editor",
+    "slug": "latex-editor",
+    "category": "text",
+    "desc": "Compose LaTeX in the browser and compile it into a real PDF.",
+    "engine": "misc",
+    "params": {
+      "op": "latex"
+    },
+    "cross": [
+      "pdf"
+    ]
+  },
+  {
+    "name": "Text Cleaner",
+    "slug": "text-cleaner",
+    "category": "text",
+    "desc": "Tidy messy text by trimming, deduping and sorting it in one pass.",
+    "engine": "custom",
+    "params": {
+      "note": "Cleans text with trim, dedupe, sort and blank-line removal options."
+    }
+  },
+  {
+    "name": "Text Analyzer",
+    "slug": "text-analyzer",
+    "category": "text",
+    "desc": "Get a quick breakdown of words, sentences, paragraphs and reading time.",
+    "engine": "text2stats",
+    "params": {
+      "mode": "counts"
+    }
+  },
+  {
+    "name": "Word Counter",
+    "slug": "word-counter",
+    "category": "text",
+    "desc": "Count the words in whatever you type or paste, live.",
+    "engine": "text2stats",
+    "params": {
+      "mode": "counts"
+    }
+  },
+  {
+    "name": "Character Counter",
+    "slug": "character-counter",
+    "category": "text",
+    "desc": "Count characters with and without spaces, plus the byte size.",
+    "engine": "text2stats",
+    "params": {
+      "mode": "counts"
+    }
+  },
+  {
+    "name": "Reading Time",
+    "slug": "reading-time",
+    "category": "text",
+    "desc": "Work out roughly how long a passage takes to read or say aloud.",
+    "engine": "text2stats",
+    "params": {
+      "mode": "reading-time"
+    }
+  },
+  {
+    "name": "Remove Duplicate Lines",
+    "slug": "remove-duplicate-lines",
+    "category": "text",
+    "desc": "Keep only the first copy of each repeated line.",
+    "engine": "text2text",
+    "params": {
+      "fn": "remove-duplicate-lines"
+    }
+  },
+  {
+    "name": "Sort Lines",
+    "slug": "sort-lines",
+    "category": "text",
+    "desc": "Order lines alphabetically, naturally or by length.",
+    "engine": "text2text",
+    "params": {
+      "fn": "sort-lines"
+    }
+  },
+  {
+    "name": "Reverse Lines",
+    "slug": "reverse-lines",
+    "category": "text",
+    "desc": "Flip the order of every line in your text.",
+    "engine": "text2text",
+    "params": {
+      "fn": "reverse-lines"
+    }
+  },
+  {
+    "name": "Remove Empty Lines",
+    "slug": "remove-empty-lines",
+    "category": "text",
+    "desc": "Delete every blank line from your text.",
+    "engine": "text2text",
+    "params": {
+      "fn": "remove-empty-lines"
+    }
+  },
+  {
+    "name": "Extract URLs",
+    "slug": "extract-urls",
+    "category": "text",
+    "desc": "Pull every web link out of a block of text.",
+    "engine": "text2text",
+    "params": {
+      "fn": "extract-urls"
+    }
+  },
+  {
+    "name": "Extract Emails",
+    "slug": "extract-emails",
+    "category": "text",
+    "desc": "Find all the email addresses hidden in your text.",
+    "engine": "text2text",
+    "params": {
+      "fn": "extract-emails"
+    }
+  },
+  {
+    "name": "Extract Hashtags",
+    "slug": "extract-hashtags",
+    "category": "text",
+    "desc": "Collect every hashtag from a post or caption.",
+    "engine": "text2text",
+    "params": {
+      "fn": "extract-hashtags"
+    }
+  },
+  {
+    "name": "Extract Mentions",
+    "slug": "extract-mentions",
+    "category": "text",
+    "desc": "Collect every @username mentioned in your text.",
+    "engine": "text2text",
+    "params": {
+      "fn": "extract-mentions"
+    }
+  },
+  {
+    "name": "Case Converter",
+    "slug": "case-converter",
+    "category": "text",
+    "desc": "Switch text between upper, lower, title, sentence and code cases.",
+    "engine": "custom",
+    "params": {
+      "note": "Converts text between upper, lower, title, sentence and code cases."
+    },
+    "cross": [
+      "developer"
+    ]
+  },
+  {
+    "name": "camelCase",
+    "slug": "camelcase",
+    "category": "text",
+    "desc": "Rewrite text in camelCase, with the first word lowercased.",
+    "engine": "text2text",
+    "params": {
+      "fn": "camel-case"
+    }
+  },
+  {
+    "name": "PascalCase",
+    "slug": "pascalcase",
+    "category": "text",
+    "desc": "Rewrite text in PascalCase, with every word capitalised.",
+    "engine": "text2text",
+    "params": {
+      "fn": "pascal-case"
+    }
+  },
+  {
+    "name": "snake_case",
+    "slug": "snake-case",
+    "category": "text",
+    "desc": "Rewrite text in snake_case, with words joined by underscores.",
+    "engine": "text2text",
+    "params": {
+      "fn": "snake-case"
+    }
+  },
+  {
+    "name": "kebab-case",
+    "slug": "kebab-case",
+    "category": "text",
+    "desc": "Rewrite text in kebab-case, with words joined by hyphens.",
+    "engine": "text2text",
+    "params": {
+      "fn": "kebab-case"
+    }
+  },
+  {
+    "name": "Slug Generator",
+    "slug": "slug-generator",
+    "category": "text",
+    "desc": "Turn a title into a clean, URL-friendly slug.",
+    "engine": "text2text",
+    "params": {
+      "fn": "slug"
+    },
+    "cross": [
+      "developer"
+    ]
+  },
+  {
+    "name": "Lorem Ipsum",
+    "slug": "lorem-ipsum",
+    "category": "text",
+    "desc": "Generate filler paragraphs, sentences or words for a layout.",
+    "engine": "generator",
+    "params": {
+      "kind": "lorem",
+      "unit": "paragraphs"
+    },
+    "cross": [
+      "design"
+    ]
+  },
+  {
+    "name": "Text Diff",
+    "slug": "text-diff",
+    "category": "text",
+    "desc": "Compare two versions of a text side by side, line by line.",
+    "engine": "textdiff",
+    "params": {}
+  },
+  {
+    "name": "Find & Replace",
+    "slug": "find-replace",
+    "category": "text",
+    "desc": "Search and replace text using plain matching or regular expressions.",
+    "engine": "custom",
+    "params": {
+      "note": "Finds and replaces text with plain or regex search."
+    }
+  },
+  {
+    "name": "Line Numbers",
+    "slug": "line-numbers",
+    "category": "text",
+    "desc": "Add line numbers to text, or strip existing ones away.",
+    "engine": "text2text",
+    "params": {
+      "fn": "add-line-numbers"
+    }
+  },
+  {
+    "name": "Whitespace Visualizer",
+    "slug": "whitespace-visualizer",
+    "category": "text",
+    "desc": "Make tabs, non-breaking spaces and other invisible characters visible.",
+    "engine": "text2text",
+    "params": {
+      "fn": "whitespace-visualize"
+    },
+    "cross": [
+      "developer"
+    ]
+  },
+  {
+    "name": "Markdown to HTML",
+    "slug": "markdown-to-html",
+    "category": "text",
+    "desc": "Turn Markdown into clean, sanitised HTML.",
+    "engine": "markdown",
+    "params": {
+      "op": "to-html"
+    }
+  },
+  {
+    "name": "HTML to Markdown",
+    "slug": "html-to-markdown",
+    "category": "text",
+    "desc": "Turn sanitised HTML back into readable Markdown.",
+    "engine": "htmlcss",
+    "params": {
+      "op": "html-to-md"
+    }
+  },
+  {
+    "name": "Markdown TOC Generator",
+    "slug": "markdown-toc-generator",
+    "category": "text",
+    "desc": "Build a table of contents with GitHub-style anchors for a Markdown file.",
+    "engine": "markdown",
+    "params": {
+      "op": "toc"
+    }
+  },
+  {
+    "name": "Markdown Link Extractor",
+    "slug": "markdown-link-extractor",
+    "category": "text",
+    "desc": "List every link, image and reference found in a Markdown file.",
+    "engine": "markdown",
+    "params": {
+      "op": "links"
+    }
+  },
+  {
+    "name": "Markdown Formatter",
+    "slug": "markdown-formatter",
+    "category": "text",
+    "desc": "Tidy Markdown with consistent headings, bullets and spacing.",
+    "engine": "markdown",
+    "params": {
+      "op": "format"
+    }
+  },
+  {
+    "name": "Duplicate Word Finder",
+    "slug": "duplicate-word-finder",
+    "category": "text",
+    "desc": "Spot overused words and accidental repeats such as doubled words.",
+    "engine": "text2stats",
+    "params": {
+      "mode": "duplicate-words"
+    }
+  },
+  {
+    "name": "Repeated Phrase Finder",
+    "slug": "repeated-phrase-finder",
+    "category": "text",
+    "desc": "Find phrases you have used more than once in a passage.",
+    "engine": "text2stats",
+    "params": {
+      "mode": "repeated-phrases"
+    }
+  },
+  {
+    "name": "Shuffle Lines",
+    "slug": "shuffle-lines",
+    "category": "text",
+    "desc": "Randomise the order of lines in your text.",
+    "engine": "text2text",
+    "params": {
+      "fn": "shuffle-lines"
+    }
+  },
+  {
+    "name": "Trim Whitespace",
+    "slug": "trim-whitespace",
+    "category": "text",
+    "desc": "Remove leading and trailing spaces from every line.",
+    "engine": "text2text",
+    "params": {
+      "fn": "trim-lines"
+    }
+  },
+  {
+    "name": "Remove Extra Spaces",
+    "slug": "remove-extra-spaces",
+    "category": "text",
+    "desc": "Collapse runs of spaces down to a single space.",
+    "engine": "text2text",
+    "params": {
+      "fn": "remove-extra-spaces"
+    }
+  },
+  {
+    "name": "Strip HTML Tags",
+    "slug": "strip-html-tags",
+    "category": "text",
+    "desc": "Remove HTML markup and leave just the plain text behind.",
+    "engine": "text2text",
+    "params": {
+      "fn": "strip-html-tags"
+    }
+  },
+  {
+    "name": "Smart Quotes to Straight",
+    "slug": "smart-quotes-to-straight",
+    "category": "text",
+    "desc": "Replace curly quotes and apostrophes with straight ones.",
+    "engine": "text2text",
+    "params": {
+      "fn": "smart-quotes"
+    }
+  },
+  {
+    "name": "Extract Numbers",
+    "slug": "extract-numbers",
+    "category": "text",
+    "desc": "Pull every number out of a block of text.",
+    "engine": "text2text",
+    "params": {
+      "fn": "extract-numbers"
+    }
+  },
+  {
+    "name": "Extract Phone Numbers",
+    "slug": "extract-phone-numbers",
+    "category": "text",
+    "desc": "Find the phone numbers contained in your text.",
+    "engine": "text2text",
+    "params": {
+      "fn": "extract-phones"
+    }
+  },
+  {
+    "name": "CONSTANT_CASE",
+    "slug": "constant-case",
+    "category": "text",
+    "desc": "Rewrite text in CONSTANT_CASE, with words joined by underscores.",
+    "engine": "text2text",
+    "params": {
+      "fn": "constant-case"
+    }
+  },
+  {
+    "name": "dot.case",
+    "slug": "dot-case",
+    "category": "text",
+    "desc": "Rewrite text in dot.case, with words joined by dots.",
+    "engine": "text2text",
+    "params": {
+      "fn": "dot-case"
+    }
+  },
+  {
+    "name": "path/case",
+    "slug": "path-case",
+    "category": "text",
+    "desc": "Rewrite text in path/case, with words joined by slashes.",
+    "engine": "text2text",
+    "params": {
+      "fn": "path-case"
+    }
+  },
+  {
+    "name": "lowercase",
+    "slug": "lowercase",
+    "category": "text",
+    "desc": "Convert all your text to lowercase.",
+    "engine": "text2text",
+    "params": {
+      "fn": "lowercase"
+    }
+  },
+  {
+    "name": "UPPERCASE",
+    "slug": "uppercase",
+    "category": "text",
+    "desc": "Convert all your text to uppercase.",
+    "engine": "text2text",
+    "params": {
+      "fn": "uppercase"
+    }
+  },
+  {
+    "name": "Title Case",
+    "slug": "title-case",
+    "category": "text",
+    "desc": "Capitalise the first letter of every word in your text.",
+    "engine": "text2text",
+    "params": {
+      "fn": "title-case"
+    }
+  },
+  {
+    "name": "Sentence case",
+    "slug": "sentence-case",
+    "category": "text",
+    "desc": "Capitalise only the first letter of each sentence.",
+    "engine": "text2text",
+    "params": {
+      "fn": "sentence-case"
+    }
+  },
+  {
+    "name": "Sentence Counter",
+    "slug": "sentence-counter",
+    "category": "text",
+    "desc": "Count sentences and see average length and readability.",
+    "engine": "text2stats",
+    "params": {
+      "mode": "sentence"
+    }
+  },
+  {
+    "name": "Paragraph Counter",
+    "slug": "paragraph-counter",
+    "category": "text",
+    "desc": "Count paragraphs and see the average words per paragraph.",
+    "engine": "text2stats",
+    "params": {
+      "mode": "paragraph"
+    }
+  },
+  {
+    "name": "Line Counter",
+    "slug": "line-counter",
+    "category": "text",
+    "desc": "Count lines and blank lines, and find the longest line.",
+    "engine": "text2stats",
+    "params": {
+      "mode": "line"
+    }
+  },
+  {
+    "name": "Markdown Diff",
+    "slug": "markdown-diff",
+    "category": "text",
+    "desc": "Compare two Markdown documents line by line to spot changes.",
+    "engine": "markdown",
+    "params": {
+      "op": "diff"
+    }
+  },
+  {
+    "name": "Fancy Text Generator",
+    "slug": "fancy-text-generator",
+    "category": "text",
+    "desc": "Style text in 30 Unicode looks, from bold and script to bubbles and upside-down.",
+    "engine": "textgen",
+    "params": {
+      "kind": "fancy"
+    }
+  },
+  {
+    "name": "Bold Text Generator",
+    "slug": "bold-text-generator",
+    "category": "text",
+    "desc": "Make bold Unicode text for posts and bios.",
+    "engine": "textgen",
+    "params": {
+      "kind": "bold"
+    }
+  },
+  {
+    "name": "Italic Text Generator",
+    "slug": "italic-text-generator",
+    "category": "text",
+    "desc": "Make italic Unicode text that pastes anywhere.",
+    "engine": "textgen",
+    "params": {
+      "kind": "italic"
+    }
+  },
+  {
+    "name": "Cursive Text Generator",
+    "slug": "cursive-text-generator",
+    "category": "text",
+    "desc": "Make script and cursive Unicode letters from plain text.",
+    "engine": "textgen",
+    "params": {
+      "kind": "cursive"
+    }
+  },
+  {
+    "name": "Strikethrough Text",
+    "slug": "strikethrough-text",
+    "category": "text",
+    "desc": "Strike through text using combining marks.",
+    "engine": "textgen",
+    "params": {
+      "kind": "strike"
+    }
+  },
+  {
+    "name": "Upside Down Text",
+    "slug": "upside-down-text",
+    "category": "text",
+    "desc": "Flip your text upside down.",
+    "engine": "textgen",
+    "params": {
+      "kind": "upside-down"
+    }
+  },
+  {
+    "name": "Small Caps Text",
+    "slug": "small-caps-text",
+    "category": "text",
+    "desc": "Turn text into small caps Unicode letters.",
+    "engine": "textgen",
+    "params": {
+      "kind": "small-caps"
+    }
+  },
+  {
+    "name": "Bubble Text",
+    "slug": "bubble-text",
+    "category": "text",
+    "desc": "Turn letters into circled and squared bubble characters.",
+    "engine": "textgen",
+    "params": {
+      "kind": "bubble"
+    }
+  },
+  {
+    "name": "Fancy Text to Plain Text",
+    "slug": "fancy-text-to-plain-text",
+    "category": "text",
+    "desc": "Turn Unicode-styled text back into ordinary letters.",
+    "engine": "text2text",
+    "params": {
+      "fn": "fancy-to-plain"
+    }
+  },
+  {
+    "name": "Image to ASCII Art",
+    "slug": "image-to-ascii-art",
+    "category": "text",
+    "desc": "Turn an image into text art, as plain characters, Unicode blocks or coloured HTML.",
+    "engine": "image",
+    "params": {
+      "op": "ascii"
+    },
+    "cross": [
+      "images"
+    ]
+  },
+  {
+    "name": "PDF to Text",
+    "slug": "pdf-to-text",
+    "category": "text",
+    "desc": "Extract the text layer from every page of a PDF.",
+    "engine": "pdf",
+    "params": {
+      "op": "to-text"
+    },
+    "cross": [
+      "pdf"
+    ]
+  },
+  {
+    "name": "Text to PDF",
+    "slug": "text-to-pdf",
+    "category": "text",
+    "desc": "Turn plain text into a clean, paginated PDF.",
+    "engine": "pdf",
+    "params": {
+      "op": "text-to-pdf"
+    },
+    "cross": [
+      "pdf"
+    ]
+  },
+  {
+    "name": "Markdown to PDF",
+    "slug": "markdown-to-pdf",
+    "category": "text",
+    "desc": "Print Markdown as a styled PDF in any language.",
+    "engine": "markdown",
+    "params": {
+      "op": "to-pdf"
+    },
+    "cross": [
+      "pdf"
+    ]
+  },
+  {
+    "name": "Unicode Character Inspector",
+    "slug": "unicode-character-inspector",
+    "category": "text",
+    "desc": "Look up the code point, UTF-8 and UTF-16 bytes and type of each character.",
+    "engine": "misc",
+    "params": {
+      "op": "unicode-inspector"
+    },
+    "cross": [
+      "developer"
+    ]
+  },
+  {
+    "name": "Text Redactor",
+    "slug": "text-redactor",
+    "category": "text",
+    "desc": "Black out emails, phone numbers, card numbers and names in text.",
+    "engine": "misc",
+    "params": {
+      "op": "text-redactor"
+    },
+    "cross": [
+      "security"
+    ]
+  },
+  {
+    "name": "Encrypt Text",
+    "slug": "encrypt-text",
+    "category": "text",
+    "desc": "Turn a message into password-protected Base64 text.",
+    "engine": "misc",
+    "params": {
+      "op": "encrypt-text"
+    },
+    "cross": [
+      "security"
+    ]
+  },
+  {
+    "name": "Decrypt Text",
+    "slug": "decrypt-text",
+    "category": "text",
+    "desc": "Read back a message encrypted with Encrypt Text.",
+    "engine": "misc",
+    "params": {
+      "op": "decrypt-text"
+    },
+    "cross": [
+      "security"
+    ]
+  }
+]

@@ -1,0 +1,484 @@
+[
+  {
+    "name": "Color Picker",
+    "slug": "color-picker",
+    "category": "design",
+    "desc": "Pick a colour and convert it between HEX, RGB, HSL, HSV and OKLCH.",
+    "engine": "color",
+    "params": {
+      "op": "picker"
+    },
+    "cross": [
+      "developer"
+    ]
+  },
+  {
+    "name": "Palette Generator",
+    "slug": "palette-generator",
+    "category": "design",
+    "desc": "Build colour harmonies, shades, tints and full scales.",
+    "engine": "color",
+    "params": {
+      "op": "palette"
+    }
+  },
+  {
+    "name": "Gradient Generator",
+    "slug": "gradient-generator",
+    "category": "design",
+    "desc": "Design linear, radial and conic CSS gradients with a live preview.",
+    "engine": "cssgen",
+    "params": {
+      "kind": "gradient"
+    }
+  },
+  {
+    "name": "Shadow Generator",
+    "slug": "shadow-generator",
+    "category": "design",
+    "desc": "Build layered CSS box shadows and preview them live.",
+    "engine": "cssgen",
+    "params": {
+      "kind": "shadow"
+    }
+  },
+  {
+    "name": "Border Radius",
+    "slug": "border-radius",
+    "category": "design",
+    "desc": "Set a border radius for each corner and copy the CSS.",
+    "engine": "cssgen",
+    "params": {
+      "kind": "radius"
+    }
+  },
+  {
+    "name": "Contrast Checker",
+    "slug": "contrast-checker",
+    "category": "design",
+    "desc": "Check the WCAG 2 contrast ratio between text and its background.",
+    "engine": "color",
+    "params": {
+      "op": "contrast"
+    },
+    "cross": [
+      "developer"
+    ]
+  },
+  {
+    "name": "Type Scale",
+    "slug": "type-scale",
+    "category": "design",
+    "desc": "Create a modular typographic scale and export it as CSS.",
+    "engine": "cssgen",
+    "params": {
+      "kind": "type-scale"
+    }
+  },
+  {
+    "name": "Font Pairing",
+    "slug": "font-pairing",
+    "category": "design",
+    "desc": "Try heading and body font combinations side by side.",
+    "engine": "cssgen",
+    "params": {
+      "kind": "font-pairing"
+    }
+  },
+  {
+    "name": "Font Preview",
+    "slug": "font-preview",
+    "category": "design",
+    "desc": "Preview local font files and type specimens in the browser.",
+    "engine": "custom",
+    "params": {
+      "note": "Previews uploaded font files with a type specimen and sample text."
+    }
+  },
+  {
+    "name": "SVG Viewer",
+    "slug": "svg-viewer",
+    "category": "design",
+    "desc": "Preview and inspect SVG files safely in the browser.",
+    "engine": "image",
+    "params": {
+      "op": "viewer"
+    }
+  },
+  {
+    "name": "SVG Optimizer",
+    "slug": "svg-optimizer",
+    "category": "design",
+    "desc": "Minify SVG files and strip out editor metadata.",
+    "engine": "custom",
+    "params": {
+      "note": "Minifies SVG markup and removes editor metadata and comments."
+    }
+  },
+  {
+    "name": "SVG to PNG",
+    "slug": "svg-to-png",
+    "category": "design",
+    "desc": "Rasterise an SVG into a PNG at any size.",
+    "engine": "image",
+    "params": {
+      "op": "svg-to-png"
+    }
+  },
+  {
+    "name": "SVG Inspector",
+    "slug": "svg-inspector",
+    "category": "design",
+    "desc": "Inspect an SVG's viewBox, dimensions and elements, with a safety report.",
+    "engine": "custom",
+    "params": {
+      "note": "Reports an SVG's viewBox, size, element counts and risky elements."
+    }
+  },
+  {
+    "name": "Spacing Calculator",
+    "slug": "spacing-calculator",
+    "category": "design",
+    "desc": "Convert px to rem and build spacing scales as CSS tokens.",
+    "engine": "cssgen",
+    "params": {
+      "kind": "spacing"
+    }
+  },
+  {
+    "name": "Text Shadow Generator",
+    "slug": "text-shadow-generator",
+    "category": "design",
+    "desc": "Create layered, 3D and neo-brutal text shadows.",
+    "engine": "cssgen",
+    "params": {
+      "kind": "text-shadow"
+    }
+  },
+  {
+    "name": "Glassmorphism Generator",
+    "slug": "glassmorphism-generator",
+    "category": "design",
+    "desc": "Design frosted-glass cards with backdrop blur.",
+    "engine": "cssgen",
+    "params": {
+      "kind": "glass"
+    }
+  },
+  {
+    "name": "Neumorphism Generator",
+    "slug": "neumorphism-generator",
+    "category": "design",
+    "desc": "Design soft UI surfaces in flat, concave, convex and pressed styles.",
+    "engine": "cssgen",
+    "params": {
+      "kind": "neumo"
+    }
+  },
+  {
+    "name": "Neo-Brutalism Generator",
+    "slug": "neo-brutalism-generator",
+    "category": "design",
+    "desc": "Design bold UI with thick borders, hard shadows and tactile states.",
+    "engine": "cssgen",
+    "params": {
+      "kind": "brutal"
+    }
+  },
+  {
+    "name": "CSS Button Generator",
+    "slug": "css-button-generator",
+    "category": "design",
+    "desc": "Build solid, outline, soft and neo-brutal buttons, with hover states.",
+    "engine": "cssgen",
+    "params": {
+      "kind": "button"
+    }
+  },
+  {
+    "name": "CSS Blob Generator",
+    "slug": "css-blob-generator",
+    "category": "design",
+    "desc": "Make organic blob shapes using pure border-radius CSS.",
+    "engine": "cssgen",
+    "params": {
+      "kind": "blob"
+    }
+  },
+  {
+    "name": "CSS Noise Generator",
+    "slug": "css-noise-generator",
+    "category": "design",
+    "desc": "Make a grain texture as a tiny inline SVG.",
+    "engine": "cssgen",
+    "params": {
+      "kind": "noise"
+    }
+  },
+  {
+    "name": "CSS clamp() Generator",
+    "slug": "css-clamp-generator",
+    "category": "design",
+    "desc": "Create fluid font sizes and spacing that scale between two viewport widths.",
+    "engine": "cssgen",
+    "params": {
+      "kind": "clamp"
+    },
+    "cross": [
+      "developer"
+    ]
+  },
+  {
+    "name": "Responsive Font Calculator",
+    "slug": "responsive-font-calculator",
+    "category": "design",
+    "desc": "Work out a font size that scales with the viewport, expressed as clamp().",
+    "engine": "cssgen",
+    "params": {
+      "kind": "clamp"
+    }
+  },
+  {
+    "name": "Color Blindness Simulator",
+    "slug": "color-blindness-simulator",
+    "category": "design",
+    "desc": "See images and palettes the way people with colour vision deficiencies do.",
+    "engine": "color",
+    "params": {
+      "op": "blindness"
+    }
+  },
+  {
+    "name": "Background Generator",
+    "slug": "background-generator",
+    "category": "design",
+    "desc": "Make wallpapers with mesh, gradients, noise and patterns at any size.",
+    "engine": "image",
+    "params": {
+      "op": "background"
+    }
+  },
+  {
+    "name": "Mesh Gradient Generator",
+    "slug": "mesh-gradient-generator",
+    "category": "design",
+    "desc": "Create soft, blended gradients from several colours.",
+    "engine": "image",
+    "params": {
+      "op": "mesh-gradient"
+    }
+  },
+  {
+    "name": "Pattern Generator",
+    "slug": "pattern-generator",
+    "category": "design",
+    "desc": "Make dots, grids, stripes, waves, checks and geometric patterns.",
+    "engine": "image",
+    "params": {
+      "op": "pattern"
+    }
+  },
+  {
+    "name": "Noise Texture Generator",
+    "slug": "noise-texture-generator",
+    "category": "design",
+    "desc": "Generate grainy textures and download them as PNG.",
+    "engine": "image",
+    "params": {
+      "op": "noise-texture"
+    }
+  },
+  {
+    "name": "CSS Pattern Generator",
+    "slug": "css-pattern-generator",
+    "category": "design",
+    "desc": "Make patterns you can copy as pure CSS backgrounds.",
+    "engine": "image",
+    "params": {
+      "op": "css-pattern"
+    }
+  },
+  {
+    "name": "px ⇄ rem / em Converter",
+    "slug": "px-rem-em-converter",
+    "category": "design",
+    "desc": "Convert pixels to rem and em, and back, for any root size.",
+    "engine": "converter",
+    "params": {
+      "table": "px-rem"
+    }
+  },
+  {
+    "name": "Viewport Unit Calculator",
+    "slug": "viewport-unit-calculator",
+    "category": "design",
+    "desc": "Convert vw, vh, vmin and vmax into pixels.",
+    "engine": "converter",
+    "params": {
+      "table": "viewport"
+    }
+  },
+  {
+    "name": "8px Grid Calculator",
+    "slug": "8px-grid-calculator",
+    "category": "design",
+    "desc": "Snap sizes to an 8-point grid, or a grid of any size.",
+    "engine": "converter",
+    "params": {
+      "table": "grid"
+    }
+  },
+  {
+    "name": "Golden Ratio Calculator",
+    "slug": "golden-ratio-calculator",
+    "category": "design",
+    "desc": "Split a size by phi and build a golden type scale.",
+    "engine": "converter",
+    "params": {
+      "table": "golden"
+    }
+  },
+  {
+    "name": "Color Extractor",
+    "slug": "color-extractor",
+    "category": "design",
+    "desc": "Pull the dominant colours out of an image.",
+    "engine": "color",
+    "params": {
+      "op": "extractor"
+    },
+    "cross": [
+      "images"
+    ]
+  },
+  {
+    "name": "Palette from Image",
+    "slug": "palette-from-image",
+    "category": "design",
+    "desc": "Turn a photo into a palette that is ready to use as CSS.",
+    "engine": "color",
+    "params": {
+      "op": "extractor"
+    },
+    "cross": [
+      "images"
+    ]
+  },
+  {
+    "name": "Favicon Generator",
+    "slug": "favicon-generator",
+    "category": "design",
+    "desc": "Make favicon.ico, PNG favicons, Apple touch and PWA icons from a logo or letter.",
+    "engine": "image",
+    "params": {
+      "op": "favicon"
+    },
+    "cross": [
+      "images"
+    ]
+  },
+  {
+    "name": "Letter / Emoji Favicon",
+    "slug": "letter-emoji-favicon",
+    "category": "design",
+    "desc": "Make a favicon from a letter, initials or an emoji.",
+    "engine": "image",
+    "params": {
+      "op": "letter-favicon"
+    },
+    "cross": [
+      "images"
+    ]
+  },
+  {
+    "name": "Sprite Sheet Generator",
+    "slug": "sprite-sheet-generator",
+    "category": "design",
+    "desc": "Pack icons or frames into one PNG, with CSS and JSON to use it.",
+    "engine": "image",
+    "params": {
+      "op": "sprite-sheet"
+    },
+    "cross": [
+      "images"
+    ]
+  },
+  {
+    "name": "Placeholder Image Generator",
+    "slug": "placeholder-image-generator",
+    "category": "design",
+    "desc": "Make dummy images of any size as PNG, JPG, WebP or SVG.",
+    "engine": "image",
+    "params": {
+      "op": "placeholder"
+    },
+    "cross": [
+      "images"
+    ]
+  },
+  {
+    "name": "CSS Formatter",
+    "slug": "css-formatter",
+    "category": "design",
+    "desc": "Beautify CSS rules and media queries into tidy, readable code.",
+    "engine": "htmlcss",
+    "params": {
+      "op": "css-format"
+    },
+    "cross": [
+      "developer"
+    ]
+  },
+  {
+    "name": "CSS Playground",
+    "slug": "css-playground",
+    "category": "design",
+    "desc": "Try CSS against live HTML and see the result instantly.",
+    "engine": "playground",
+    "params": {
+      "lang": "css"
+    },
+    "cross": [
+      "developer"
+    ]
+  },
+  {
+    "name": "Code to Image",
+    "slug": "code-to-image",
+    "category": "design",
+    "desc": "Turn code into beautiful highlighted screenshots for slides and posts.",
+    "engine": "image",
+    "params": {
+      "op": "code-to-image"
+    },
+    "cross": [
+      "developer"
+    ]
+  },
+  {
+    "name": "Aspect Ratio Calculator",
+    "slug": "aspect-ratio-calculator",
+    "category": "design",
+    "desc": "Calculate and scale dimensions by their aspect ratio.",
+    "engine": "converter",
+    "params": {
+      "table": "aspect"
+    },
+    "cross": [
+      "utilities"
+    ]
+  },
+  {
+    "name": "DPI & Print Size",
+    "slug": "dpi-print-size",
+    "category": "design",
+    "desc": "Work out pixels, inches and DPI for printing.",
+    "engine": "misc",
+    "params": {
+      "op": "dpi-print"
+    },
+    "cross": [
+      "utilities"
+    ]
+  }
+]

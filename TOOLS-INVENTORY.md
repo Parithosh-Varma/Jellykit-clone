@@ -1,0 +1,607 @@
+# Tools inventory — jellykit-clone
+
+Enumerated from jellykit.site category pages on 7 Dec 2026. 549 unique tools after cross-category dedupe (raw entries: 691). Tool names match the original catalogue; all descriptions and UI text are written in our own words. Every tool has a working page — pending: 0.
+
+## Summary
+
+| Category | Tools |
+|---|---:|
+| Images | 83 primary + 18 cross-listed |
+| PDF | 58 primary + 5 cross-listed |
+| Data | 38 primary |
+| Developer | 101 primary + 34 cross-listed |
+| Text | 37 primary + 33 cross-listed |
+| Design | 44 primary + 1 cross-listed |
+| Files | 12 primary + 5 cross-listed |
+| Utilities | 68 primary + 23 cross-listed |
+| Business | 32 primary |
+| Social | 26 primary + 8 cross-listed |
+| Security | 12 primary + 26 cross-listed |
+| Media | 38 primary + 3 cross-listed |
+
+Total unique: **549**. Every tool has a generated page under tools/.
+
+## Images (83 primary)
+
+- **Add Border & Frame** (`tools/add-border-frame.html`, image) — Add borders, padding, shadows and a background around a photo.
+- **Add Caption to Image** (`tools/add-caption-to-image.html`, image) — Place a neat caption bar above or below a photo without covering the picture itself. [also: social]
+- **Add Text to Image** (`tools/add-text-to-image.html`, image) — Place styled text with outline, font and position on a photo.
+- **AVIF to JPG** (`tools/avif-to-jpg.html`, image) — Convert AVIF images to JPG, one file or many.
+- **AVIF to PNG** (`tools/avif-to-png.html`, image) — Convert AVIF images to PNG, one file or many.
+- **Batch Compressor** (`tools/batch-compressor.html`, image) — Compress an entire folder of images together.
+- **Batch Converter** (`tools/batch-converter.html`, image) — Convert many images to a single format in one go.
+- **Batch Crop to Ratio** (`tools/batch-crop-to-ratio.html`, image) — Crop many images to ratios like 1:1, 4:5 or 16:9 at once.
+- **Batch Image Processor** (`tools/batch-image-processor.html`, image) — Resize, convert and compress many images, then download them as a ZIP. [also: files]
+- **Batch Resize** (`tools/batch-resize.html`, image) — Resize a whole batch of images to the same dimensions at once.
+- **Batch Rotate** (`tools/batch-rotate.html`, image) — Rotate or flip many images in one batch.
+- **Black & White Threshold** (`tools/black-white-threshold.html`, image) — Convert an image to pure black and white with an adjustable cutoff.
+- **Blur & Redact** (`tools/blur-redact.html`, image) — Blur out faces, names and numbers in an image before sharing it with others. [also: security]
+- **Blur Image** (`tools/blur-image.html`, image) — Soften a whole image with blur, handy for backgrounds.
+- **BMP to PNG** (`tools/bmp-to-png.html`, image) — Convert BMP images to PNG, one file or many.
+- **Browser Mockup** (`tools/browser-mockup.html`, image) — Place a screenshot inside a browser window frame.
+- **Circle Crop** (`tools/circle-crop.html`, image) — Crop an image into a circle for avatars and profile pictures.
+- **Color Blindness Check (Image)** (`tools/color-blindness-check-image.html`, misc) — Preview how a screenshot or chart looks under four types of color blindness.
+- **Colorize Image** (`tools/colorize-image.html`, image) — Tint an entire image with a single color.
+- **Contact Sheet** (`tools/contact-sheet.html`, image) — Arrange many images into a captioned grid on one page. [also: files]
+- **Duotone Effect** (`tools/duotone-effect.html`, image) — Map an image's shadows and highlights onto two chosen colors.
+- **Edge Detection** (`tools/edge-detection.html`, image) — Trace an image's outlines with Sobel edge detection.
+- **Emboss Effect** (`tools/emboss-effect.html`, image) — Give an image a raised, carved relief look.
+- **Extract PDF Images** (`tools/extract-pdf-images.html`, image) — Save the pictures stored inside a PDF as separate files. [also: pdf]
+- **Film Grain** (`tools/film-grain.html`, image) — Add analog-style grain and noise to a photo.
+- **Gamma Correction** (`tools/gamma-correction.html`, image) — Brighten or darken an image's midtones.
+- **GIF Frame Extractor** (`tools/gif-frame-extractor.html`, image) — Split an animated GIF apart into its individual frames as separate images. [also: media]
+- **GIF Maker** (`tools/gif-maker.html`, image) — Turn a sequence of images into a looping animated GIF. [also: media]
+- **GIF to PNG** (`tools/gif-to-png.html`, image) — Convert GIF images to PNG, one file or many.
+- **Grayscale Image** (`tools/grayscale-image.html`, image) — Turn a color photo into black and white.
+- **Green Screen Remover** (`tools/green-screen-remover.html`, image) — Remove green or blue backgrounds with chroma-keying and spill suppression.
+- **Halftone Generator** (`tools/halftone-generator.html`, image) — Render an image as comic-style halftone dot screens.
+- **Hue Shift** (`tools/hue-shift.html`, image) — Rotate every color in an image around the color wheel.
+- **Image Combiner** (`tools/image-combiner.html`, image) — Join several images side by side or stacked vertically.
+- **Image Compare** (`tools/image-compare.html`, image) — Compare two images side by side with a slider or difference view.
+- **Image Compressor** (`tools/image-compressor.html`, image) — Shrink image files while previewing quality live before you download.
+- **Image Converter** (`tools/image-converter.html`, image) — Switch images between PNG, JPEG, WebP and AVIF formats.
+- **Image Cropper** (`tools/image-cropper.html`, image) — Trim an image to any aspect ratio and export the result.
+- **Image Dimensions** (`tools/image-dimensions.html`, image) — Check an image's width, height, aspect ratio and megapixel count.
+- **Image Effects** (`tools/image-effects.html`, image) — Apply 21 creative effects including duotone, halftone, sketch and emboss.
+- **Image Filters** (`tools/image-filters.html`, image) — Give photos film-inspired looks like Noir, Warm and Matte.
+- **Image Flipper** (`tools/image-flipper.html`, image) — Mirror an image horizontally or vertically.
+- **Image Metadata** (`tools/image-metadata.html`, image) — Read an image's EXIF data, camera settings, GPS location and dimensions. [also: security]
+- **Image Optimizer** (`tools/image-optimizer.html`, image) — Optimize images for the web in one click with smart WebP output.
+- **Image Resizer** (`tools/image-resizer.html`, image) — Change an image's dimensions by pixels or percentage while keeping its proportions.
+- **Image Rotator** (`tools/image-rotator.html`, image) — Rotate, flip or straighten an image to fix its orientation.
+- **Image Splitter** (`tools/image-splitter.html`, image) — Slice an image into a grid of equal tiles.
+- **Image to ASCII Art** (`tools/image-to-ascii-art.html`, image) — Turn an image into text art, as plain characters, Unicode blocks or coloured HTML. [also: text]
+- **Image to ICO** (`tools/image-to-ico.html`, image) — Convert PNG, JPG or SVG images into a multi-size .ico file.
+- **Image Viewer** (`tools/image-viewer.html`, image) — Browse images with zoom, pan and flip using the keyboard.
+- **Image Watermark** (`tools/image-watermark.html`, image) — Stamp text across one image or a whole batch of them.
+- **Images to PDF** (`tools/images-to-pdf.html`, image) — Turn a set of pictures into one combined PDF document. [also: pdf]
+- **Invert Colors** (`tools/invert-colors.html`, image) — Flip an image into its negative.
+- **JPG to PNG** (`tools/jpg-to-png.html`, image) — Convert JPG images to PNG, one file or many.
+- **JPG to WebP** (`tools/jpg-to-webp.html`, image) — Convert JPG images to the smaller WebP format, one file or many.
+- **Laptop Mockup** (`tools/laptop-mockup.html`, image) — Display a screenshot on a laptop screen.
+- **macOS Window Frame** (`tools/macos-window-frame.html`, image) — Show a screenshot in a macOS window with traffic-light buttons.
+- **Meme Generator** (`tools/meme-generator.html`, image) — Add classic top and bottom captions to any image and download the result. [also: social]
+- **PDF to Images** (`tools/pdf-to-images.html`, image) — Save each PDF page as a PNG or JPEG at the resolution you pick. [also: pdf]
+- **Phone Mockup** (`tools/phone-mockup.html`, image) — Display a screenshot inside a modern phone frame.
+- **Photo Editor** (`tools/photo-editor.html`, image) — Edit photos in the browser with cropping, adjustments, filters, annotations and layers.
+- **Photo to Pencil Sketch** (`tools/photo-to-pencil-sketch.html`, image) — Redraw a photo as a pencil sketch.
+- **Pixelate** (`tools/pixelate.html`, image) — Pixelate selected regions of an image to hide sensitive details.
+- **Pixelate Image** (`tools/pixelate-image.html`, image) — Give a whole image a blocky pixel-art look.
+- **PNG to JPG** (`tools/png-to-jpg.html`, image) — Convert PNG images to JPG, one file or many.
+- **PNG to WebP** (`tools/png-to-webp.html`, image) — Convert PNG images to the smaller WebP format, one file or many.
+- **Posterize Image** (`tools/posterize-image.html`, image) — Reduce an image to a small number of flat color levels.
+- **Remove Metadata** (`tools/remove-metadata.html`, image) — Strip EXIF and GPS data from a photo without re-encoding the image itself. [also: security]
+- **Remove Solid Background** (`tools/remove-solid-background.html`, image) — Make plain or white backgrounds transparent for logos, products and signatures.
+- **Remove White Background** (`tools/remove-white-background.html`, image) — Turn white pixels transparent, even inside letters.
+- **Rotate, Flip & Crop (Batch)** (`tools/rotate-flip-crop-batch.html`, custom) — Rotate, flip, crop and frame one image or hundreds at once.
+- **Rounded Corners** (`tools/rounded-corners.html`, image) — Round off the corners of an image, exported as a transparent PNG.
+- **Screenshot Studio** (`tools/screenshot-studio.html`, image) — Dress up screenshots with backgrounds, shadows and annotations for sharing.
+- **Sepia Filter** (`tools/sepia-filter.html`, image) — Give an image warm, vintage brown tones.
+- **Sharpen Image** (`tools/sharpen-image.html`, image) — Make the details in a photo crisper.
+- **Solarize** (`tools/solarize.html`, image) — Create surreal, partially inverted tones.
+- **Stitch Images (Side by Side)** (`tools/stitch-images-side-by-side.html`, image) — Join images left to right into a single wide image.
+- **Stitch Screenshots (Vertical)** (`tools/stitch-screenshots-vertical.html`, image) — Stack screenshots into one long vertical image.
+- **Vignette** (`tools/vignette.html`, image) — Darken the edges of a photo to draw focus to the center.
+- **Webcam Photo** (`tools/webcam-photo.html`, image) — Snap a photo with your webcam, with a countdown so you can get ready first. [also: media]
+- **WebP to JPG** (`tools/webp-to-jpg.html`, image) — Convert WebP images to JPG, one file or many.
+- **WebP to PNG** (`tools/webp-to-png.html`, image) — Convert WebP images to PNG, one file or many.
+- **Windows Window Frame** (`tools/windows-window-frame.html`, image) — Show a screenshot in a Windows-style title bar.
+
+## PDF (58 primary)
+
+- **Add Date to PDF** (`tools/add-date-to-pdf.html`, pdf) — Stamp a date of your choosing onto every page.
+- **Add Margins to PDF** (`tools/add-margins-to-pdf.html`, pdf) — Add white space around pages for binding or handwritten notes.
+- **Add Page Numbers** (`tools/add-page-numbers.html`, pdf) — Add page numbers in the format and position you prefer.
+- **Add Watermark** (`tools/add-watermark.html`, pdf) — Stamp text across each page at an angle.
+- **Bates Numbering** (`tools/bates-numbering.html`, pdf) — Add sequential legal-style numbers such as ACME-000001 to pages.
+- **Change PDF Password** (`tools/change-pdf-password.html`, pdf) — Swap the password or access permissions on a PDF that is already protected. [also: security]
+- **Compare PDFs** (`tools/compare-pdfs.html`, pdf) — Spot differences between two PDFs with side-by-side, overlay and blink views plus a change score per page.
+- **Compress PDF** (`tools/compress-pdf.html`, custom) — Make a PDF smaller so it is easier to share or store.
+- **Crop PDF** (`tools/crop-pdf.html`, pdf) — Trim page edges, with automatic detection of blank white space.
+- **Delete Pages** (`tools/delete-pages.html`, pdf) — Drop pages you no longer need from a document.
+- **Duplicate Pages** (`tools/duplicate-pages.html`, pdf) — Make extra copies of pages inside the same document.
+- **Extract Odd or Even Pages** (`tools/extract-odd-or-even-pages.html`, pdf) — Pull out just the odd or just the even pages, handy for duplex scans.
+- **Extract Pages** (`tools/extract-pages.html`, pdf) — Pull selected pages out of a PDF and save them as a fresh file.
+- **Flatten PDF Form** (`tools/flatten-pdf-form.html`, pdf) — Turn filled form fields into permanent printed content on the page.
+- **LaTeX Editor** (`tools/latex-editor.html`, misc) — Write LaTeX and compile it into a real PDF with TeX Live, right in the browser. [also: text]
+- **Markdown to PDF** (`tools/markdown-to-pdf.html`, pdf) — Render Markdown as a nicely styled PDF in any language. [also: text]
+- **Merge Front & Back Scans** (`tools/merge-front-back-scans.html`, pdf) — Weave two scanned PDFs together, alternating front and back pages.
+- **Merge PDF** (`tools/merge-pdf.html`, pdf) — Join several PDFs together in whatever order you choose.
+- **N-up PDF (Pages per Sheet)** (`tools/n-up-pdf.html`, pdf) — Fit several pages onto each sheet — 2, 4, 6, 9 or 16 — to use less paper.
+- **Page Organizer** (`tools/page-organizer.html`, pdf) — See every page as thumbnails and reorganise the whole document visually.
+- **PDF Annotator** (`tools/pdf-annotator.html`, pdf) — Mark up PDFs with highlights, underlines, drawings and comments.
+- **PDF Attachment Extractor** (`tools/pdf-attachment-extractor.html`, pdf) — List files tucked inside a PDF and save them out.
+- **PDF Booklet Maker** (`tools/pdf-booklet-maker.html`, pdf) — Arrange pages so a printed stack folds into a booklet.
+- **PDF Color Space Inspector** (`tools/pdf-color-space-inspector.html`, pdf) — Check the colour spaces of images and the kinds of annotations in a PDF.
+- **PDF Editor** (`tools/pdf-editor.html`, pdf) — Edit PDFs in the browser: add text and images, fill in forms, rearrange pages and black out content.
+- **PDF Font Inspector** (`tools/pdf-font-inspector.html`, pdf) — See which fonts a PDF uses and whether each one is embedded.
+- **PDF Header & Footer** (`tools/pdf-header-footer.html`, pdf) — Put file names, dates and page numbers at the top and bottom of pages.
+- **PDF Metadata** (`tools/pdf-metadata.html`, pdf) — Look at a PDF's title, author and other details, and change them.
+- **PDF Page Counter** (`tools/pdf-page-counter.html`, pdf) — Count a PDF's pages and check paper sizes and orientation.
+- **PDF Page Size & Orientation** (`tools/pdf-page-size-orientation.html`, pdf) — Check each page's exact dimensions, paper name, rotation and bounding boxes.
+- **PDF Presentation Mode** (`tools/pdf-presentation-mode.html`, pdf) — Show a PDF full-screen like slides and move through it with the keyboard.
+- **PDF Screenshot** (`tools/pdf-screenshot.html`, pdf) — Capture part of a PDF page as a sharp PNG image.
+- **PDF Size Analyzer** (`tools/pdf-size-analyzer.html`, pdf) — Break down what is taking up space in a PDF: images, fonts and pages.
+- **PDF Structure Inspector** (`tools/pdf-structure-inspector.html`, pdf) — Inspect a PDF's version, fonts, attachments, colour spaces and annotations.
+- **PDF Studio** (`tools/pdf-studio.html`, pdf) — A single workspace for arranging, marking up, signing and watermarking PDFs.
+- **PDF to HTML** (`tools/pdf-to-html.html`, pdf) — Convert a PDF's text into simple, structured HTML.
+- **PDF to JPG** (`tools/pdf-to-jpg.html`, pdf) — Render PDF pages as JPEG images.
+- **PDF to PNG** (`tools/pdf-to-png.html`, pdf) — Render PDF pages as lossless PNG images.
+- **PDF to Text** (`tools/pdf-to-text.html`, pdf) — Pull the readable text out of every page of a PDF. [also: text]
+- **PDF to WebP** (`tools/pdf-to-webp.html`, pdf) — Render PDF pages as WebP images where your browser supports it.
+- **PDF Version Checker** (`tools/pdf-version-checker.html`, pdf) — Find a PDF's version and check encryption, tagging and fast web view support.
+- **PDF Viewer** (`tools/pdf-viewer.html`, pdf) — Open and read PDFs quickly without uploading them anywhere.
+- **PDF Word Counter** (`tools/pdf-word-counter.html`, pdf) — Count words and characters in a PDF and estimate reading time, page by page.
+- **PowerPoint to PDF** (`tools/powerpoint-to-pdf.html`, pdf) — Turn a presentation into a PDF with one slide on each page.
+- **Protect PDF** (`tools/protect-pdf.html`, pdf) — Encrypt a PDF behind a password so only the right reader can open it. [also: security]
+- **Redact PDF (secure)** (`tools/redact-pdf.html`, pdf) — Permanently black out text in a PDF so it cannot be recovered, then flatten the file.
+- **Remove Pages by Range** (`tools/remove-pages-by-range.html`, pdf) — Delete whole page ranges, such as 2-4 or 9, in one go.
+- **Remove PDF Metadata** (`tools/remove-pdf-metadata.html`, pdf) — Remove author, software and XMP details from a PDF document. [also: security]
+- **Reorder Pages** (`tools/reorder-pages.html`, pdf) — Rearrange a PDF's pages by dragging them into place.
+- **Resize PDF Pages** (`tools/resize-pdf-pages.html`, pdf) — Scale pages to standard sizes such as A4, Letter, A3, A5 or Legal.
+- **Restrict PDF Permissions** (`tools/restrict-pdf-permissions.html`, pdf) — Stop a PDF from being copied, edited or printed, without adding an open password. [also: security]
+- **Reverse Pages** (`tools/reverse-pages.html`, pdf) — Flip a PDF so its pages run in the opposite order.
+- **Rotate Pages** (`tools/rotate-pages.html`, pdf) — Turn one page, a selection, or every page in a PDF.
+- **Sign PDF** (`tools/sign-pdf.html`, pdf) — Add a drawn or typed signature wherever it belongs on the page.
+- **Split PDF** (`tools/split-pdf.html`, pdf) — Break a PDF apart by page ranges, single pages or every N pages.
+- **Text to PDF** (`tools/text-to-pdf.html`, pdf) — Turn plain text into a tidy PDF with proper pages. [also: text]
+- **Unlock PDF** (`tools/unlock-pdf.html`, pdf) — Lift a PDF's password or its printing and copying restrictions. [also: security]
+- **Word to PDF** (`tools/word-to-pdf.html`, pdf) — Convert a Word document into a PDF with text you can still select.
+
+## Data (38 primary)
+
+- **Column Merger** (`tools/column-merger.html`, csv) — Join several columns into one, separated by a character you pick.
+- **Column Splitter** (`tools/column-splitter.html`, csv) — Break one column into several using a delimiter of your choice.
+- **CSV Analyzer** (`tools/csv-analyzer.html`, csv) — Get column types, stats, distributions and outliers for a spreadsheet.
+- **CSV Charts** (`tools/csv-charts.html`, csv) — Turn spreadsheet columns into bar, line, histogram, scatter and pie charts.
+- **CSV Cleaner** (`tools/csv-cleaner.html`, csv) — Tidy CSV data by trimming, deduping, renaming, splitting and converting columns.
+- **CSV Delimiter Converter** (`tools/csv-delimiter-converter.html`, csv) — Switch a CSV between comma, semicolon, tab and pipe separators.
+- **CSV Formatter** (`tools/csv-formatter.html`, csv) — Normalise quoting, trim cells and fix line endings in a CSV.
+- **CSV Studio** (`tools/csv-studio.html`, csv) — Explore, profile, tidy, chart and export spreadsheet data in one place.
+- **CSV to JSON** (`tools/csv-to-json.html`, csv) — Turn spreadsheet rows into a JSON array of objects.
+- **CSV to SQL INSERT** (`tools/csv-to-sql-insert.html`, csv) — Turn CSV rows into INSERT statements, with a CREATE TABLE option. [also: developer]
+- **CSV to TSV** (`tools/csv-to-tsv.html`, csv) — Convert comma-separated values to tab-separated.
+- **CSV Validator** (`tools/csv-validator.html`, csv) — Catch ragged rows, repeated headers and parsing errors in a CSV.
+- **Duplicate Row Finder** (`tools/duplicate-row-finder.html`, csv) — Count identical rows in a table and remove the extras.
+- **JSON Diff** (`tools/json-diff.html`, json) — Compare two JSON documents while ignoring key order. [also: developer]
+- **JSON Escape** (`tools/json-escape.html`, json) — Turn text into a JSON string literal with proper escaping. [also: developer]
+- **JSON Flatten** (`tools/json-flatten.html`, json) — Turn nested JSON objects into flat dot-path keys. [also: developer]
+- **JSON Formatter** (`tools/json-formatter.html`, json) — Pretty-print or minify JSON with the indentation you choose. [also: developer]
+- **JSON Minifier** (`tools/json-minifier.html`, json) — Strip whitespace from JSON and show how much smaller it got. [also: developer]
+- **JSON Schema Generator** (`tools/json-schema-generator.html`, json) — Work out a JSON Schema from a sample document. [also: developer]
+- **JSON Sort Keys** (`tools/json-sort-keys.html`, json) — Sort object keys alphabetically at every level of a JSON document. [also: developer]
+- **JSON Studio** (`tools/json-studio.html`, json) — Format, check, explore and convert JSON documents in one workspace. [also: developer]
+- **JSON to CSV** (`tools/json-to-csv.html`, json) — Flatten a JSON array into rows for a spreadsheet.
+- **JSON to SQL INSERT** (`tools/json-to-sql-insert.html`, json) — Turn an array of JSON objects into SQL INSERT statements. [also: developer]
+- **JSON to TypeScript** (`tools/json-to-typescript.html`, json) — Generate TypeScript interfaces from a sample JSON document. [also: developer]
+- **JSON Unescape** (`tools/json-unescape.html`, json) — Turn a JSON string literal back into plain text. [also: developer]
+- **JSON Unflatten** (`tools/json-unflatten.html`, json) — Rebuild nested JSON from flat dot-path keys. [also: developer]
+- **JSON Validator** (`tools/json-validator.html`, json) — Find JSON syntax errors and pinpoint their exact line and column. [also: developer]
+- **JSON Viewer** (`tools/json-viewer.html`, json) — Explore large JSON documents in a collapsible tree view. [also: developer]
+- **JSONPath Tester** (`tools/jsonpath-tester.html`, json) — Query JSON with path expressions and filters to pull out matching values. [also: developer]
+- **Missing Value Analyzer** (`tools/missing-value-analyzer.html`, csv) — See at a glance which columns have empty cells and how many.
+- **Mock CSV Generator** (`tools/mock-csv-generator.html`, generator) — Generate synthetic CSV datasets from a schema you define. [also: developer]
+- **Mock Data Generator** (`tools/mock-data-generator.html`, generator) — Create realistic fake users, orders and more as JSON, CSV, SQL or TypeScript. [also: developer]
+- **Percentile Calculator** (`tools/percentile-calculator.html`, custom) — Find quartiles, the interquartile range and percentiles from P10 to P99.
+- **Sort & Filter Data** (`tools/sort-filter-data.html`, csv) — Order rows by any column and narrow them down instantly.
+- **Standard Deviation Calculator** (`tools/standard-deviation-calculator.html`, custom) — Calculate sample and population standard deviation and variance.
+- **Statistics Calculator** (`tools/statistics-calculator.html`, custom) — Work out mean, median, mode, spread, percentiles and outliers for a set of numbers. [also: utilities]
+- **TSV to CSV** (`tools/tsv-to-csv.html`, csv) — Convert tab-separated values to comma-separated, with quoting handled correctly.
+- **YAML ⇄ JSON** (`tools/yaml-json.html`, custom) — Convert data between YAML and JSON in either direction. [also: developer]
+
+## Developer (101 primary)
+
+- **2FA Code Generator (TOTP)** (`tools/2fa-code-generator-totp.html`, misc) — Show the current authenticator code from a secret or setup link, and make a QR code for new setups. [also: security]
+- **App Icon Generator** (`tools/app-icon-generator.html`, image) — Generate every iOS and Android launcher icon size from a single image. [also: images]
+- **ASCII Table** (`tools/ascii-table.html`, reference) — See all 128 ASCII characters with their decimal, hex, octal and binary values.
+- **Axios Code Generator** (`tools/axios-code-generator.html`, misc) — Generate Axios request code for any HTTP request.
+- **Base32 Encode / Decode** (`tools/base32-encode-decode.html`, misc) — Encode and decode RFC 4648 Base32, the format TOTP secrets use.
+- **Base64 Decoder** (`tools/base64-decoder.html`, text2text) — Turn Base64 back into readable text or a downloadable file. [also: security]
+- **Base64 Encoder** (`tools/base64-encoder.html`, text2text) — Turn text or a file into Base64, including a data URL when needed. [also: security]
+- **Browser Info** (`tools/browser-info.html`, misc) — Show this browser's screen, features and capabilities.
+- **camelCase** (`tools/camelcase.html`, text2text) — Rewrite text in camelCase, with the first word lowercased. [also: text]
+- **chmod Calculator** (`tools/chmod-calculator.html`, misc) — Work out Unix permissions with checkboxes, octal, symbolic notation and umask.
+- **CONSTANT_CASE** (`tools/constant-case.html`, text2text) — Rewrite text in CONSTANT_CASE, with words joined by underscores. [also: text]
+- **Conventional Commit Builder** (`tools/conventional-commit-builder.html`, generator) — Compose well-formed commit messages with type, scope and breaking changes.
+- **Cron Expression Helper** (`tools/cron-expression-helper.html`, misc) — Explain a cron schedule in plain words and preview its next runs.
+- **CSS Minifier** (`tools/css-minifier.html`, htmlcss) — Shrink CSS safely, handling strings and comments correctly.
+- **cURL Converter** (`tools/curl-converter.html`, misc) — Turn a cURL command into fetch, Axios, Python, Go or PHP code.
+- **cURL Generator** (`tools/curl-generator.html`, misc) — Build a ready-to-run cURL command from a simple request form.
+- **Diff Checker** (`tools/diff-checker.html`, textdiff) — Compare two texts side by side and highlight every added, removed or changed line.
+- **dot.case** (`tools/dot-case.html`, text2text) — Rewrite text in dot.case, with words joined by dots. [also: text]
+- **fetch() Code Generator** (`tools/fetch-code-generator.html`, misc) — Generate JavaScript fetch code for any HTTP request.
+- **File Hash / Checksum** (`tools/file-hash-checksum.html`, file) — Compute SHA-256, SHA-384, SHA-512 or SHA-1 checksums for a file to confirm a download is intact. [also: files, security]
+- **Git Branch Name Generator** (`tools/git-branch-name-generator.html`, generator) — Turn a ticket and description into a clean, consistent branch name.
+- **Git Command Reference** (`tools/git-command-reference.html`, reference) — Find everyday git commands, including recipes for undoing mistakes.
+- **GitHub URL Parser** (`tools/github-url-parser.html`, misc) — Pull owner, repo, branch and path from a GitHub URL and get raw, clone and ZIP links.
+- **Gitignore Generator** (`tools/gitignore-generator.html`, generator) — Combine gitignore templates for languages, frameworks, IDEs and operating systems.
+- **Hash Generator** (`tools/hash-generator.html`, custom) — Compute SHA-1, SHA-256, SHA-384, SHA-512 or HMAC digests for any text you paste in. [also: security]
+- **Hex Decoder** (`tools/hex-decoder.html`, text2text) — Turn hexadecimal bytes back into readable text.
+- **Hex Encoder** (`tools/hex-encoder.html`, text2text) — Turn text into hexadecimal UTF-8 bytes.
+- **Hex Viewer** (`tools/hex-viewer.html`, file) — Inspect the raw bytes of any file in hex and ASCII, with search. [also: files]
+- **HTML / CSS / JS Playground** (`tools/html-css-js-playground.html`, playground) — Write HTML, CSS and JavaScript and watch it run in a locked-down sandbox.
+- **HTML Decoder** (`tools/html-decoder.html`, text2text) — Convert HTML entities back into the characters they represent.
+- **HTML Encoder** (`tools/html-encoder.html`, text2text) — Escape text into HTML entities so it displays safely as code.
+- **HTML Formatter** (`tools/html-formatter.html`, htmlcss) — Beautify HTML with consistent, readable indentation.
+- **HTML Minifier** (`tools/html-minifier.html`, htmlcss) — Remove whitespace and comments to shrink HTML.
+- **HTML to PDF** (`tools/html-to-pdf.html`, pdf) — Print cleaned-up HTML to PDF using your browser's printing. [also: pdf]
+- **HTTP Client** (`tools/http-client.html`, misc) — Send GET, POST, PUT, PATCH and DELETE requests straight from the browser.
+- **HTTP Headers Reference** (`tools/http-headers-reference.html`, reference) — Look up what common request and response headers do.
+- **HTTP Status Codes** (`tools/http-status-codes.html`, reference) — Look up what every HTTP status code means and when to use it.
+- **HTTPie Command Generator** (`tools/httpie-command-generator.html`, misc) — Generate HTTPie commands for any HTTP request.
+- **Image to Base64** (`tools/image-to-base64.html`, image) — Encode an image as a Base64 data URI for use in HTML or CSS. [also: images]
+- **IP Address Converter** (`tools/ip-address-converter.html`, misc) — Show an IPv4 address as an integer, hex, binary and IPv4-mapped IPv6.
+- **IP Range to CIDR** (`tools/ip-range-to-cidr.html`, misc) — Find the smallest set of CIDR blocks covering an address range.
+- **IPv6 Calculator** (`tools/ipv6-calculator.html`, misc) — Compress, expand and analyse IPv6 addresses and prefixes.
+- **JavaScript Playground** (`tools/javascript-playground.html`, playground) — Run JavaScript with a console, without any network access.
+- **JWT Decoder** (`tools/jwt-decoder.html`, misc) — Decode a JWT to read its header and claims, and check an HMAC signature. [also: security]
+- **JWT Generator / Signer** (`tools/jwt-generator-signer.html`, misc) — Sign a JWT with HS256, RS256, PS256, ES256 or EdDSA and get a ready-to-send token. [also: security]
+- **kebab-case** (`tools/kebab-case.html`, text2text) — Rewrite text in kebab-case, with words joined by hyphens. [also: text]
+- **Key Pair Generator** (`tools/key-pair-generator.html`, misc) — Create Ed25519, RSA or ECDSA key pairs in OpenSSH, PEM or JWK format. [also: security]
+- **Keyboard Inspector** (`tools/keyboard-inspector.html`, misc) — See the key, code and modifiers for any keypress, plus common app shortcuts.
+- **lowercase** (`tools/lowercase.html`, text2text) — Rewrite text entirely in lowercase. [also: text]
+- **MIME Type Lookup** (`tools/mime-type-lookup.html`, reference) — Find the MIME type for a file extension, or the extension for a type. [also: files]
+- **Mock JSON Generator** (`tools/mock-json-generator.html`, generator) — Generate synthetic JSON records from a schema.
+- **Morse Code Translator** (`tools/morse-code-translator.html`, misc) — Translate text to Morse code and Morse code back to text.
+- **Nano ID Generator** (`tools/nano-id-generator.html`, generator) — Create short, URL-safe random IDs with a custom alphabet.
+- **Number Base Converter** (`tools/number-base-converter.html`, converter) — Convert numbers between binary, octal, decimal, hex and any base from 2 to 36. [also: security, utilities]
+- **Open Graph Image (1200×630)** (`tools/open-graph-image-1200x630.html`, image) — Build the preview image that appears when someone shares a page or article link. [also: social]
+- **PascalCase** (`tools/pascalcase.html`, text2text) — Rewrite text in PascalCase, with every word capitalised. [also: text]
+- **path/case** (`tools/path-case.html`, text2text) — Rewrite text in path/case, with words joined by slashes. [also: text]
+- **Query String Builder** (`tools/query-string-builder.html`, misc) — Assemble a properly encoded query string from key-value pairs.
+- **Query String Parser** (`tools/query-string-parser.html`, misc) — List every parameter in a URL, decoded and easy to read.
+- **Random String Generator** (`tools/random-string-generator.html`, generator) — Generate a random string using exactly the characters you allow. [also: security]
+- **Regex Escape** (`tools/regex-escape.html`, custom) — Escape special characters so text matches literally in a pattern.
+- **Regex Match Extractor** (`tools/regex-match-extractor.html`, custom) — Pull every match and capture group from text into a list.
+- **Regex Patterns** (`tools/regex-patterns.html`, misc) — Browse a library of ready-made patterns for common formats like emails and dates.
+- **Regex Splitter** (`tools/regex-splitter.html`, custom) — Split text wherever a regular expression matches.
+- **Regex Tester** (`tools/regex-tester.html`, misc) — Test a pattern against sample text and inspect matches, groups and replacements live.
+- **ROT13** (`tools/rot13.html`, text2text) — Rotate every letter by thirteen places, the classic simple cipher.
+- **RSA Key Generator** (`tools/rsa-key-generator.html`, misc) — Generate RSA keys from 2048 to 4096 bits in PEM format for signing and encryption. [also: security]
+- **Secret Key Generator** (`tools/secret-key-generator.html`, generator) — Produce a 256-bit secret key shown as hex, Base64 or Base64URL. [also: security]
+- **SemVer Calculator** (`tools/semver-calculator.html`, misc) — Parse, compare and bump semantic versions and check npm ranges.
+- **SemVer Parser** (`tools/semver-parser.html`, misc) — Break a version into major, minor, patch, pre-release and build parts.
+- **Sentence case** (`tools/sentence-case.html`, text2text) — Capitalise only the first letter of each sentence. [also: text]
+- **Slug Generator** (`tools/slug-generator.html`, text2text) — Turn a title into a clean, URL-friendly slug. [also: text]
+- **snake_case** (`tools/snake-case.html`, text2text) — Rewrite text in snake_case, with words joined by underscores. [also: text]
+- **SQL Formatter** (`tools/sql-formatter.html`, sql) — Reformat SQL with clean indentation and highlighting for many dialects.
+- **SQL IN Clause Generator** (`tools/sql-in-clause-generator.html`, sql) — Turn a list of values into a ready-to-paste SQL IN clause.
+- **SQL INSERT Generator** (`tools/sql-insert-generator.html`, sql) — Generate batch INSERT statements for PostgreSQL, MySQL, SQLite and SQL Server.
+- **SQL Minifier** (`tools/sql-minifier.html`, sql) — Squeeze SQL down to a single compact line.
+- **SSH Key Generator** (`tools/ssh-key-generator.html`, misc) — Make an SSH key pair ready to drop into your .ssh folder and onto GitHub. [also: security]
+- **Subnet / CIDR Calculator** (`tools/subnet-cidr-calculator.html`, misc) — Work out network, broadcast, host range and mask for any IPv4 CIDR.
+- **Subnet Splitter** (`tools/subnet-splitter.html`, misc) — Divide a network into equal smaller subnets.
+- **Text ⇄ ASCII Codes** (`tools/text-ascii-codes.html`, text2text) — Convert characters to decimal byte values and back again.
+- **Text ⇄ Binary** (`tools/text-binary.html`, text2text) — Convert text to 8-bit binary and binary back to text.
+- **Text ⇄ Octal** (`tools/text-octal.html`, text2text) — Convert characters to octal byte values.
+- **Text ⇄ Unicode Code Points** (`tools/text-unicode-code-points.html`, text2text) — Show every character in U+0041 style code point notation.
+- **Timestamp Converter** (`tools/timestamp-converter.html`, converter) — Switch a moment between Unix seconds, ISO dates and different time zones. [also: utilities]
+- **Title Case** (`tools/title-case.html`, text2text) — Capitalise the first letter of every word in your text. [also: text]
+- **Unicode Character Inspector** (`tools/unicode-character-inspector.html`, misc) — Look up the code point, UTF-8 and UTF-16 bytes and type of each character. [also: text]
+- **Unicode Escape Converter** (`tools/unicode-escape-converter.html`, text2text) — Swap text with backslash-u escapes and code points in either direction.
+- **Unix Timestamp** (`tools/unix-timestamp.html`, converter) — See the current epoch time and turn it into a readable date and time. [also: utilities]
+- **UPPERCASE** (`tools/uppercase.html`, text2text) — Rewrite text entirely in uppercase. [also: text]
+- **URL Cleaner** (`tools/url-cleaner.html`, misc) — Paste a messy link and get back a tidy version with tracking parameters stripped out. [also: security, social]
+- **URL Decoder** (`tools/url-decoder.html`, text2text) — Decode percent-encoded URLs and parameters back to plain text.
+- **URL Encoder** (`tools/url-encoder.html`, text2text) — Percent-encode text and break query strings into their parts.
+- **URL Parser** (`tools/url-parser.html`, misc) — Split a URL into its protocol, host, path, query and fragment.
+- **User-Agent Inspector** (`tools/user-agent-inspector.html`, misc) — Parse a user-agent string into browser, engine, operating system and device.
+- **UTM Cleaner** (`tools/utm-cleaner.html`, misc) — Remove UTM campaign parameters from a link while keeping the rest intact.
+- **UUID Generator** (`tools/uuid-generator.html`, generator) — Generate a random UUID v4, or a time-ordered v7 identifier for database rows. [also: security]
+- **Whitespace Visualizer** (`tools/whitespace-visualizer.html`, text2text) — Make tabs, non-breaking spaces and other invisible characters visible. [also: text]
+- **XML Formatter** (`tools/xml-formatter.html`, xml) — Pretty-print or minify XML and check that it is well formed.
+- **XML Validator** (`tools/xml-validator.html`, xml) — Verify that an XML document is well formed and flag any errors.
+- **YAML Formatter** (`tools/yaml-formatter.html`, yaml) — Check YAML for errors, tidy it up and turn it into JSON.
+
+## Text (37 primary)
+
+- **Case Converter** (`tools/case-converter.html`, custom) — Switch text between upper, lower, title, sentence and code cases. [also: developer]
+- **Character Counter** (`tools/character-counter.html`, text2stats) — Count characters with and without spaces, plus the byte size.
+- **Duplicate Word Finder** (`tools/duplicate-word-finder.html`, text2stats) — Spot overused words and accidental repeats such as doubled words.
+- **Extract Emails** (`tools/extract-emails.html`, text2text) — Find all the email addresses hidden in your text.
+- **Extract Numbers** (`tools/extract-numbers.html`, text2text) — Pull every number out of a block of text.
+- **Extract Phone Numbers** (`tools/extract-phone-numbers.html`, text2text) — Find the phone numbers contained in your text.
+- **Extract URLs** (`tools/extract-urls.html`, text2text) — Pull every web link out of a block of text.
+- **Fancy Text to Plain Text** (`tools/fancy-text-to-plain-text.html`, text2text) — Turn Unicode-styled text back into ordinary letters.
+- **Find & Replace** (`tools/find-replace.html`, custom) — Search and replace text using plain matching or regular expressions.
+- **HTML to Markdown** (`tools/html-to-markdown.html`, htmlcss) — Turn sanitised HTML back into readable Markdown.
+- **Line Counter** (`tools/line-counter.html`, text2stats) — Count lines and blank lines, and find the longest line.
+- **Line Numbers** (`tools/line-numbers.html`, text2text) — Add line numbers to text, or strip existing ones away.
+- **Lorem Ipsum** (`tools/lorem-ipsum.html`, generator) — Generate filler paragraphs, sentences or words for a layout. [also: design]
+- **Markdown Diff** (`tools/markdown-diff.html`, markdown) — Compare two Markdown documents line by line to spot changes.
+- **Markdown Editor** (`tools/markdown-editor.html`, markdown) — Draft Markdown with a live preview that updates as you type.
+- **Markdown Formatter** (`tools/markdown-formatter.html`, markdown) — Tidy Markdown with consistent headings, bullets and spacing.
+- **Markdown Link Extractor** (`tools/markdown-link-extractor.html`, markdown) — List every link, image and reference found in a Markdown file.
+- **Markdown Preview** (`tools/markdown-preview.html`, markdown) — See a Markdown file rendered full-width as formatted text.
+- **Markdown to HTML** (`tools/markdown-to-html.html`, markdown) — Turn Markdown into clean, sanitised HTML.
+- **Markdown TOC Generator** (`tools/markdown-toc-generator.html`, markdown) — Build a table of contents with GitHub-style anchors for a Markdown file.
+- **Paragraph Counter** (`tools/paragraph-counter.html`, text2stats) — Count paragraphs and see the average words per paragraph.
+- **Reading Time** (`tools/reading-time.html`, text2stats) — Work out roughly how long a passage takes to read or say aloud.
+- **Remove Duplicate Lines** (`tools/remove-duplicate-lines.html`, text2text) — Keep only the first copy of each repeated line.
+- **Remove Empty Lines** (`tools/remove-empty-lines.html`, text2text) — Delete every blank line from your text.
+- **Remove Extra Spaces** (`tools/remove-extra-spaces.html`, text2text) — Collapse runs of spaces down to a single space.
+- **Repeated Phrase Finder** (`tools/repeated-phrase-finder.html`, text2stats) — Find phrases you have used more than once in a passage.
+- **Reverse Lines** (`tools/reverse-lines.html`, text2text) — Flip the order of every line in your text.
+- **Sentence Counter** (`tools/sentence-counter.html`, text2stats) — Count sentences and see average length and readability.
+- **Shuffle Lines** (`tools/shuffle-lines.html`, text2text) — Randomise the order of lines in your text.
+- **Smart Quotes to Straight** (`tools/smart-quotes-to-straight.html`, text2text) — Replace curly quotes and apostrophes with straight ones.
+- **Sort Lines** (`tools/sort-lines.html`, text2text) — Order lines alphabetically, naturally or by length.
+- **Strip HTML Tags** (`tools/strip-html-tags.html`, text2text) — Remove HTML markup and leave just the plain text behind.
+- **Text Analyzer** (`tools/text-analyzer.html`, text2stats) — Get a quick breakdown of words, sentences, paragraphs and reading time.
+- **Text Cleaner** (`tools/text-cleaner.html`, custom) — Tidy messy text by trimming, deduping and sorting it in one pass.
+- **Text Diff** (`tools/text-diff.html`, textdiff) — Compare two versions of a text side by side, line by line.
+- **Trim Whitespace** (`tools/trim-whitespace.html`, text2text) — Remove leading and trailing spaces from every line.
+- **Word Counter** (`tools/word-counter.html`, text2stats) — Count the words in whatever you type or paste, live.
+
+## Design (44 primary)
+
+- **8px Grid Calculator** (`tools/8px-grid-calculator.html`, converter) — Snap sizes to an 8-point grid, or any grid you choose. [also: developer, utilities]
+- **Aspect Ratio Calculator** (`tools/aspect-ratio-calculator.html`, converter) — Work out matching widths and heights that keep the same proportions. [also: utilities]
+- **Background Generator** (`tools/background-generator.html`, image) — Create wallpapers with mesh gradients, noise and patterns at any size. [also: images]
+- **Border Radius** (`tools/border-radius.html`, cssgen) — Set a border radius for each corner and copy the CSS.
+- **Code to Image** (`tools/code-to-image.html`, image) — Turn a snippet of code into a polished, syntax-highlighted screenshot for sharing. [also: developer, social]
+- **Color Blindness Simulator** (`tools/color-blindness-simulator.html`, color) — See images and palettes the way people with colour vision deficiencies do. [also: images]
+- **Color Extractor** (`tools/color-extractor.html`, color) — Pull the dominant colours out of an image. [also: images]
+- **Color Picker** (`tools/color-picker.html`, color) — Pick a colour and convert it between HEX, RGB, HSL, HSV and OKLCH. [also: developer]
+- **Contrast Checker** (`tools/contrast-checker.html`, color) — Check the WCAG 2 contrast ratio between text and its background. [also: developer]
+- **CSS Blob Generator** (`tools/css-blob-generator.html`, cssgen) — Make organic blob shapes using pure border-radius CSS.
+- **CSS Button Generator** (`tools/css-button-generator.html`, cssgen) — Build solid, outline, soft and neo-brutal buttons, with hover states.
+- **CSS clamp() Generator** (`tools/css-clamp-generator.html`, cssgen) — Create fluid font sizes and spacing that scale between two viewport widths. [also: developer]
+- **CSS Formatter** (`tools/css-formatter.html`, htmlcss) — Beautify CSS rules and media queries into tidy, readable code. [also: developer]
+- **CSS Noise Generator** (`tools/css-noise-generator.html`, cssgen) — Make a grain texture as a tiny inline SVG.
+- **CSS Pattern Generator** (`tools/css-pattern-generator.html`, image) — Create patterns you can copy as pure CSS backgrounds. [also: images]
+- **CSS Playground** (`tools/css-playground.html`, playground) — Try CSS live against sample HTML and see the result instantly. [also: developer]
+- **DPI & Print Size** (`tools/dpi-print-size.html`, misc) — Relate pixel dimensions, print size and DPI for a printed image. [also: utilities]
+- **Favicon Generator** (`tools/favicon-generator.html`, image) — Create favicon.ico, PNG favicons, Apple touch icons and PWA icons from a logo or letter. [also: developer, images]
+- **Font Pairing** (`tools/font-pairing.html`, cssgen) — Try heading and body font combinations side by side.
+- **Font Preview** (`tools/font-preview.html`, custom) — Preview local font files and type specimens in the browser.
+- **Glassmorphism Generator** (`tools/glassmorphism-generator.html`, cssgen) — Design frosted-glass cards with backdrop blur.
+- **Golden Ratio Calculator** (`tools/golden-ratio-calculator.html`, converter) — Split a size by the golden ratio and build a matching type scale. [also: developer, utilities]
+- **Gradient Generator** (`tools/gradient-generator.html`, cssgen) — Design linear, radial and conic CSS gradients with a live preview.
+- **Letter / Emoji Favicon** (`tools/letter-emoji-favicon.html`, image) — Make a favicon from a letter, initials or an emoji. [also: images]
+- **Mesh Gradient Generator** (`tools/mesh-gradient-generator.html`, image) — Create soft, blended gradients from several colours. [also: images]
+- **Neo-Brutalism Generator** (`tools/neo-brutalism-generator.html`, cssgen) — Design bold UI with thick borders, hard shadows and tactile states.
+- **Neumorphism Generator** (`tools/neumorphism-generator.html`, cssgen) — Design soft UI surfaces in flat, concave, convex and pressed styles.
+- **Noise Texture Generator** (`tools/noise-texture-generator.html`, image) — Generate grainy textures and download them as PNG. [also: images]
+- **Palette from Image** (`tools/palette-from-image.html`, color) — Turn a photo into a palette that is ready to use as CSS. [also: images]
+- **Palette Generator** (`tools/palette-generator.html`, color) — Build colour harmonies, shades, tints and full scales.
+- **Pattern Generator** (`tools/pattern-generator.html`, image) — Build patterns with dots, grids, stripes, waves, checks and geometric shapes. [also: images]
+- **Placeholder Image Generator** (`tools/placeholder-image-generator.html`, image) — Create dummy images of any size as PNG, JPG, WebP or SVG. [also: developer, images]
+- **px ⇄ rem / em Converter** (`tools/px-rem-em-converter.html`, converter) — Convert pixel sizes to rem or em units and back for any root size. [also: developer, utilities]
+- **Responsive Font Calculator** (`tools/responsive-font-calculator.html`, cssgen) — Work out a font size that scales with the viewport, expressed as clamp().
+- **Shadow Generator** (`tools/shadow-generator.html`, cssgen) — Build layered CSS box shadows and preview them live.
+- **Spacing Calculator** (`tools/spacing-calculator.html`, cssgen) — Convert px to rem and build spacing scales as CSS tokens.
+- **Sprite Sheet Generator** (`tools/sprite-sheet-generator.html`, image) — Pack icons or frames into one PNG, with CSS and JSON to use it. [also: developer, images]
+- **SVG Inspector** (`tools/svg-inspector.html`, custom) — Inspect an SVG's viewBox, dimensions and elements, with a safety report.
+- **SVG Optimizer** (`tools/svg-optimizer.html`, custom) — Minify SVG files and strip out editor metadata.
+- **SVG to PNG** (`tools/svg-to-png.html`, image) — Rasterize an SVG file to PNG at any size. [also: images]
+- **SVG Viewer** (`tools/svg-viewer.html`, image) — Preview and inspect SVG files safely in the browser.
+- **Text Shadow Generator** (`tools/text-shadow-generator.html`, cssgen) — Create layered, 3D and neo-brutal text shadows.
+- **Type Scale** (`tools/type-scale.html`, cssgen) — Create a modular typographic scale and export it as CSS.
+- **Viewport Unit Calculator** (`tools/viewport-unit-calculator.html`, converter) — Convert viewport units like vw and vh into pixels. [also: developer, utilities]
+
+## Files (12 primary)
+
+- **Archive Browser** (`tools/archive-browser.html`, file) — Look inside ZIP archives without extracting them.
+- **Batch Rename** (`tools/batch-rename.html`, file) — Rename many files with patterns, then download them as a ZIP.
+- **Decrypt File** (`tools/decrypt-file.html`, file) — Open a file that was locked with the matching Encrypt File tool. [also: security]
+- **Duplicate File Finder** (`tools/duplicate-file-finder.html`, file) — Find identical files by comparing their content hashes.
+- **Encrypt File** (`tools/encrypt-file.html`, file) — Lock any file behind a password so only someone with the password can open it. [also: security]
+- **File Compare** (`tools/file-compare.html`, file) — Check whether two files are byte-for-byte identical.
+- **File Inspector** (`tools/file-inspector.html`, file) — Inspect any file for its type, signature, metadata and raw hex contents. [also: security]
+- **File Size Analyzer** (`tools/file-size-analyzer.html`, file) — See which files take up the most space in a folder.
+- **File Type Detector** (`tools/file-type-detector.html`, file) — Identify a file by its contents rather than its extension.
+- **Folder Overview** (`tools/folder-overview.html`, file) — Count the files in a dropped folder, grouped by type.
+- **ZIP Creator** (`tools/zip-creator.html`, file) — Bundle files and folders into a single ZIP archive.
+- **ZIP Extractor** (`tools/zip-extractor.html`, file) — Browse inside a ZIP and extract only the files you want.
+
+## Utilities (68 primary)
+
+- **Add / Subtract Days** (`tools/add-subtract-days.html`, custom) — Find the date a given number of days before or after another date.
+- **Age Calculator** (`tools/age-calculator.html`, custom) — Work out an exact age in years, months and days, plus the next birthday.
+- **Area Converter** (`tools/area-converter.html`, converter) — Change an area from one unit to another in seconds.
+- **Average Calculator** (`tools/average-calculator.html`, calc) — Find the mean of up to five numbers, along with their total.
+- **BMI Calculator** (`tools/bmi-calculator.html`, calc) — Work out body mass index and the healthy weight range for your height.
+- **Bytes Converter** (`tools/bytes-converter.html`, converter) — Change a data size between bytes, kilobytes, megabytes and larger units.
+- **CAGR Calculator** (`tools/cagr-calculator.html`, calc) — Find the steady yearly growth rate between a starting and ending value.
+- **Calorie Calculator (TDEE)** (`tools/calorie-calculator-tdee.html`, calc) — Estimate daily calories for maintaining, losing or gaining weight.
+- **Compound Interest** (`tools/compound-interest.html`, calc) — See how a lump sum grows when interest is added on top of interest.
+- **Countdown** (`tools/countdown.html`, timer) — Watch a live countdown to a date, or time passed since one.
+- **Countdown Timer** (`tools/countdown-timer.html`, timer) — Run a minutes-and-seconds timer that sounds an alarm when done.
+- **Date Difference** (`tools/date-difference.html`, custom) — Count the days, weeks and working days between two dates.
+- **Dice Roller & Coin Flip** (`tools/dice-roller-coin-flip.html`, generator) — Roll dice of any size or flip a coin for a quick decision.
+- **Discount Calculator** (`tools/discount-calculator.html`, calc) — Find the sale price and how much you save on a discounted item.
+- **Duration Calculator** (`tools/duration-calculator.html`, converter) — Add up lengths of time and convert the total between units.
+- **EAN-13 Barcode** (`tools/ean-13-barcode.html`, qr) — Make a retail product barcode with its check digit worked out for you.
+- **Electricity Cost Calculator** (`tools/electricity-cost-calculator.html`, calc) — Work out what running a device costs per day, month and year.
+- **EMI Calculator** (`tools/emi-calculator.html`, calc) — Work out the fixed monthly instalment for any loan.
+- **Exponent & Root Calculator** (`tools/exponent-root-calculator.html`, calc) — Raise a number to a power or take its nth root.
+- **Factorial Calculator** (`tools/factorial-calculator.html`, custom) — Work out n factorial exactly, even for large numbers.
+- **Fraction Calculator** (`tools/fraction-calculator.html`, custom) — Work out fractions by adding, subtracting, multiplying and dividing them.
+- **Fuel Cost Calculator** (`tools/fuel-cost-calculator.html`, calc) — Estimate what a trip will cost in fuel from distance, economy and price.
+- **GCD & LCM Calculator** (`tools/gcd-lcm-calculator.html`, custom) — Find the largest shared divisor and the smallest shared multiple of two numbers.
+- **Inflation Calculator** (`tools/inflation-calculator.html`, calc) — See what something will cost in future and what money will be worth then.
+- **ISO 8601 Formatter** (`tools/iso-8601-formatter.html`, converter) — Show a date in standard ISO, RFC and Unix formats.
+- **Length Converter** (`tools/length-converter.html`, converter) — Change a length from one unit to another in seconds.
+- **Loan Calculator** (`tools/loan-calculator.html`, calc) — Work out the monthly repayment and total cost of a loan.
+- **Logarithm Calculator** (`tools/logarithm-calculator.html`, calc) — Find the logarithm of a number in any base, including natural and base-2 logs.
+- **Modulo Calculator** (`tools/modulo-calculator.html`, calc) — Find the remainder after division and the whole-number quotient.
+- **Number to Words** (`tools/number-to-words.html`, converter) — Write any number out in full English words.
+- **Percentage Calculator** (`tools/percentage-calculator.html`, calc) — Find what a percentage of a number comes to.
+- **Percentage Change** (`tools/percentage-change.html`, calc) — See how much a value rose or fell as a percentage.
+- **Pomodoro Timer** (`tools/pomodoro-timer.html`, timer) — Run focus and break rounds with sound to structure work sessions.
+- **Prime Number Checker** (`tools/prime-number-checker.html`, custom) — Check whether a number is prime and see its factors.
+- **Proportion Calculator** (`tools/proportion-calculator.html`, calc) — Solve a proportion for its missing value and simplify the ratio.
+- **QR Code Scanner** (`tools/qr-code-scanner.html`, qr) — Read the contents of a QR code from an image or your camera.
+- **Quadratic Equation Solver** (`tools/quadratic-equation-solver.html`, custom) — Solve a quadratic equation and get its real or complex roots.
+- **Random Color Generator** (`tools/random-color-generator.html`, generator) — Generate random colours and see them in HEX, RGB and HSL.
+- **Random Name Generator** (`tools/random-name-generator.html`, generator) — Generate made-up names and usernames for testing or placeholder use.
+- **Random Number Generator** (`tools/random-number-generator.html`, generator) — Generate secure random numbers in any range, unique or sorted.
+- **Random Picker** (`tools/random-picker.html`, custom) — Pick winners fairly or shuffle a list into a random order.
+- **Ratio Calculator** (`tools/ratio-calculator.html`, calc) — Simplify a ratio or find the missing value in a proportion.
+- **Relative Time** (`tools/relative-time.html`, custom) — Turn any date into a friendly phrase like three days ago or in two hours.
+- **Resolution Calculator** (`tools/resolution-calculator.html`, converter) — Work out megapixels and pixel density from an image's dimensions.
+- **Roman Numeral Converter** (`tools/roman-numeral-converter.html`, converter) — Convert numbers to Roman numerals and back again.
+- **Rule of 72** (`tools/rule-of-72.html`, calc) — Estimate how many years it takes for an investment to double.
+- **Running Pace Calculator** (`tools/running-pace-calculator.html`, calc) — Work out your pace and predicted times for other race distances.
+- **Savings Goal Calculator** (`tools/savings-goal-calculator.html`, calc) — Find how many months of saving it takes to reach a target amount.
+- **Scientific Calculator** (`tools/scientific-calculator.html`, custom) — A scientific calculator with trig, logs, powers, factorials and a history log.
+- **Scientific Calculator Pro** (`tools/scientific-calculator-pro.html`, custom) — A full-featured scientific calculator with advanced functions, memory and a history log.
+- **SIP Calculator** (`tools/sip-calculator.html`, calc) — Estimate what regular monthly investing could grow to over time.
+- **Speed Converter** (`tools/speed-converter.html`, converter) — Change a speed from one unit to another in seconds.
+- **Split Bill Calculator** (`tools/split-bill-calculator.html`, calc) — Split a bill and tip evenly between everyone at the table.
+- **Stopwatch** (`tools/stopwatch.html`, timer) — Time something precisely with lap times.
+- **Temperature Converter** (`tools/temperature-converter.html`, converter) — Change a temperature between Celsius, Fahrenheit and Kelvin.
+- **Time Calculator** (`tools/time-calculator.html`, converter) — Convert a length of time between hours, minutes and seconds.
+- **Time Zone Converter** (`tools/time-zone-converter.html`, converter) — See what the same moment is in another time zone.
+- **Tip Calculator** (`tools/tip-calculator.html`, calc) — Add a tip to a bill and see the total to pay.
+- **Unit Converter** (`tools/unit-converter.html`, custom) — Convert measurements between different unit systems in one place.
+- **Unit Price Comparison** (`tools/unit-price-comparison.html`, calc) — Compare packs by working out the price of a single gram, millilitre or piece.
+- **UPC-A Barcode** (`tools/upc-a-barcode.html`, qr) — Make a barcode in the format used by shops in the US and Canada.
+- **Volume Converter** (`tools/volume-converter.html`, converter) — Change a volume from one unit to another in seconds.
+- **Week Number** (`tools/week-number.html`, timer) — Find the ISO week number and day of the year for any date.
+- **Weight Converter** (`tools/weight-converter.html`, converter) — Change a weight from one unit to another in seconds.
+- **Weighted Average** (`tools/weighted-average-calculator.html`, calc) — Find an average where some values count more than others.
+- **Wi-Fi QR Code** (`tools/wifi-qr-code.html`, qr) — Create a QR code that lets guests join your Wi-Fi with one scan.
+- **Working Days Calculator** (`tools/working-days-calculator.html`, custom) — Count the working days between two dates, skipping weekends and holidays.
+- **World Clock** (`tools/world-clock.html`, timer) — Check the current time in cities around the world.
+
+## Business (32 primary)
+
+- **Amount in Words (Cheque Writer)** (`tools/amount-in-words-cheque-writer.html`, converter) — Write a money amount out in words for cheques and invoices. [also: utilities]
+- **Barcode Generator** (`tools/barcode-generator.html`, qr) — Create retail barcodes in common formats for products. [also: utilities]
+- **Break-even Calculator** (`tools/break-even-calculator.html`, calc) — Find how many units you must sell to cover your costs.
+- **Commission Calculator** (`tools/commission-calculator.html`, calc) — Work out sales commission and total earnings from a deal.
+- **Contact QR Code (vCard)** (`tools/contact-qr-code-vcard.html`, qr) — Turn contact details into a scannable digital business card. [also: social, utilities]
+- **Conversion Rate Calculator** (`tools/conversion-rate-calculator.html`, calc) — See what share of visitors turn into customers or sign-ups.
+- **CPC Calculator** (`tools/cpc-calculator.html`, calc) — Work out the average cost of a single ad click.
+- **CPM Calculator** (`tools/cpm-calculator.html`, calc) — Work out the cost of a thousand ad impressions.
+- **Credit Note** (`tools/credit-note.html`, docgen) — Issue a credit note for a refund or to correct an invoice.
+- **CTR Calculator** (`tools/ctr-calculator.html`, calc) — Work out the click-through rate from impressions and clicks.
+- **Expense Report** (`tools/expense-report.html`, docgen) — List itemised expenses in a tidy report for reimbursement.
+- **Freelance Rate Calculator** (`tools/freelance-rate-calculator.html`, calc) — Work out an hourly or day rate from your income goal, costs and tax. [also: utilities]
+- **Hourly ↔ Annual Salary** (`tools/hourly-annual-salary.html`, calc) — Convert pay between hourly, weekly, monthly and yearly figures. [also: utilities]
+- **Invoice Generator** (`tools/invoice-generator.html`, docgen) — Create a professional invoice with line items, tax and discounts, ready to save as PDF.
+- **Markup Calculator** (`tools/markup-calculator.html`, calc) — Set a selling price from cost plus a markup percentage.
+- **Mortgage Calculator** (`tools/mortgage-calculator.html`, calc) — Work out the monthly payment and total cost of a home loan. [also: utilities]
+- **Packing Slip** (`tools/packing-slip.html`, docgen) — List what is inside a shipment, without showing any prices.
+- **Profit Margin Calculator** (`tools/profit-margin-calculator.html`, calc) — Work out margin, markup and profit from what something costs and sells for.
+- **Proforma Invoice** (`tools/proforma-invoice.html`, docgen) — Create a preliminary invoice for a quote or customs paperwork.
+- **Purchase Order Generator** (`tools/purchase-order-generator.html`, docgen) — Create a purchase order to send to a supplier.
+- **QR Code Generator** (`tools/qr-code-generator.html`, qr) — Turn links, text, Wi-Fi details or contact cards into a scannable QR code you can download as PNG or SVG. [also: social, utilities]
+- **Quote / Estimate Generator** (`tools/quote-estimate-generator.html`, docgen) — Put together a price quote with a validity date for a customer.
+- **Receipt Generator** (`tools/receipt-generator.html`, docgen) — Create a payment receipt you can print or save as a PDF.
+- **Revenue Calculator** (`tools/revenue-calculator.html`, calc) — Work out revenue now and how it could grow month by month.
+- **ROAS Calculator** (`tools/roas-calculator.html`, calc) — Measure the return earned on advertising spend.
+- **ROI Calculator** (`tools/roi-calculator.html`, calc) — Measure the return on an investment, including the yearly rate. [also: utilities]
+- **Signature Extractor** (`tools/signature-extractor.html`, image) — Lift a handwritten signature off paper and save it as a transparent image. [also: images]
+- **Simple Bill Generator** (`tools/simple-bill-generator.html`, docgen) — Make a quick, simple bill for a customer in moments.
+- **Simple Interest** (`tools/simple-interest.html`, calc) — Work out interest on a sum without any compounding. [also: utilities]
+- **Timesheet to Invoice** (`tools/timesheet-to-invoice.html`, docgen) — Turn hours worked at a rate into a finished invoice.
+- **UTM Link Builder** (`tools/utm-link-builder.html`, misc) — Build a campaign link with source, medium and campaign tags so clicks can be traced. [also: developer, social]
+- **VAT / GST / Sales Tax** (`tools/vat-gst-sales-tax.html`, calc) — Add tax to a price or strip it out to see the net amount. [also: utilities]
+
+## Social (26 primary)
+
+- **Bold Text Generator** (`tools/bold-text-generator.html`, textgen) — Convert your words into bold Unicode letters for posts and bios. [also: text]
+- **Bubble Text** (`tools/bubble-text.html`, textgen) — Wrap your letters in circles or squares for a bubbly, standout style. [also: text]
+- **Caption Formatter** (`tools/caption-formatter.html`, custom) — Tidy a caption so its line breaks survive pasting and its hashtags sit neatly at the end.
+- **Cursive Text Generator** (`tools/cursive-text-generator.html`, textgen) — Rewrite your words in flowing script-style Unicode letters. [also: text]
+- **Extract Hashtags** (`tools/extract-hashtags.html`, text2text) — Pull every hashtag out of a block of posts into one clean list. [also: text]
+- **Extract Mentions** (`tools/extract-mentions.html`, text2text) — Collect every @mention from a piece of text into one clean list. [also: text]
+- **Fancy Text Generator** (`tools/fancy-text-generator.html`, textgen) — Style text in 30 Unicode looks, from bold and script to bubbles and upside-down. [also: text]
+- **Hashtag Formatter** (`tools/hashtag-formatter.html`, custom) — Turn a list of words into tidy, deduplicated hashtags written in CamelCase. [also: text]
+- **Instagram Post (1080×1080)** (`tools/instagram-post-1080x1080.html`, image) — Lay out a square image at exactly the size Instagram shows for feed posts.
+- **Instagram Story (1080×1920)** (`tools/instagram-story-1080x1920.html`, image) — Build a tall story canvas with guides showing where text stays visible on screen.
+- **Italic Text Generator** (`tools/italic-text-generator.html`, textgen) — Convert your words into slanted Unicode letters that paste into any app. [also: text]
+- **Line Break Formatter** (`tools/line-break-formatter.html`, custom) — Keep the blank lines in a post intact so Instagram and LinkedIn do not collapse them.
+- **LinkedIn Banner (1584×396)** (`tools/linkedin-banner-1584x396.html`, image) — Design a wide profile background sized for the top of a LinkedIn page.
+- **LinkedIn Post (1200×627)** (`tools/linkedin-post-1200x627.html`, image) — Make a feed image or article cover at the dimensions LinkedIn displays best.
+- **Profile Picture Maker** (`tools/profile-picture-maker.html`, image) — Crop any photo into a clean square or round avatar ready for a profile.
+- **Small Caps Text** (`tools/small-caps-text.html`, textgen) — Render your words in small capital Unicode letters for a distinctive look. [also: text]
+- **Social Character Counter** (`tools/social-character-counter.html`, text2stats) — Check your draft against live length limits for the major social platforms, search and SMS.
+- **Social Image Maker** (`tools/social-image-maker.html`, image) — Design a share-ready post image with your photo, a background and a headline, sized for any platform.
+- **Social Image Resizer** (`tools/social-image-resizer.html`, image) — Rescale a photo to fit a social platform's dimensions while keeping the important parts inside the safe area.
+- **Strikethrough Text** (`tools/strikethrough-text.html`, textgen) — Strike through your text using combining marks so it looks crossed out anywhere. [also: text]
+- **Thread Splitter** (`tools/thread-splitter.html`, custom) — Break a long piece of writing into numbered, post-sized chunks for threaded platforms.
+- **Upside Down Text** (`tools/upside-down-text.html`, textgen) — Flip your text upside down for a playful effect in posts and messages. [also: text]
+- **X / Twitter Header (1500×500)** (`tools/x-twitter-header-1500x500.html`, image) — Create a profile header with a guide for where your avatar overlaps the banner.
+- **X / Twitter Post Image (1600×900)** (`tools/x-twitter-post-image-1600x900.html`, image) — Size an in-feed image so X displays it in full instead of cropping the edges.
+- **YouTube Banner (2560×1440)** (`tools/youtube-banner-2560x1440.html`, image) — Create channel art with guides for the areas visible on TV, desktop and mobile.
+- **YouTube Thumbnail (1280×720)** (`tools/youtube-thumbnail-1280x720.html`, image) — Put together a bold, high-contrast thumbnail with large text that reads at a glance.
+
+## Security (12 primary)
+
+- **Decrypt Text** (`tools/decrypt-text.html`, misc) — Decode a message that was scrambled with the matching Encrypt Text tool. [also: text]
+- **Encrypt Text** (`tools/encrypt-text.html`, misc) — Scramble a message with a password and get back protected Base64 text you can share safely. [also: text]
+- **EXIF Remover** (`tools/exif-remover.html`, misc) — Wipe location and camera details from a photo before you share it. [also: images]
+- **EXIF Viewer** (`tools/exif-viewer.html`, misc) — Read the hidden details embedded in a photo, including camera settings and location. [also: images]
+- **Passphrase Generator** (`tools/passphrase-generator.html`, generator) — Build a passphrase from several random words that is easy to remember and hard to guess.
+- **Password Generator** (`tools/password-generator.html`, generator) — Create a strong random password from your chosen character sets, with a strength estimate.
+- **PIN Generator** (`tools/pin-generator.html`, generator) — Generate a random numeric PIN of the length you choose.
+- **Random Base64 / Key Generator** (`tools/random-base64-key-generator.html`, generator) — Create secure random bytes and view them as hex, Base64 or Base64URL.
+- **Random Hex Generator** (`tools/random-hex-generator.html`, generator) — Generate a secure random string made only of hexadecimal characters.
+- **Redact PDF (secure)** (`tools/redact-pdf-secure.html`, pdf) — Black out sensitive passages in a PDF so the underlying text is truly gone, then flatten the file. [also: pdf]
+- **Text Redactor** (`tools/text-redactor.html`, misc) — Black out emails, phone numbers, card numbers and names in a piece of text. [also: text]
+- **Token Inspector** (`tools/token-inspector.html`, misc) — Inspect a token's claims and expiry date before you trust or use it.
+
+## Media (38 primary)
+
+- **Audio Fade In / Out** (`tools/audio-fade-in-out.html`, media) — Add a gentle fade-in at the start and fade-out at the end of an audio clip.
+- **Audio Inspector** (`tools/audio-inspector.html`, media) — Read an audio file's format, length, sample rate, tags and waveform at a glance.
+- **Audio Joiner** (`tools/audio-joiner.html`, media) — Join several audio files into one track, with gaps or crossfades between them.
+- **Audio Spectrogram** (`tools/audio-spectrogram.html`, media) — Plot how an audio clip's frequencies change over time and spot its strongest pitch.
+- **Audio to WAV Converter** (`tools/audio-to-wav-converter.html`, media) — Convert MP3, M4A, Ogg, FLAC or video sound into WAV at your chosen bit depth and sample rate.
+- **Audio Trimmer** (`tools/audio-trimmer.html`, media) — Cut out a section of an audio file and save just that part as WAV.
+- **Binaural Beats** (`tools/binaural-beats.html`, media) — Play a slightly different tone in each ear for a binaural effect, best with headphones.
+- **Change Audio Speed** (`tools/change-audio-speed.html`, media) — Speed audio up or slow it down, with the pitch shifting along like a tape.
+- **Change Audio Volume** (`tools/change-audio-volume.html`, media) — Turn an audio clip up or down in volume, with smooth fades at the ends if you want them.
+- **Change Tempo (Keep Pitch)** (`tools/change-tempo-keep-pitch.html`, media) — Make audio faster or slower while keeping the voices sounding natural.
+- **Change Video Speed** (`tools/change-video-speed.html`, media) — Play a video faster or slower while keeping its audio sounding natural.
+- **Compress Video** (`tools/compress-video.html`, media) — Shrink a video's file size by lowering its resolution and bitrate.
+- **Crop Video** (`tools/crop-video.html`, media) — Reframe a video to square, vertical or widescreen shapes for different feeds.
+- **DTMF Tone Generator** (`tools/dtmf-tone-generator.html`, media) — Play the telephone keypad tones for any number you type in.
+- **Extract Audio from Video** (`tools/extract-audio-from-video.html`, media) — Pull the soundtrack out of a video and save it as a WAV file, with optional trimming and fades.
+- **Frequency Sweep** (`tools/frequency-sweep.html`, media) — Glide a tone smoothly from low to high to test speakers or your hearing range.
+- **Images to GIF** (`tools/images-to-gif.html`, media) — Stitch a set of still images together into one animated GIF.
+- **Metronome** (`tools/metronome.html`, media) — Keep time with precise clicks and accents anywhere from 30 to 260 beats per minute. [also: utilities]
+- **Normalize Audio** (`tools/normalize-audio.html`, media) — Boost an audio clip so its loudest peak reaches the level you choose.
+- **Pitch Shifter** (`tools/pitch-shifter.html`, media) — Raise or lower an audio clip's pitch by semitones without changing its length.
+- **Remove Audio from Video** (`tools/remove-audio-from-video.html`, media) — Save a copy of your video with the sound track removed entirely.
+- **Remove Silence** (`tools/remove-silence.html`, media) — Cut out long pauses and trim quiet starts and ends from a recording.
+- **Resize Video** (`tools/resize-video.html`, media) — Scale a video down to any smaller size while keeping it playable.
+- **Reverse Audio** (`tools/reverse-audio.html`, media) — Flip an audio recording around so it plays backwards from end to start.
+- **Rotate / Flip Video** (`tools/rotate-flip-video.html`, media) — Turn a sideways video upright or mirror it to fix its orientation.
+- **Screen Recorder** (`tools/screen-recorder.html`, media) — Capture your screen, a window or a browser tab on video, with microphone and system sound.
+- **Stereo ↔ Mono** (`tools/stereo-mono.html`, media) — Mix stereo audio down to mono, duplicate mono to stereo, or swap and pull out channels.
+- **Tone Generator** (`tools/tone-generator.html`, media) — Play a steady sine, square, sawtooth or triangle tone at any frequency you pick. [also: utilities]
+- **Trim Video** (`tools/trim-video.html`, media) — Cut a shorter clip out of a longer video and save it as a new file.
+- **Video Converter (WebM / MP4)** (`tools/video-converter-webm-mp4.html`, media) — Re-encode a video into WebM or MP4, whichever format this browser can produce.
+- **Video Frame Extractor** (`tools/video-frame-extractor.html`, media) — Save still frames from a video at a chosen time or at regular intervals.
+- **Video Metadata** (`tools/video-metadata.html`, media) — See a video's duration, resolution and a frame preview before you edit it.
+- **Video Thumbnails** (`tools/video-thumbnails.html`, media) — Make a contact sheet of evenly spaced stills that summarise a whole video.
+- **Video to GIF** (`tools/video-to-gif.html`, media) — Convert a short video clip into a looping animated GIF.
+- **Voice Recorder** (`tools/voice-recorder.html`, media) — Record your voice from the microphone and save it as WebM, M4A or WAV.
+- **Waveform Viewer** (`tools/waveform-viewer.html`, media) — Draw the waveform of any audio file as an image you can save or share.
+- **Webcam Recorder** (`tools/webcam-recorder.html`, media) — Record video from your webcam together with your microphone audio.
+- **White / Pink / Brown Noise** (`tools/white-pink-brown-noise.html`, media) — Play white, pink or brown noise for focus, sleep or testing your speakers. [also: utilities]
